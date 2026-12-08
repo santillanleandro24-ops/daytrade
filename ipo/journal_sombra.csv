@@ -1,0 +1,3 @@
+Patron,Ticker,Fecha IPO,Precio IPO,Fecha senal,Dia del IPO,Lado,Entrada,Stop,Target,Acciones,Riesgo $,Estado,Fecha salida,Precio salida,Motivo salida,%,$,Salida alt precio,Salida alt %,Salida alt $,Shortable Alpaca,Hora ET,Nota
+4 ruptura dia 2,ANT,2026-11-19,83.0,2026-11-20,2,LONG,92.56,87.26,103.16,94,498.19,Cerrado,2026-11-20,87.26,Stop 10:15 ET,-5.73,-498.19,,,,Si,10:00,
+1 vuelve a la etiqueta,ANT,2026-11-19,83.0,2026-11-24,4,LONG,83.0,70.55,91.3,40,498.0,Cerrado,2026-11-27,91.3,Target,10.0,332.0,,,,Si,,

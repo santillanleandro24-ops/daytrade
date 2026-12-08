@@ -1,0 +1,10 @@
+# Versiones anteriores de los bots
+
+Pedido de Lean (08/12/2026): antes de cambiar cualquier bot, guardar aca una copia de la version anterior, para poder
+volver atras si el cambio sale peor. Nombre: `<archivo>_<AAAA-MM-DD>_antes-de-<cambio>.<ext>`.
+Para volver a una version: copiarla encima del archivo original (avisando a Lean).
+
+| Fecha | Archivo original | Copia | Cambio |
+|---|---|---|---|
+| 08/12/2026 | order.py | order_2026-12-08_antes-de-P4-y-pausa-real.py | Opciones C + D: envio en paper solo con P4 >= 70 y cuenta real en pausa |
+| 08/12/2026 | ~/.claude/scheduled-tasks/ross-paper-reddit-diario/SKILL.md | tarea-ross-paper-reddit-diario_2026-12-08_antes-de-linea-combinada.md | Linea "v5 + segunda pierna" en el informe diario |

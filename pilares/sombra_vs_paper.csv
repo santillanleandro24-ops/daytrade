@@ -1,0 +1,9 @@
+Fecha,Ticker,Hora senal CT,Paper entrada,Sombra entrada,Paper salida,Sombra salida,Paper motivo,Sombra motivo,Paper R,Sombra R,Dif R,Paper $,Sombra $,Dif $,Fuente sombra,Versiones
+2026-12-04,GOVX,09:35:50,14.23,14.16,16.2843,15.51,Spike: pierde minimo 10s,Spike: pierde minimo 10s,1.38,0.95,0.43,725.18,474.86,250.32,vivo IEX,v2 v3 v4 v5
+2026-12-07,POAS,07:29:30,2.65,2.62,2.5542,2.57,Bailout 2 min,Bailout 2 min,-0.33,-0.19,-0.14,-182.81,-94.98,-87.83,vivo IEX,v2 v4
+2026-12-07,VEEA,09:05:00,9.2,9.24,9.2598,9.28,Bailout 2 min,Bailout 2 min,0.07,0.04,0.03,32.33,20.0,12.33,vivo IEX,v2 v3 v4
+2026-12-07,WFF,09:32:20,2.29,2.25,2.39,2.37,Bailout 2 min,Fin ventana,0.38,0.53,-0.15,16.3,264.97,-248.67,vivo IEX,v2 v3 v4 v5
+2026-12-07,JLHL,09:59:30,8.17,8.24,7.2524,7.396,Stop,Stop,-1.22,-1.02,-0.2,-556.07,-509.33,-46.74,vivo IEX,v2 v4
+2026-12-08,CRE,07:05:20,3.8,3.85,3.66,3.7,Bailout 2 min,Bailout 2 min,-0.42,-0.39,-0.03,-181.72,-194.89,13.17,replay IEX,v2
+2026-12-08,STAK,07:08:20,2.9,2.92,2.6,2.608,Stop,Stop,-1.1,-1.07,-0.03,-513.6,-534.9,21.3,replay IEX,v2
+2026-12-08,SMX,09:15:30,4.29,,3.87,,Emergencia: la PC se apago ~09:15 CT (reinicio 10:20) y el ejecutor murio con la posicion abierta sin gestion; cierre manual limit marketable (procedimiento de emergencia de la tarea),,-0.98,,,-489.3,,,sin sombra,v2 v4

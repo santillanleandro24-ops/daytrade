@@ -1,0 +1,3 @@
+﻿Fecha,Ticker,Setup,Fill,Stop,Target plan,Acciones,Hora fill,Real salida,Real hora,Real R,Real $,Sombra salida,Sombra hora,Sombra R,Sombra $,Sombra motivo,Diferencia $ (real - sombra)
+2026-11-27,AG,HOD,12.04,11.89,12.34,2278,10:00:20,12.11,10:36:28 CT,+0.47,+159.46,12.21,11:36 CT,+1.13,+387.26,Stop movido (12.21),-227.80
+2026-11-27,XP,VWAP,17.14,17.06,17.3,1601,10:49:29,17.18,10:53:29 CT,+0.50,+64.04,17.14,11:02 CT,+0.00,+0.00,Stop movido (17.14),+64.04

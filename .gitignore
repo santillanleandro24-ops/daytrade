@@ -1,0 +1,21 @@
+# Claves: nunca al repositorio
+.env
+.env.*
+*.env
+*.key
+*.pem
+# Datos de mercado, caches y logs (pesados o regenerables)
+data/
+logs/
+*.log
+*.pkl
+*.parquet
+__pycache__/
+*.pyc
+*.zip
+# Temporales
+*.tmp
+~$*
+# CSV de datos grandes (regenerables con ipo/fetch*.py)
+ipo/daily.csv
+ipo/intraday*.csv

@@ -1,0 +1,25 @@
+=== ETFs 2016-2026 ===
+SPY comprar y mantener             total   +333%  CAGR +14.4%  maxDD -33.8%  Sharpe 0.86  invertido 100%  anios+ 9/11
+                                    16:+13%  17:+22%  18:-5%  19:+31%  20:+18%  21:+29%  22:-18%  23:+26%  24:+25%  25:+18%  26:+9%
+1. Fin de mes (4 dias/mes)         total    +47%  CAGR  +3.6%  maxDD  -9.9%  Sharpe 0.52  invertido  19%  anios+ 8/11
+                                    16:+1%  17:+5%  18:-1%  19:+3%  20:+16%  21:+2%  22:-2%  23:+7%  24:-5%  25:+1%  26:+15%
+   retorno medio por dia: fin de mes +0.080% (n=522) vs resto +0.055% (n=2221)
+2. SPY solo de noche (cierre->apertura) total    +58%  CAGR  +4.3%  maxDD -33.0%  Sharpe 0.43  invertido 100%  anios+ 9/11
+                                    16:-6%  17:+8%  18:+9%  19:+9%  20:+5%  21:+12%  22:-18%  23:+1%  24:+18%  25:+3%  26:+10%
+   SPY solo de dia (apertura->cierre) total    +58%  CAGR  +4.3%  maxDD -24.9%  Sharpe 0.38  invertido 100%  anios+ 8/11
+                                    16:+14%  17:+7%  18:-17%  19:+14%  20:+7%  21:+9%  22:-6%  23:+19%  24:+1%  25:+9%  26:-5%
+2. QQQ solo de noche (cierre->apertura) total   +112%  CAGR  +7.2%  maxDD -30.7%  Sharpe 0.57  invertido 100%  anios+ 9/11
+                                    16:-4%  17:+14%  18:+10%  19:+9%  20:+19%  21:+11%  22:-25%  23:+6%  24:+26%  25:+10%  26:+11%
+   QQQ solo de dia (apertura->cierre) total    +80%  CAGR  +5.6%  maxDD -24.7%  Sharpe 0.40  invertido 100%  anios+ 7/11
+                                    16:+8%  17:+11%  18:-14%  19:+21%  20:+19%  21:+10%  22:-15%  23:+39%  24:-5%  25:+4%  26:-6%
+3a. Momentum sectores top 3 (12-1) total   +265%  CAGR +14.1%  maxDD -30.2%  Sharpe 0.80  invertido 100%  anios+ 9/10
+                                    17:+13%  18:-7%  19:+29%  20:+17%  21:+23%  22:+8%  23:+12%  24:+12%  25:+16%  26:+20%
+    los 9 sectores iguales (referencia) total   +282%  CAGR +13.1%  maxDD -36.9%  Sharpe 0.82  invertido 100%  anios+ 9/11
+                                    16:+13%  17:+19%  18:-6%  19:+28%  20:+10%  21:+30%  22:-5%  23:+14%  24:+16%  25:+14%  26:+16%
+3b. Dual momentum GEM (SPY/EFA/AGG) total   +113%  CAGR  +8.0%  maxDD -33.8%  Sharpe 0.55  invertido  99%  anios+ 7/10
+                                    17:+17%  18:-8%  19:+18%  20:-2%  21:+29%  22:-17%  23:+9%  24:+25%  25:+14%  26:+4%
+
+=== Universo de acciones 2023-06 a 2026-11 (incluye deslistadas) ===
+4. Deriva 20d tras gap arriba exceso vs QQQ | 2023 H2: 454 ev -4.13% (mediana -2.19%) | 2024: 1460 ev -5.20% (mediana -3.66%) | 2025: 1549 ev -6.73% (mediana -3.87%) | 2026: 1258 ev -10.37% (mediana -6.83%)
+4. Deriva 20d tras gap abajo  exceso vs QQQ | 2023 H2: 484 ev -1.58% (mediana -0.85%) | 2024: 1207 ev -2.06% (mediana -2.24%) | 2025: 1345 ev -0.84% (mediana -0.75%) | 2026: 1129 ev -3.15% (mediana -2.91%)
+5. Reversion semanal (20 peores) exceso vs universo | 2023 H2: 28 sem -1.15%/sem (sem+ 36%) | 2024: 57 sem -1.53%/sem (sem+ 42%) | 2025: 57 sem -2.26%/sem (sem+ 32%) | 2026: 49 sem -3.09%/sem (sem+ 29%)

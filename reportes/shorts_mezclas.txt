@@ -1,0 +1,110 @@
+=== M1 consenso 2 de 3 (indices) ===
+M1 consenso  
+  TODOS    TOT   100  +0.42% t +0.0 | E1 2018:    6  +1.03% w 83 | E2 19-20:   29  +0.29% w 52 | E3 21-22:   47  +1.24% w 70 | E4 23-26:   18  -1.70% w 28
+  NERVIOSO TOT    64  +0.78% t +1.2 | E1 2018:    3  +0.29% w 67 | E2 19-20:   13  +1.08% w 62 | E3 21-22:   40  +1.28% w 70 | E4 23-26:    8  -2.00% w  0
+  no NERV  TOT    36  -0.22% t -0.8 | E1 2018:    3  +1.77% w100 | E2 19-20:   16  -0.35% w 44 | E3 21-22:    7  +1.00% w 71 | E4 23-26:   10  -1.46% w 50
+     SPY NERV n=14 +0.83%
+     QQQ NERV n=13 +1.17%
+     IWM NERV n=22 +0.66%
+     DIA NERV n=15 +0.57%
+
+=== M2 S3b solo con QQQ < SMA200 ===
+M2 S3b + QQQ < SMA200  
+  TODOS    TOT   193  +0.59% t +2.2 | E1 2018:   18  -0.14% w 44 | E2 19-20:   25  +1.18% w 40 | E3 21-22:  118  +0.82% w 64 | E4 23-26:   32  -0.28% w 34
+  NERVIOSO TOT   132  +0.56% t +1.9 | E1 2018:   14  +0.44% w 50 | E2 19-20:   16  +2.04% w 44 | E3 21-22:   80  +0.53% w 56 | E4 23-26:   22  -0.31% w 27
+  no NERV  TOT    61  +0.66% t +1.0 | E1 2018:    4  -2.18% w 25 | E2 19-20:    9  -0.33% w 33 | E3 21-22:   38  +1.42% w 82 | E4 23-26:   10  -0.20% w 50
+
+=== M3 S3b con stop catastrofico (cierre > max senal x1.03) ===
+M3 S3b + stop 3%  
+  TODOS    TOT   265  +0.38% t +1.7 | E1 2018:   22  -0.18% w 45 | E2 19-20:   67  +0.82% w 45 | E3 21-22:  126  +0.56% w 62 | E4 23-26:   50  -0.44% w 36
+  NERVIOSO TOT   164  +0.43% t +1.7 | E1 2018:   16  +0.00% w 44 | E2 19-20:   37  +1.44% w 43 | E3 21-22:   87  +0.23% w 54 | E4 23-26:   24  -0.16% w 33
+  no NERV  TOT   101  +0.30% t +0.4 | E1 2018:    6  -0.68% w 50 | E2 19-20:   30  +0.05% w 47 | E3 21-22:   39  +1.30% w 79 | E4 23-26:   26  -0.69% w 38
+     SPY NERV n=37 +0.11%
+     QQQ NERV n=39 +0.29%
+     IWM NERV n=51 +1.00%
+     DIA NERV n=37 +0.11%
+
+=== M4 TRANSFERENCIA a 14 ETFs no usados (reglas sin cambios) ===
+M4 S1 RSI2>90 en sectores/industrias  
+  TODOS    TOT   393  +0.05% t -0.3 | E1 2018:   39  +0.96% w 72 | E2 19-20:  124  -0.31% w 59 | E3 21-22:  108  +1.05% w 69 | E4 23-26:  122  -0.76% w 48
+  NERVIOSO TOT   152  +0.37% t +0.9 | E1 2018:   10  +0.50% w 70 | E2 19-20:   41  +0.17% w 63 | E3 21-22:   88  +1.00% w 69 | E4 23-26:   13  -3.35% w 15
+  no NERV  TOT   241  -0.15% t -1.1 | E1 2018:   29  +1.12% w 72 | E2 19-20:   83  -0.55% w 57 | E3 21-22:   20  +1.28% w 70 | E4 23-26:  109  -0.45% w 51
+     XLK NERV n=10 +1.23%
+     XLF NERV n=13 +1.33%
+     XLE NERV n=6 +0.83%
+     XLV NERV n=6 +0.94%
+     XLY NERV n=15 -0.02%
+     XLP NERV n=6 +0.42%
+     XLI NERV n=16 -0.98%
+     XLB NERV n=13 -0.25%
+     XLU NERV n=6 +1.38%
+     SMH NERV n=12 -1.11%
+     XBI NERV n=10 +0.83%
+     KRE NERV n=10 +0.74%
+     XHB NERV n=16 +0.78%
+     XRT NERV n=13 +0.78%
+M4 S3b IBS en sectores/industrias  
+  TODOS    TOT  1042  +0.33% t +0.3 | E1 2018:  108  +0.18% w 54 | E2 19-20:  276  +0.55% w 49 | E3 21-22:  321  +0.87% w 69 | E4 23-26:  337  -0.30% w 48
+  NERVIOSO TOT   452  +0.73% t +1.9 | E1 2018:   51  +0.10% w 45 | E2 19-20:  125  +1.47% w 46 | E3 21-22:  208  +0.57% w 63 | E4 23-26:   68  +0.32% w 44
+  no NERV  TOT   590  +0.03% t -1.2 | E1 2018:   57  +0.25% w 61 | E2 19-20:  151  -0.22% w 51 | E3 21-22:  113  +1.43% w 80 | E4 23-26:  269  -0.46% w 49
+     XLK NERV n=38 +0.90%
+     XLF NERV n=27 +1.41%
+     XLE NERV n=18 +2.17%
+     XLV NERV n=23 -0.31%
+     XLY NERV n=38 +0.27%
+     XLP NERV n=18 +0.52%
+     XLI NERV n=32 +0.47%
+     XLB NERV n=37 +0.55%
+     XLU NERV n=22 -0.40%
+     SMH NERV n=38 +1.02%
+     XBI NERV n=43 +1.24%
+     KRE NERV n=37 +1.48%
+     XHB NERV n=39 -0.45%
+     XRT NERV n=42 +1.17%
+M4 S4 3 subas en sectores/industrias  
+  TODOS    TOT   448  +0.09% t -0.4 | E1 2018:   55  +0.87% w 71 | E2 19-20:  119  -0.31% w 54 | E3 21-22:  127  +1.15% w 73 | E4 23-26:  147  -0.79% w 51
+  NERVIOSO TOT   193  +0.48% t +1.0 | E1 2018:   20  +0.94% w 65 | E2 19-20:   49  -0.23% w 51 | E3 21-22:  101  +1.18% w 71 | E4 23-26:   23  -1.47% w 43
+  no NERV  TOT   255  -0.20% t -1.1 | E1 2018:   35  +0.83% w 74 | E2 19-20:   70  -0.36% w 56 | E3 21-22:   26  +0.99% w 81 | E4 23-26:  124  -0.66% w 52
+     XLK NERV n=15 +1.04%
+     XLF NERV n=16 +0.11%
+     XLE NERV n=8 +1.62%
+     XLV NERV n=9 +1.13%
+     XLY NERV n=15 +0.04%
+     XLP NERV n=10 -0.11%
+     XLI NERV n=18 -0.33%
+     XLB NERV n=11 +0.19%
+     XLU NERV n=13 -0.18%
+     SMH NERV n=17 +0.27%
+     XBI NERV n=14 +2.31%
+     KRE NERV n=16 +0.71%
+     XHB NERV n=17 +0.52%
+     XRT NERV n=14 +0.16%
+M4 M1 consenso en sectores/industrias  <<< PASA
+  TODOS    TOT   418  +0.38% t +0.7 | E1 2018:   41  +0.77% w 71 | E2 19-20:  122  +0.07% w 56 | E3 21-22:  129  +1.30% w 73 | E4 23-26:  126  -0.39% w 56
+  NERVIOSO TOT   165  +0.94% t +3.3 | E1 2018:   10  +0.64% w 50 | E2 19-20:   40  +0.99% w 62 | E3 21-22:  103  +1.30% w 72 | E4 23-26:   12  -2.06% w 17
+  no NERV  TOT   253  +0.01% t -0.8 | E1 2018:   31  +0.82% w 77 | E2 19-20:   82  -0.38% w 52 | E3 21-22:   26  +1.31% w 77 | E4 23-26:  114  -0.22% w 60
+     XLK NERV n=12 +0.92%
+     XLF NERV n=14 +1.18%
+     XLE NERV n=4 +2.63%
+     XLV NERV n=7 +1.21%
+     XLY NERV n=14 -0.42%
+     XLP NERV n=5 +0.33%
+     XLI NERV n=15 +0.21%
+     XLB NERV n=13 +0.45%
+     XLU NERV n=6 -0.19%
+     SMH NERV n=17 +1.56%
+     XBI NERV n=13 +1.39%
+     KRE NERV n=13 +1.42%
+     XHB NERV n=16 +1.47%
+     XRT NERV n=16 +1.16%
+
+=== M5 cartera S1+S3b+S4 en indices, solo NERVIOSO, $10k por senal, 1 posicion por ETF ===
+  165 trades, total $+10,227, peor caida acumulada $-6,058, peor trade $-897
+   2018:  14 trades $     +68  win  43%
+   2019:   9 trades $    -454  win  44%
+   2020:  34 trades $  +6,730  win  41%
+   2021:   1 trades $     -65  win   0%
+   2022:  83 trades $  +4,022  win  58%
+   2023:   3 trades $    -405  win   0%
+   2025:  17 trades $  +1,310  win  47%
+   2026:   4 trades $    -980  win   0%

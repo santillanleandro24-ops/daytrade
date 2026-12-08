@@ -1,0 +1,50 @@
+dias con candidatos 465 candidatos 4899
+entradas 2025-01-02 7 6
+entradas 2025-02-10 6 5
+entradas 2025-03-27 5 5
+entradas 2025-05-12 24 8
+entradas 2025-06-17 12 8
+entradas 2025-07-24 3 1
+entradas 2025-08-28 24 21
+entradas 2025-10-03 13 12
+entradas 2025-11-11 4 3
+entradas 2025-12-17 7 5
+entradas 2026-01-26 3 2
+entradas 2026-03-03 4 1
+entradas 2026-04-08 17 12
+entradas 2026-05-13 8 4
+entradas 2026-06-18 16 12
+entradas 2026-07-27 5 5
+entradas 2026-08-31 7 4
+entradas 2026-10-06 25 22
+entradas 2026-11-10 4 2
+
+--- BASE: 1/3 a los 3 dias + BE, resto cierre < SMA10, sin filtro de mercado ---
+2025          1064 tr  win  29%  -0.029R/trade  total   -31.0R  $   -7,754  mediana -1.02R  mejor +34.8R  sin el mejor 1% -0.216R
+2026 ene-jun   728 tr  win  26%  -0.248R/trade  total  -180.6R  $  -45,145  mediana -1.02R  mejor +16.4R  sin el mejor 1% -0.378R
+2026 jul-nov   722 tr  win  24%  -0.436R/trade  total  -315.1R  $  -78,763  mediana -1.03R  mejor +13.9R  sin el mejor 1% -0.544R
+por mes R: 25-01:-39 25-02:-12 25-03:-26 25-04:-11 25-05:+71 25-06:+37 25-07:-37 25-08:+53 25-09:+27 25-10:-30 25-11:-11 25-12:-54 26-01:+5 26-02:-48 26-03:-56 26-04:+27 26-05:-24 26-06:-84 26-07:-60 26-08:-59 26-09:-59 26-10:-88 26-11:-51 26-12:+2
+
+--- idem + momentum market (QQQ SMA10>SMA20, ambas subiendo) ---
+2025           663 tr  win  29%  +0.050R/trade  total   +33.3R  $   +8,318  mediana -1.02R  mejor +29.4R  sin el mejor 1% -0.122R
+2026 ene-jun   374 tr  win  30%  -0.071R/trade  total   -26.5R  $   -6,629  mediana -1.02R  mejor +16.4R  sin el mejor 1% -0.180R
+2026 jul-nov   240 tr  win  25%  -0.295R/trade  total   -70.7R  $  -17,686  mediana -1.03R  mejor +13.9R  sin el mejor 1% -0.401R
+por mes R: 25-02:-7 25-04:-31 25-05:+80 25-06:+37 25-07:-37 25-08:+9 25-09:+48 25-10:-30 25-11:+2 25-12:-39 26-01:-13 26-02:-3 26-03:-2 26-04:+51 26-05:-24 26-06:-36 26-08:+16 26-09:-27 26-10:-60
+
+--- momentum market, parcial a los 5 dias ---
+2025           652 tr  win  25%  +0.053R/trade  total   +34.4R  $   +8,605  mediana -1.02R  mejor +30.1R  sin el mejor 1% -0.140R
+2026 ene-jun   372 tr  win  25%  -0.083R/trade  total   -30.8R  $   -7,706  mediana -1.02R  mejor +17.0R  sin el mejor 1% -0.196R
+2026 jul-nov   235 tr  win  22%  -0.319R/trade  total   -75.0R  $  -18,754  mediana -1.03R  mejor +10.7R  sin el mejor 1% -0.410R
+por mes R: 25-02:-10 25-04:-31 25-05:+103 25-06:+29 25-07:-44 25-08:+10 25-09:+49 25-10:-29 25-11:+4 25-12:-47 26-01:-12 26-02:-3 26-03:-2 26-04:+54 26-05:-29 26-06:-39 26-08:+11 26-09:-29 26-10:-57
+
+--- momentum market, trailing SMA20 ---
+2025           642 tr  win  29%  +0.254R/trade  total  +162.7R  $  +40,687  mediana -1.02R  mejor +53.5R  sin el mejor 1% -0.081R
+2026 ene-jun   358 tr  win  30%  +0.008R/trade  total    +2.8R  $     +688  mediana -1.02R  mejor +26.9R  sin el mejor 1% -0.180R
+2026 jul-nov   237 tr  win  24%  -0.270R/trade  total   -64.0R  $  -16,005  mediana -1.03R  mejor +19.5R  sin el mejor 1% -0.427R
+por mes R: 25-02:-11 25-04:-32 25-05:+187 25-06:+43 25-07:-21 25-08:+25 25-09:+52 25-10:-41 25-11:+1 25-12:-41 26-01:-15 26-02:-3 26-03:-2 26-04:+78 26-05:-23 26-06:-33 26-08:+23 26-09:-26 26-10:-61
+
+--- sin filtro de mercado, trailing SMA20 ---
+2025          1031 tr  win  29%  +0.072R/trade  total   +74.5R  $  +18,622  mediana -1.02R  mejor +53.5R  sin el mejor 1% -0.235R
+2026 ene-jun   703 tr  win  26%  -0.256R/trade  total  -179.8R  $  -44,953  mediana -1.02R  mejor +26.9R  sin el mejor 1% -0.430R
+2026 jul-nov   709 tr  win  23%  -0.471R/trade  total  -334.0R  $  -83,489  mediana -1.03R  mejor +19.5R  sin el mejor 1% -0.606R
+por mes R: 25-01:-40 25-02:-18 25-03:-34 25-04:-4 25-05:+176 25-06:+42 25-07:-21 25-08:+66 25-09:+36 25-10:-45 25-11:-15 25-12:-67 26-01:-4 26-02:-54 26-03:-65 26-04:+55 26-05:-23 26-06:-89 26-07:-59 26-08:-58 26-09:-71 26-10:-95 26-11:-53 26-12:+2

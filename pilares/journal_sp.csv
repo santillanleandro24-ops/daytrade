@@ -1,0 +1,19 @@
+Fecha,Modo,Ticker,Hora ET,Hora CT,Detectada ET,Caliente,Entrada,Stop,Acciones,Salida A,Salida B,Hora salida ET,Motivo salida,R,$,Pierna,Retroceso,Trade del dia
+2026-11-16,replay SIP,CLRO,07:01,06:01,,RUN,5.1797,4.5716,822,4.9538,4.9538,08:01,Tiempo,-0.37,-185.69,4.02->5.89,64%,1
+2026-11-18,replay SIP,GMM,07:05,06:05,,RUN,1.84,1.617,2242,1.597,1.597,07:09,A stop / B stop,-1.09,-544.81,1.42->2.11,51%,1
+2026-11-27,replay SIP,RETO,07:13,06:13,,RS+RUN,4.95,4.5743,1330,5.7014,4.93,07:16,A +2R / B BE/trail,0.97,486.38,4.00->5.95,70%,1
+2026-11-27,replay SIP,UFG,07:53,06:53,,RS,2.32,2.1149,2437,2.7302,3.06,08:05,A +2R / B BE/trail,2.8,1401.52,1.75->3.00,67%,2
+2026-12-02,replay SIP,BYAH,07:04,06:04,,RUN,2.1,1.84,1923,1.94,1.94,07:14,Bailout 10 min,-0.62,-307.68,1.55->2.55,67%,1
+2026-12-02,replay SIP,JEM,08:00,07:00,,RUN,24.16,20.779,147,21.98,21.98,08:10,Bailout 10 min,-0.64,-320.46,16.07->31.80,53%,2
+2026-12-03,replay SIP,LAES,07:01,06:01,,RUN,4.0901,3.673,1198,4.23,4.23,07:11,Bailout 10 min,0.34,167.6,3.32->4.53,61%,1
+2026-12-08,replay SIP,TWG,09:39,08:39,,RUN,3.26,2.875,1298,3.0268,3.0268,09:49,Bailout 10 min,-0.61,-302.69,2.60->3.55,54%,1
+2026-11-17,replay SIP,(sin trades),,,,,,,,,,,,0,0,,,
+2026-11-19,replay SIP,(sin trades),,,,,,,,,,,,0,0,,,
+2026-11-20,replay SIP,(sin trades),,,,,,,,,,,,0,0,,,
+2026-11-23,replay SIP,(sin trades),,,,,,,,,,,,0,0,,,
+2026-11-24,replay SIP,(sin trades),,,,,,,,,,,,0,0,,,
+2026-11-25,replay SIP,(sin trades),,,,,,,,,,,,0,0,,,
+2026-11-30,replay SIP,(sin trades),,,,,,,,,,,,0,0,,,
+2026-12-01,replay SIP,(sin trades),,,,,,,,,,,,0,0,,,
+2026-12-04,replay SIP,(sin trades),,,,,,,,,,,,0,0,,,
+2026-12-07,replay SIP,(sin trades),,,,,,,,,,,,0,0,,,

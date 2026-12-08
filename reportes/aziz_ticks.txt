@@ -1,0 +1,65 @@
+0 2025-09-03 SOC
+  raro: 2026-02-11 LPLA lado -1 nivel 359.23 fill tick 358.52 barra (363.105, 363.11, 354.4718, 355.78) ATR 18.19 R ticks 10.9
+  raro: 2026-02-24 OPCH lado 1 nivel 35.5 fill tick 35.5 barra (34.585, 35.5, 34.575, 34.925) ATR 0.96 R ticks -6.09
+  raro: 2025-06-16 NN lado 1 nivel 13.74 fill tick 13.76 barra (13.575, 13.79, 13.575, 13.79) ATR 0.73 R ticks 9.82
+50 2026-09-03 FIVE
+  raro: 2025-03-20 PII lado 1 nivel 40.82 fill tick 40.83 barra (40.6819, 41.3, 40.66, 41.13) ATR 2.5 R ticks 5.29
+  raro: 2025-02-20 W lado -1 nivel 48.7325 fill tick 48.7 barra (48.8798, 48.8999, 48.02, 48.09) ATR 2.72 R ticks 9.54
+  raro: 2026-02-06 CRBG lado 1 nivel 30.505 fill tick 30.51 barra (30.37, 30.51, 30.34, 30.465) ATR 0.91 R ticks 7.09
+  raro: 2025-10-01 AZN lado 1 nivel 81.27 fill tick 81.29 barra (81.14, 81.35, 81.14, 81.34) ATR 1.49 R ticks 20.45
+  raro: 2026-02-03 VERX lado -1 nivel 17.95 fill tick 17.92 barra (17.92, 17.92, 17.81, 17.845) ATR 0.75 R ticks 27.19
+100 2025-09-17 NVST
+  raro: 2025-12-04 NCNO lado -1 nivel 26.5 fill tick 26.5 barra (26.62, 26.62, 25.97, 26.07) ATR 0.77 R ticks 27.89
+  raro: 2026-05-18 DLO lado 1 nivel 10.84 fill tick 10.84 barra (10.825, 10.93, 10.825, 10.93) ATR 0.67 R ticks 10.03
+150 2025-03-31 RKT
+  raro: 2025-04-08 LEVI lado -1 nivel 14.326 fill tick 14.325 barra (14.38, 14.38, 14.18, 14.18) ATR 0.76 R ticks 24.93
+  raro: 2026-10-15 DFH lado 1 nivel 8.05 fill tick 8.05 barra (8.01, 8.07, 8.01, 8.02) ATR 0.68 R ticks 5.54
+  raro: 2025-05-05 OGN lado -1 nivel 9.125 fill tick 9.12 barra (9.15, 9.17, 9.1152, 9.12) ATR 0.78 R ticks 5.02
+  raro: 2025-04-23 NVAX lado 1 nivel 7.58 fill tick 7.58 barra (7.54, 7.78, 7.12, 7.6) ATR 0.67 R ticks -6.93
+  raro: 2025-06-24 MBLY lado 1 nivel 17.12 fill tick 17.12 barra (17.02, 17.23, 17.02, 17.23) ATR 0.83 R ticks 9.73
+  raro: 2025-07-17 MAN lado -1 nivel 45.23 fill tick 45.12 barra (45.25, 45.25, 44.93, 44.95) ATR 1.56 R ticks 4.75
+200 2025-11-12 LEGN
+  raro: 2026-04-13 EXLS lado 1 nivel 29.76 fill tick 29.76 barra (29.74, 29.76, 29.74, 29.76) ATR 0.97 R ticks 3.21
+  raro: 2025-02-13 CGNX lado -1 nivel 36.515 fill tick 36.5 barra (36.85, 36.97, 36.39, 36.5082) ATR 1.11 R ticks 24.27
+  raro: 2026-10-14 SSRM lado -1 nivel 31.395 fill tick 31.38 barra (31.38, 31.39, 31.15, 31.16) ATR 1.49 R ticks 4.51
+  raro: 2026-03-02 AR lado -1 nivel 37.74 fill tick 37.74 barra (37.81, 37.87, 37.66, 37.74) ATR 1.56 R ticks 4.25
+  raro: 2025-10-28 ARE lado -1 nivel 63.56 fill tick 63.56 barra (63.63, 63.64, 63.55, 63.55) ATR 1.97 R ticks 3.06
+  raro: 2025-10-29 NI lado -1 nivel 43.8 fill tick 43.8 barra (43.8, 43.81, 43.44, 43.635) ATR 0.79 R ticks 16.59
+  raro: 2025-05-01 ALKS lado 1 nivel 29.09 fill tick 29.12 barra (28.85, 29.12, 28.82, 29.12) ATR 0.94 R ticks 15.08
+  raro: 2025-02-12 LYFT lado 1 nivel 12.71 fill tick 12.71 barra (12.705, 12.885, 12.69, 12.8748) ATR 0.74 R ticks 7.17
+  raro: 2025-03-20 XHLD lado -1 nivel 19.8 fill tick 19.8 barra (20.03, 20.25, 18.9, 19.2) ATR 3.45 R ticks 13.99
+  raro: 2026-04-09 CRI lado 1 nivel 36.03 fill tick 36.03 barra (35.88, 36.04, 35.865, 36) ATR 1.48 R ticks 5.02
+250 2026-10-16 AA
+  raro: 2025-04-02 IONS lado 1 nivel 27.33 fill tick 27.36 barra (27.36, 27.5, 27.33, 27.5) ATR 1.35 R ticks 10.03
+  raro: 2025-06-03 AMTM lado 1 nivel 19.71 fill tick 19.73 barra (19.645, 19.75, 19.645, 19.725) ATR 0.97 R ticks 16.43
+  raro: 2026-09-25 MGM lado -1 nivel 33.86 fill tick 33.86 barra (33.92, 33.93, 33.851, 33.86) ATR 1.15 R ticks 11.11
+300 2025-10-03 OCUL
+  raro: 2026-08-03 TWST lado 1 nivel 85.96 fill tick 86.1 barra (84.7075, 86.7, 84.7075, 86.285) ATR 6.43 R ticks 23.26
+  raro: 2026-02-09 VNET lado 1 nivel 11.58 fill tick 11.5995 barra (11.55, 11.67, 11.55, 11.645) ATR 0.81 R ticks 3.0
+350 2025-05-28 NVTS
+  raro: 2026-04-16 VSH lado 1 nivel 25.06 fill tick 25.06 barra (25.06, 25.21, 25.05, 25.115) ATR 1.04 R ticks 11.44
+  raro: 2026-11-11 LEGN lado -1 nivel 20.11 fill tick 20.1 barra (20.1, 20.1, 19.9, 19.92) ATR 1.56 R ticks 3.58
+  raro: 2026-04-30 HESM lado 1 nivel 38.33 fill tick 38.38 barra (38.38, 38.38, 38.32, 38.37) ATR 0.86 R ticks 8.26
+  raro: 2025-10-29 FOUR lado -1 nivel 71.52 fill tick 71.5046 barra (71.97, 72.03, 71.5044, 71.51) ATR 2.32 R ticks 6.11
+  raro: 2026-05-08 UPWK lado 1 nivel 8.2399 fill tick 8.25 barra (8.06, 8.3, 8.06, 8.275) ATR 0.5 R ticks 11.21
+400 2026-04-08 SNEX
+  raro: 2025-12-24 HLF lado 1 nivel 13.95 fill tick 13.95 barra (13.87, 13.97, 13.87, 13.965) ATR 0.61 R ticks 3.63
+  raro: 2026-02-20 EVER lado 1 nivel 14.375 fill tick 14.38 barra (14.19, 14.38, 14.18, 14.3) ATR 1.19 R ticks 9.19
+  raro: 2025-01-14 AEHR lado -1 nivel 12.23 fill tick 12.22 barra (12.35, 12.35, 11.8, 11.8498) ATR 1.45 R ticks 3.81
+  raro: 2026-08-24 USDE lado -1 nivel 7.2535 fill tick 7.253 barra (7.405, 7.419, 7.0916, 7.2) ATR 0.75 R ticks 13.58
+  raro: 2026-06-30 MLYS lado -1 nivel 25.69 fill tick 25.56 barra (25.89, 26.04, 25.56, 25.56) ATR 1.2 R ticks -3.05
+450 2026-10-20 ELAN
+  raro: 2026-01-14 ORI lado 1 nivel 42.165 fill tick 42.25 barra (42.13, 42.255, 42.07, 42.255) ATR 0.98 R ticks 7.71
+  raro: 2026-08-05 SEDG lado -1 nivel 38.655 fill tick 38.65 barra (38.65, 39.015, 38.1, 38.105) ATR 3.85 R ticks 12.39
+  raro: 2026-02-06 BILL lado 1 nivel 42.55 fill tick 42.55 barra (42.4, 42.63, 42.4, 42.55) ATR 2.56 R ticks 24.62
+  raro: 2026-04-09 HUBS lado -1 nivel 211.1 fill tick 211.08 barra (211.18, 211.435, 209.11, 209.11) ATR 15.34 R ticks 3.99
+  raro: 2026-04-02 SKM lado 1 nivel 28.76 fill tick 28.76 barra (28.73, 28.85, 28.7, 28.81) ATR 1.04 R ticks 7.87
+
+Muestra 500 trades (de 7630), R/trade:
+  optimista 1m  +0.288R
+  pesimista 1m  -0.356R
+  TICKS (real)  -0.081R   win 11%   stop en el minuto de entrada 32%   slippage de entrada promedio +0.092R
+  TICKS mediana -1.07R | media sin el 1% extremo de cada lado -0.302R
+  2025           266 tr  ticks -0.103R
+  2026 ene-jun   138 tr  ticks +0.034R
+  2026 jul-nov    96 tr  ticks -0.184R

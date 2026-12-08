@@ -1,0 +1,56 @@
+"""FLATTEN: cancela todas las ordenes abiertas y cierra todas las posiciones (cuenta PAPER del experimento).
+
+Uso: python flatten.py [--force]
+Sin --force pide escribir SI. --force es solo para el cierre automatico (manage.py).
+"""
+import argparse
+import sys
+
+import requests
+
+from alpaca_common import headers, load_env, verify_account
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--force", action="store_true", help="no pedir confirmacion")
+    a = ap.parse_args()
+
+    base = load_env()  # frena si no es endpoint paper
+    acct = verify_account(base)  # frena si no es PA3YVWVSEVR7
+    h = headers()
+
+    positions = requests.get(f"{base}/v2/positions", headers=h, timeout=10).json()
+    orders = requests.get(f"{base}/v2/orders", headers=h, params={"status": "open"}, timeout=10).json()
+    print(f"Cuenta {acct['account_number']} (paper): {len(positions)} posiciones, {len(orders)} ordenes abiertas")
+    for p in positions:
+        print(f"  {p['symbol']}: {p['qty']} @ {float(p['avg_entry_price']):.2f}  "
+              f"P&L ${float(p['unrealized_pl']):,.2f}")
+
+    if not a.force:
+        try:
+            ans = input("Escribi SI para cancelar todo y cerrar todas las posiciones: ")
+        except EOFError:
+            ans = ""
+        if ans.strip() != "SI":
+            sys.exit("Cancelado. No se toco nada.")
+
+    r = requests.delete(f"{base}/v2/orders", headers=h, timeout=15)
+    r.raise_for_status()
+    canceled = r.json() if r.content else []
+    print(f"Ordenes canceladas: {len(canceled)}")
+
+    # cancel_orders=true por si quedo alguna pierna de bracket viva entre los dos llamados.
+    r = requests.delete(f"{base}/v2/positions", headers=h, params={"cancel_orders": "true"}, timeout=15)
+    r.raise_for_status()
+    closed = r.json() if r.content else []
+    if not closed:
+        print("Sin posiciones abiertas.")
+    for p in closed:
+        body = p.get("body") or {}
+        print(f"  {p.get('symbol')}: http {p.get('status')}  "
+              f"{body.get('side', '')} {body.get('qty', '')} ({body.get('type', '')}) {body.get('message', '')}")
+
+
+if __name__ == "__main__":
+    main()

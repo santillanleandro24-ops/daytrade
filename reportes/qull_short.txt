@@ -1,0 +1,71 @@
+candidatos short 4943
+entradas short 2025-01-02 3 2
+entradas short 2025-03-18 18 17
+entradas short 2025-06-03 4 2
+entradas short 2025-08-15 8 6
+entradas short 2025-10-27 6 5
+entradas short 2026-01-08 6 6
+entradas short 2026-03-23 8 7
+entradas short 2026-06-03 9 9
+entradas short 2026-08-14 5 5
+entradas short 2026-10-26 7 7
+
+--- SHORT breakdown, sin filtro, cubre con cierre > S10 ---
+2025          1775 tr  win  30%  -0.078R/trade  total  -138.4R  $  -34,601  mediana -1.02R  mejor +29.6R  sin el mejor 1% -0.212R
+2026 ene-jun  1136 tr  win  29%  -0.055R/trade  total   -63.0R  $  -15,742  mediana -1.02R  mejor +20.0R  sin el mejor 1% -0.213R
+2026 jul-nov  1260 tr  win  33%  +0.116R/trade  total  +145.6R  $  +36,402  mediana -1.02R  mejor +27.8R  sin el mejor 1% -0.053R
+por mes R: 25-01:-16 25-02:-23 25-03:+34 25-04:+27 25-05:-51 25-06:-83 25-07:-1 25-08:+5 25-09:-52 25-10:+96 25-11:-40 25-12:-35 26-01:-65 26-02:-2 26-03:+23 26-04:-10 26-05:+9 26-06:-19 26-07:-98 26-08:+4 26-09:+162 26-10:+114 26-11:-36 26-12:-0
+
+--- SHORT breakdown, HMM NERVIOSO, cubre con cierre > S10 ---
+2025           235 tr  win  30%  -0.122R/trade  total   -28.6R  $   -7,162  mediana -1.02R  mejor +11.6R  sin el mejor 1% -0.216R
+2026 ene-jun    90 tr  win  22%  -0.404R/trade  total   -36.4R  $   -9,095  mediana -1.02R  mejor +6.6R  sin el mejor 1% -0.483R
+2026 jul-nov   118 tr  win  20%  -0.502R/trade  total   -59.3R  $  -14,817  mediana -1.02R  mejor +24.9R  sin el mejor 1% -0.719R
+por mes R: 25-02:-9 25-03:-44 25-04:+49 25-10:-6 25-11:-19 26-02:-7 26-04:+3 26-06:-32 26-07:-6 26-08:-13 26-11:-40
+
+--- SHORT breakdown, HMM no CALMO, cubre con cierre > S10 ---
+2025           944 tr  win  29%  -0.139R/trade  total  -131.6R  $  -32,909  mediana -1.02R  mejor +29.6R  sin el mejor 1% -0.290R
+2026 ene-jun   786 tr  win  25%  -0.081R/trade  total   -63.9R  $  -15,965  mediana -1.02R  mejor +20.0R  sin el mejor 1% -0.233R
+2026 jul-nov   573 tr  win  31%  -0.158R/trade  total   -90.7R  $  -22,672  mediana -1.02R  mejor +24.9R  sin el mejor 1% -0.298R
+por mes R: 25-01:+6 25-02:-13 25-03:-9 25-04:+27 25-05:-34 25-06:-39 25-08:+8 25-09:-6 25-10:-12 25-11:-61 25-12:-1 26-01:+12 26-02:+4 26-03:+8 26-04:-27 26-05:-59 26-06:-2 26-07:-95 26-08:-16 26-09:+64 26-10:-7 26-11:-36 26-12:-0
+
+--- SHORT breakdown, QQQ < SMA50, cubre con cierre > S10 ---
+2025           474 tr  win  30%  -0.013R/trade  total    -6.2R  $   -1,560  mediana -1.02R  mejor +13.0R  sin el mejor 1% -0.117R
+2026 ene-jun   508 tr  win  28%  -0.091R/trade  total   -46.2R  $  -11,555  mediana -1.02R  mejor +16.9R  sin el mejor 1% -0.218R
+2026 jul-nov   471 tr  win  28%  -0.226R/trade  total  -106.6R  $  -26,638  mediana -1.02R  mejor +24.9R  sin el mejor 1% -0.385R
+por mes R: 25-01:-6 25-02:-11 25-03:+34 25-04:+27 25-05:-2 25-11:-44 25-12:-5 26-01:-17 26-02:-23 26-03:+23 26-04:-30 26-07:-59 26-08:-9 26-09:+17 26-10:-20 26-11:-36 26-12:-0
+
+--- SHORT breakdown, QQQ debil 10<20 bajando, cubre con cierre > S10 ---
+2025           325 tr  win  23%  -0.383R/trade  total  -124.6R  $  -31,155  mediana -1.02R  mejor +11.0R  sin el mejor 1% -0.478R
+2026 ene-jun   313 tr  win  33%  +0.025R/trade  total    +7.8R  $   +1,940  mediana -1.02R  mejor +17.7R  sin el mejor 1% -0.117R
+2026 jul-nov   465 tr  win  28%  -0.197R/trade  total   -91.6R  $  -22,893  mediana -1.02R  mejor +24.9R  sin el mejor 1% -0.355R
+por mes R: 25-01:-0 25-03:-45 25-04:-30 25-11:-49 26-02:+11 26-03:-16 26-04:-15 26-06:+27 26-07:-75 26-08:-1 26-09:+31 26-10:-11 26-11:-36 26-12:-0
+
+--- SHORT breakdown, sin filtro, cubre con cierre > S20 ---
+2025          1775 tr  win  30%  -0.114R/trade  total  -202.8R  $  -50,694  mediana -1.02R  mejor +29.8R  sin el mejor 1% -0.280R
+2026 ene-jun  1136 tr  win  28%  -0.084R/trade  total   -95.2R  $  -23,790  mediana -1.02R  mejor +21.1R  sin el mejor 1% -0.256R
+2026 jul-nov  1260 tr  win  33%  +0.158R/trade  total  +199.2R  $  +49,789  mediana -1.02R  mejor +28.7R  sin el mejor 1% -0.019R
+por mes R: 25-01:-21 25-02:-20 25-03:+10 25-04:+8 25-05:-57 25-06:-87 25-07:+3 25-08:+7 25-09:-70 25-10:+101 25-11:-55 25-12:-20 26-01:-64 26-02:+4 26-03:-12 26-04:-9 26-05:-13 26-06:-2 26-07:-111 26-08:+53 26-09:+171 26-10:+130 26-11:-45 26-12:-0
+
+--- SHORT breakdown, HMM NERVIOSO, cubre con cierre > S20 ---
+2025           235 tr  win  30%  -0.152R/trade  total   -35.8R  $   -8,952  mediana -1.02R  mejor +17.8R  sin el mejor 1% -0.270R
+2026 ene-jun    90 tr  win  21%  -0.504R/trade  total   -45.4R  $  -11,347  mediana -1.02R  mejor +6.4R  sin el mejor 1% -0.582R
+2026 jul-nov   118 tr  win  20%  -0.504R/trade  total   -59.5R  $  -14,881  mediana -1.02R  mejor +24.9R  sin el mejor 1% -0.721R
+por mes R: 25-02:-10 25-03:-34 25-04:+34 25-10:-7 25-11:-19 26-02:-8 26-04:-0 26-06:-37 26-07:-4 26-08:-13 26-11:-42
+
+--- SHORT breakdown, HMM no CALMO, cubre con cierre > S20 ---
+2025           944 tr  win  28%  -0.159R/trade  total  -150.1R  $  -37,513  mediana -1.02R  mejor +29.8R  sin el mejor 1% -0.325R
+2026 ene-jun   786 tr  win  25%  -0.098R/trade  total   -76.9R  $  -19,217  mediana -1.02R  mejor +21.1R  sin el mejor 1% -0.262R
+2026 jul-nov   573 tr  win  30%  -0.194R/trade  total  -110.9R  $  -27,719  mediana -1.02R  mejor +24.9R  sin el mejor 1% -0.335R
+por mes R: 25-01:+17 25-02:+5 25-03:-26 25-04:+8 25-05:-37 25-06:-35 25-08:+3 25-09:-6 25-10:-11 25-11:-73 25-12:+6 26-01:+4 26-02:+14 26-03:-3 26-04:-28 26-05:-81 26-06:+18 26-07:-108 26-08:-7 26-09:+56 26-10:-8 26-11:-45 26-12:-0
+
+--- SHORT breakdown, QQQ < SMA50, cubre con cierre > S20 ---
+2025           474 tr  win  30%  -0.112R/trade  total   -52.9R  $  -13,234  mediana -1.02R  mejor +17.8R  sin el mejor 1% -0.215R
+2026 ene-jun   508 tr  win  27%  -0.149R/trade  total   -75.6R  $  -18,890  mediana -1.02R  mejor +15.0R  sin el mejor 1% -0.292R
+2026 jul-nov   471 tr  win  28%  -0.230R/trade  total  -108.3R  $  -27,067  mediana -1.02R  mejor +24.9R  sin el mejor 1% -0.390R
+por mes R: 25-01:-7 25-02:-13 25-03:+10 25-04:+8 25-05:-2 25-11:-44 25-12:-5 26-01:-20 26-02:-11 26-03:-12 26-04:-33 26-07:-62 26-08:+2 26-09:+20 26-10:-23 26-11:-45 26-12:-0
+
+--- SHORT breakdown, QQQ debil 10<20 bajando, cubre con cierre > S20 ---
+2025           325 tr  win  23%  -0.413R/trade  total  -134.3R  $  -33,583  mediana -1.02R  mejor +17.8R  sin el mejor 1% -0.527R
+2026 ene-jun   313 tr  win  31%  +0.009R/trade  total    +2.9R  $     +733  mediana -1.02R  mejor +19.9R  sin el mejor 1% -0.160R
+2026 jul-nov   465 tr  win  27%  -0.254R/trade  total  -118.0R  $  -29,504  mediana -1.02R  mejor +24.9R  sin el mejor 1% -0.410R
+por mes R: 25-01:-1 25-03:-45 25-04:-39 25-11:-49 26-02:+23 26-03:-38 26-04:-18 26-06:+35 26-07:-91 26-08:-1 26-09:+30 26-10:-12 26-11:-45 26-12:-0

@@ -1,0 +1,376 @@
+﻿Fecha,Hora,Ticker,Motivo
+2026-10-28,08:50 CT,AXGN,Spread SIP 0.68% (luego 0.46%); HOD 46.10 rechazado 3 veces con volumen cayendo
+2026-10-28,08:50 CT,AXTI,Extendido (3 verdes) y luego perdió VWAP con volumen
+2026-10-28,08:50 CT,GEHC,Debajo de VWAP y del ORB; SPY/QQQ en contra
+2026-10-28,08:50 CT,ETSY,Debajo de VWAP y del ORB; spread IEX alto
+2026-10-28,08:50 CT,APH,Debajo de VWAP (-0.94 ATR) y del ORB
+2026-10-28,08:50 CT,BCS,Debajo de VWAP y del ORB
+2026-10-28,08:53 CT,FLEX,"Señal del vigilante falsa: extendido (3 verdes), pullback no tocó VWAP, vela de señal con volumen débil"
+2026-10-28,09:03 CT,FLEX,Perdió VWAP (09:02) y recuperó con volumen bajo; sin tendencia limpia (V 90->83.8->88.6)
+2026-10-28,09:03 CT,UCTT,Extendido (+1.21 ATR sobre VWAP) y spread SIP 0.63%
+2026-10-28,09:03 CT,STNG,Debajo de VWAP (-1.72 ATR) y spread SIP 0.67%
+2026-10-28,08:50 CT,ENPH/BSX/HOOD/SLS/GSK/LOGI/XYL,Gap/movimiento bajista; solo long
+2026-10-29,08:45 CT,TDOC,Market cap 1.44B < 2B
+2026-10-29,08:45 CT,PRCH,Spread IEX 10%
+2026-10-29,08:45 CT,CVNA,Extendido (3 verdes) y spread IEX 1.37%
+2026-10-29,08:45 CT,CMG,Extendido (3 verdes seguidas)
+2026-10-29,08:45 CT,PURR,Debajo de VWAP
+2026-10-29,08:45 CT,BHC,"Volumen IEX muy fino, venta brusca 8.55->8.37 con 31k, spread 0.24% al limite"
+2026-10-29,08:45 CT,GEN,"Rango dentro del ORB alrededor de VWAP, doble rechazo 27.80"
+2026-10-29,08:45 CT,INSM,Precio > $100 tras el gap
+2026-10-29,08:40 CT,AXGN/GMAB/ADT/ENPH/...,Scanner TV mostraba la sesion de ayer (datos demorados); no son movers de hoy
+2026-10-29,08:53 CT,ADT,"Adquisicion: precio clavado 9.88-9.93 (deal ~$10), sin recorrido intradia"
+2026-10-29,08:52 CT,NCLH,Retest ORB invalidado: cerro 1m 17.77 bajo VWAP 17.80
+2026-10-29,08:53 CT,PRCH,Spread 1.5%
+2026-10-29,09:15 CT,CVNA,Extendido +1.26 ATR sobre VWAP; vigilando pullback a VWAP
+2026-10-29,09:15 CT,BHC,Extendido (3 verdes); vigilando pullback a VWAP
+2026-10-29,09:15 CT,CMG,Debajo de VWAP
+2026-10-29,09:15 CT,PURR,Debajo de VWAP
+2026-10-29,09:15 CT,NCLH,Debajo de VWAP
+2026-10-30,09:00 CT,HTHT,"Senal VWAP del escaner pero sin tendencia (rango 48.00-48.50), volumen IEX muy bajo, spread SIP 0.27%"
+2026-10-30,09:31 CT,RIVN,"Senal VWAP con SPY -1.87 ATR bajo VWAP (mercado en contra); confirmacion debil (mecha, cierre 1c sobre maximo previo, volumen igual); rango 12.0-12.2"
+2026-10-30,09:41 CT,RKT,"Senal VWAP en rango: oscila 12.27-12.67 alrededor de VWAP desde 08:35, sin tendencia"
+2026-10-30,09:57 CT,CDNA,Senal VWAP con spread SIP 0.75% (> 0.3%); movimientos erraticos con volumen bajo
+2026-10-30,10:56 CT,RKT,"Segunda senal VWAP: vela de confirmacion con 1,000 de vol (prom 3,506), ATR 0.07 (rango), SPY -1.5 bajo VWAP"
+2026-11-02,08:40 CT,NXT,PRE-HOD con spread IEX 9.56% no verificable (SIP demorado aun en premarket) y volumen IEX ~250-500
+2026-11-02,08:42 CT,BILI,"PRE-HOD sin impulso previo: gap +6% y rango plano 13.35-13.45 desde la apertura, volumen IEX muy bajo"
+2026-11-02,08:42 CT,STM,"PRE-HOD sin impulso previo: rango de apertura 48.06-48.48, volumen IEX bajo, SOXX +0.6%"
+2026-11-02,08:44 CT,FOXA,Senal VWAP sobre rebote tras caida 66.3->64.0 (sin tendencia alcista; el pico de apertura cuenta como tendencia); spread IEX mediana 4.3% no verificable
+2026-11-02,08:46 CT,RYAAY,"PRE-HOD con volumen IEX muy bajo (198, prom 564) y spread IEX 0.90% no verificable"
+2026-11-03,08:42,FISV,PRE-HOD 08:41: perdio el higher low 56.42 antes de romper HOD 56.77; spread IEX 0.60%; con stop amplio (55.86) el target 2R queda arriba del PM high 57.59
+2026-11-03,08:43,CRWV,PRE-HOD 08:42: rompio HOD 51.95 antes de la orden; ultimo 52.34 (+0.7% sobre entrada 51.96) -> no perseguir; PM high 52.45 justo arriba
+2026-11-03,08:44,LUNR,"PRE-HOD 08:43: rango 10.35-10.425 sin volumen (vol cae vs avg5), spread IEX 0.38%"
+2026-11-03,08:44,BETA,"PRE-HOD 08:43: spread IEX 13.9% (22.75/26.16), velas saltadas, iliquida en IEX"
+2026-11-03,08:44,INIO,"PRE-HOD 08:43: spread IEX 3.7%, velas con huecos y volumen minimo"
+2026-11-03,08:47,MCHP,PRE-HOD 08:46: misma industria (Semiconductors) que INTC abierta
+2026-11-03,08:47,TXG,"PRE-HOD 08:46: spread IEX 7% (64.36/69.00), volumen IEX bajo, velas saltadas"
+2026-11-03,08:49,ON,PRE-HOD 08:48: misma industria (Semiconductors) que INTC; spread IEX 6.3%
+2026-11-03,08:54,VIAV,"VWAP 08:53: spread IEX 0.64% (29.35/29.54), volumen IEX bajo"
+2026-11-03,08:57,RSI,"ORB 08:55: spread IEX 1.7% (12.09/12.30), velas sueltas con poco volumen, HOD 12.155 arriba de la ruptura"
+2026-11-03,08:58,SRAD,VWAP 08:57: volvio debajo de VWAP (14.315 vs 14.41) antes de entrar; spread IEX 0.7%; viene cayendo desde HOD 14.975
+2026-11-03,09:02,AEHR,"PRE-HOD 09:01: spread IEX 28.9%, semis; SPY paso debajo de VWAP"
+2026-11-03,09:04,NOK,"VWAP 09:03: lateraliza 8.51-8.54 pegada a VWAP hace 8 min, sin rebote claro; ATR 0.05 -> 1 tick = 0.25R"
+2026-11-03,09:04,AMKR,"VWAP 09:03: velas sueltas con poco volumen IEX, spread 0.6% (38.39/38.62), semis con QQQ debil"
+2026-11-04,08:41,RIOT,"ORB extendido: 16.11 vs ruptura 15.84 (+1.7% chase > 0.3%), 1.4 ATR sobre VWAP"
+2026-11-04,08:43,WULF,PRE-HOD invalidado: cayo a 12.665 (bajo el stop 12.68 / VWAP) antes de enviar; consolidacion rota
+2026-11-04,08:43,BTG,ORB chase 0.4% (5.02 vs 5.00) y misma industria que KGC (oro)
+2026-11-04,08:43,EXK,ORB chase 0.9% (7.65 vs 7.58) y misma industria que KGC (metales preciosos)
+2026-11-04,08:43,PAAS,Misma industria que KGC (metales preciosos); ya 0.35% sobre HOD 40.56
+2026-11-04,08:43,SAN,ATR 0.03 y volumen 207 IEX: sin recorrido para 2R
+2026-11-04,08:44,ENPH,Spread IEX 5.55% > 0.3%
+2026-11-04,08:44,TREX,Spread IEX 1.08% > 0.3%
+2026-11-04,08:44,ING,"ATR 0.09: stop de ~0.10 bajo VWAP, sin recorrido util para 2R (igual criterio que SAN)"
+2026-11-04,08:45,BCS,ATR 0.08: sin recorrido util para 2R (igual criterio que SAN/ING)
+2026-11-04,08:45,XYZ,Spread IEX 5.68% > 0.3%
+2026-11-04,09:18,KGC,"Orden HOD cancelada sin fill: cayo a 21.08 bajo VWAP y bajo el stop 21.24, setup invalidado"
+2026-11-04,09:18,UEC,"Orden HOD cancelada sin fill: cayo a 7.60 bajo VWAP y bajo el stop 7.71, setup invalidado"
+2026-11-04,09:28,BILI,ATR 0.06 (sin recorrido para 2R) y SPY debajo de VWAP
+2026-11-04,09:31,BAC,"Misma industria que UBS (bancos, posicion abierta); SPY debajo de VWAP"
+2026-11-04,09:33,HSBC,Misma industria que UBS (bancos)
+2026-11-04,09:33,JD,ATR 0.08: sin recorrido util para 2R
+2026-11-04,09:33,RELY,Spread IEX 0.81% > 0.3%
+2026-11-05,08:50,ADMA,Spread IEX 2.61% > 0.3%; SPY debajo de VWAP haciendo minimos
+2026-11-05,08:50,ADPT,Spread IEX 3.62% > 0.3%; volumen ultima vela 352 (fino)
+2026-11-05,08:51,BSY,Spread IEX 2.04% > 0.3%
+2026-11-05,08:51,TAK,ATR 0.08: sin recorrido util para 2R
+2026-11-05,08:51,U,"HOD 48.45 es el print de apertura; rango 1m muy ancho (stop logico 46.82 -> 2R a 51.7, irreal); spread IEX 0.44-1.5%"
+2026-11-05,08:51,XERS,Spread IEX 13% > 0.3%
+2026-11-05,09:00,ACHC,Spread IEX 7.96% > 0.3%; volumen 502 (fino)
+2026-11-05,09:18,SONY,VWAP: al revisar ya estaba 27.87 bajo VWAP 27.89 (la vela de senal no se sostuvo); no se excluye por si arma otra
+2026-11-05,09:33,ALB,"VWAP: low del pullback 97.42 vs cierre 99.75 -> riesgo 2.3 (2.3 ATR), 2R pide +4.7%; spread IEX 0.36% > 0.3%"
+2026-11-05,09:56,G,Spread IEX 0.96% > 0.3%; ATR 0.10
+2026-11-05,09:56,MGNI,Spread IEX 0.96% > 0.3%
+2026-11-05,10:07,WRBY,Spread IEX 1.00% > 0.3%
+2026-11-05,10:54,LI,ATR 0.04: sin recorrido util para 2R
+2026-11-06,08:41,BB,ATR 0.11 muy chico para 2R (target 2.5 ATR)
+2026-11-06,08:41,CIFR,"VWAP: senal vieja, ya corrio a 6.19 y volvio a 6.02 (fuera de la entrada)"
+2026-11-06,08:41,AAOI,Spread IEX 9.22%
+2026-11-06,08:41,CRWV,Spread IEX 5.09%
+2026-11-06,08:41,FLY,Spread IEX 6.06%
+2026-11-06,08:41,GLXY,Spread IEX 2.73%
+2026-11-06,08:41,HPE,Spread IEX 3.55%
+2026-11-06,08:41,IREN,Spread IEX 5.94%
+2026-11-06,08:41,MP,Spread IEX 6.63%
+2026-11-06,08:41,NVTS,Spread IEX 0.36%
+2026-11-06,08:41,XE,Spread IEX 0.42%
+2026-11-06,08:57,FROG,Spread IEX 0.70%
+2026-11-06,08:57,IONQ,Spread IEX 7.98%
+2026-11-06,08:57,USAR,ATR 0.11 muy chico para 2R (target 2.4 ATR)
+2026-11-06,09:04,OKLO,Spread IEX 7.17%
+2026-11-06,09:11,HIMS,Spread IEX 5.09%
+2026-11-06,09:11,RKLB,Spread IEX 1.43% y misma industria que LUNR (aeroespacial)
+2026-11-06,09:15,RGTI,Misma industria que QBTS (pendiente) y extendido +1.65 ATR sobre VWAP
+2026-11-06,09:40,XPEV,ATR 0.06 muy chico para 2R y SPY debajo de VWAP
+2026-11-06,09:40,U,Spread IEX 1.68% y SPY debajo de VWAP
+2026-11-06,09:52,RIOT,No es pullback: viene subiendo desde abajo del VWAP (15.06) y recien lo cruza; low 15.23 lejos (stop 1 ATR)
+2026-11-06,09:53,CBRS,Spread IEX 9.19%
+2026-11-06,10:46,ASX,"No es tendencia: gap a 32.45, cayo a 30.82 y recien recupera VWAP; debajo de la apertura y semis (SMH) debiles"
+2026-11-06,10:47,MARA,ATR 0.06 en accion de $6: muy chico para 2R
+2026-11-06,11:00,INTC,"Rango lateral alrededor de VWAP (55.15-56.10) hace 1 hora, sin tendencia; semis (SMH) debajo de VWAP"
+2026-11-06,11:06,NOK,ATR 0.03 muy chico para 2R y SPY debajo de VWAP
+2026-11-06,11:10,FSLY,"Debajo de la apertura (16.62); bajada lenta de 35 min con maximos decrecientes hasta VWAP, no pullback limpio; SPY pegado al VWAP"
+2026-11-09,08:43,SGRY,"PRE-HOD con ATR 0.11 (0.4%): riesgo chico por tope notional, hay 2 ordenes HOD en espera"
+2026-11-09,08:43,INTC,PRE-HOD semis: misma industria que ASX (orden HOD en espera)
+2026-11-09,08:44,HPE,"ORB ya +0.81 ATR sobre VWAP al senalar, ORB en revision; hay 2 HOD en espera"
+2026-11-09,08:44,FPS,PRE-HOD con spread IEX 4.06% y volumen bajo
+2026-11-09,08:44,RBLX,PRE-HOD con spread IEX 0.51%
+2026-11-09,08:46,ASX,HOD: rompio sin base (toco 33.63 con 0 min de base; volvio a tocar 33.55 a las 08:45). Regla base 15 min
+2026-11-09,08:47,AG,HOD: rompio sin base (toco 15.815 con 1 min de base). Regla base 15 min
+2026-11-09,08:47,UMC,VWAP: extendido 1.14 ATR sobre VWAP al senalar
+2026-11-09,08:47,ASTS,VWAP: spread IEX 3.52%
+2026-11-09,08:48,LUNR,PRE-HOD con 5 min de base y volumen cayendo (607 vs prom 1773)
+2026-11-09,08:50,UEC,PRE-HOD: scanner 15 min pero base real 1 min (toco 7.275 a las 08:49)
+2026-11-09,08:50,AA,PRE-HOD con spread IEX 2.28%
+2026-11-09,08:50,QXO,PRE-HOD extendido 0.89 ATR y spread 0.30%
+2026-11-09,08:50,VIR,"PRE-HOD 0.30 bajo HOD con 9 min de base; cupo de trades (CNH, TTD, DB)"
+2026-11-09,08:52,EQX,VWAP: misma industria que CDE (mineras)
+2026-11-09,08:52,EXK,PRE-HOD minera: misma industria que CDE
+2026-11-09,08:52,HL,PRE-HOD minera: misma industria que CDE
+2026-11-09,08:52,NG,"PRE-HOD minera, spread 0.30% y volumen bajo"
+2026-11-09,08:52,IONQ,"PRE-HOD: cupo de 4 trades del dia ocupado (CNH, TTD, DB, CDE)"
+2026-11-09,08:52,NOK,VWAP: extendido 1.95 ATR
+2026-11-09,08:52,TECK,"VWAP: minera, misma industria que CDE; volumen bajo"
+2026-11-10,08:44,SKM,ORB con spread IEX 19.69% y volumen IEX bajo
+2026-11-10,08:52,ASX,"PRE-HOD: ya rompio HOD 36.09 a las 08:45-08:51 sin base (base 0, nuevo max 36.295); spread IEX 0.39%"
+2026-11-10,08:45,CSQR,PRE-HOD con spread IEX 21% y volumen bajo
+2026-11-10,09:01,EMBJ,PRE-HOD con spread IEX 18.19%; extendido 0.85 ATR
+2026-11-10,09:26,ASX,"VWAP senal 09:19 (low 36.20) invalidada: a las 09:24 perdio el low y toco VWAP 36.10; maximos decrecientes desde 36.955, rebote sin confirmar"
+2026-11-10,09:58,MARA,"VWAP con SPY claramente en contra (cayo de 752.08 a 746, debajo de VWAP 748.69); MARA perforo VWAP a las 09:56; spread 0.27%"
+2026-11-10,10:39,AAON,"VWAP con spread IEX 10.14%, volumen IEX bajo (802) y SPY debajo de VWAP"
+2026-11-11,08:50,CRWV,"Debajo de VWAP (-0.29 ATR), dentro del ORB; spread IEX 2.1%; SPY/QQQ debajo de VWAP"
+2026-11-11,08:50,AMKR,"Debajo de VWAP, volumen bajando; spread IEX 4.7%"
+2026-11-11,08:50,IREN,Debajo de VWAP (-1.61 ATR) y del ORB
+2026-11-11,08:50,RKLB,"Sobre VWAP pero sin ruptura (dentro del ORB), volumen bajando, spread IEX 0.56%; QQQ -1.3 ATR bajo VWAP"
+2026-11-11,08:50,AXTI,"Debajo de VWAP, volumen bajando; spread IEX 3.2%"
+2026-11-11,08:50,RGTI,Debajo de VWAP y del ORB
+2026-11-11,08:52,UMC,"VWAP: no es pullback en tendencia; maximos decrecientes 15.92->15.58, reclamo de VWAP desde abajo; SPY/QQQ debajo de VWAP"
+2026-11-11,08:52,ZETA,"PRE-HOD 37.66: perdiendo fuerza (37.27->37.11), volumen ultima vela 256; preferido RKLB"
+2026-11-11,08:58,CRWV,"PRE-HOD: ya rompio a 57.95 y fue rechazada (mecha larga), corrida ~3 ATR en 8 min; riesgo fake BO alto"
+2026-11-11,08:58,FRVO,"VWAP: perdio VWAP (11.87 vs 11.97), spread SIP 0.57%, volumen IEX bajo"
+2026-11-11,08:59,BB,VWAP: no es pullback en tendencia; cayo de HOD 9.82 a 9.39-9.45 (debajo de VWAP) y recien reclama VWAP; volumen 5m bajando
+2026-11-11,09:00,CBRS,"VWAP: spread SIP 0.39%, volumen IEX muy bajo, movimiento lateral sin confirmacion"
+2026-11-11,09:00,FRO,"VWAP: no toco VWAP de verdad (low 45.15 vs VWAP 45.02, dist +1.5 ATR = extendido)"
+2026-11-11,09:02,USAR,"ORB 8.34: precio ya en 8.41 (+0.8% sobre entrada, no perseguir); HOD 8.54 previo como resistencia antes del 2R; volumen 5m bajando"
+2026-11-11,09:02,HUT,"VWAP: spread SIP 0.37%, volumen IEX muy bajo"
+2026-11-11,09:03,QBTS,"VWAP: lateral/bajista 10.99->10.67, sin tendencia previa clara; rebote debil"
+2026-11-11,09:03,STM,"VWAP: venia de abajo (45.41) reclamando VWAP, volumen IEX bajo; ademas semis con INTC"
+2026-11-11,09:05,CORZ,VWAP: cayo debajo de VWAP (13.70) y recien reclama; no es pullback en tendencia
+2026-11-11,09:05,AXTI,"PRE-HOD: semiconductores (ya hay INTC abierta, una por industria); spread IEX 13.6%"
+2026-11-11,09:07,MARA,"VWAP: lateral alrededor de VWAP (7.46-7.79), sin tendencia previa; SPY debajo de VWAP"
+2026-11-11,09:07,WULF,"VWAP: chop alrededor de VWAP 13.06-13.49, sin tendencia; SPY debajo de VWAP"
+2026-11-11,09:07,NVTS,PRE-HOD: semiconductores con INTC abierta (una por industria); consolidacion solo 8 min
+2026-11-11,09:08,AAOI,"PRE-HOD 54.05: estructura en V (cayo a 51.95 tras el HOD), volumen IEX muy bajo, spread SIP 0.28%; SPY debajo de VWAP"
+2026-11-11,09:08,CIFR,"VWAP: venia de abajo (6.85), rebote ya rechazado 7.09->7.01; cripto-mineras en chop"
+2026-11-11,09:08,FPS,"VWAP: reclamo desde abajo (22.79), volumen IEX bajo, spread SIP 0.26%"
+2026-11-11,09:09,ASTS,VWAP: aeroespacial/espacio con RKLB abierta (una por industria); spread IEX 8%; SPY debajo de VWAP
+2026-11-11,09:09,RUM,"VWAP: extendido (+1.11 ATR sobre VWAP), spread 0.36%, precio cerca de $5"
+2026-11-11,09:18,IREN,"VWAP: estuvo debajo de VWAP casi toda la sesion (20.27-20.70), chop alrededor de VWAP; no es pullback en tendencia; SPY debajo de VWAP"
+2026-11-11,09:24,RIG,"VWAP: extendido (+1.05 ATR), precio 5.37 cerca del minimo $5, ATR 0.03 (rango minimo); SPY debajo de VWAP"
+2026-11-11,09:29,APLD,VWAP: estuvo debajo de VWAP 45 min (17.47-17.60) y recien reclama; sin tendencia previa
+2026-11-12,08:36,CRWV,ORB roto pero extendido 2.9 ATR sobre VWAP y rango ORB 3.65 (riesgo enorme); esperar pullback a VWAP
+2026-11-12,08:36,AZTA,"Gap +15% pero debajo de VWAP, poco volumen"
+2026-11-12,08:36,ERAS,"Debajo de VWAP, sin fuerza"
+2026-11-12,08:47,SMCI,HOD 27.995 roto a las 08:46 con 5 min de base (<15): rompio sin base
+2026-11-12,08:48,IREN,"HOD 19.52 roto 08:48 con 8 min de base (<15): rompio sin base, no se envio (paper ni real)"
+2026-11-12,09:18,CRWV,"Pullback VWAP valido (rebote 09:13-09:15 con volumen) pero NO PERSEGUIR: ultimo 0.3-0.6% sobre entrada 55.00/55.10 al enviar; 09:17 toco 55.085 (una limit en espera habria llenado), 09:18 a 55.68"
+2026-11-12,09:32,SMCI,"HOD 28.34: base perdio su piso (27.91 < stop 28.00) con volumen y QQQ bajo VWAP antes de los 15 min; scripts frenados a pedido de Lean (paper y real), no se envio nada"
+2026-11-12,09:42,INTC,REAL: clic 09:42:29 pero NO PERSEGUIR (precio >0.3% sobre limit 60.70 al ejecutar) (paper: limit 60.70 enviada 09:41, nunca llenó)
+2026-11-12,09:53,SMCI,"REAL: stop-limit 28.35 RECHAZADO por Alpaca (clic 09:53:53, precio ya en 28.35 al enviar); paper lleno 28.3475. Reintento no valido (nuevo HOD, base 0 min)"
+2026-11-13,08:36,LUNR,"Gap +7.7%: ORB 5m 13.44/12.55 fallo, cayo a 12.45 bajo ORB y bajo VWAP 13.01"
+2026-11-13,08:36,KDP,"ORB 5m roto (36.30 > 36.19, sobre VWAP, volumen sube) pero QQQ -1.2 ATR bajo VWAP y en LOD: regla de cuidado (longs solo con QQQ sobre VWAP)"
+2026-11-13,08:59,KDP,"HOD 36.865 (base desde 08:50): base perdio su piso (36.49 < stop 36.54) antes de los 15 min; scripts frenados a pedido de Lean (paper y real), nada enviado"
+2026-11-16,08:57,SMCI,"HOD 25.795 roto 08:57 con 10 min de base (<15): rompio sin base, no se envio (paper ni real; Lean hizo clic 08:55:37)"
+2026-11-16,09:15,TSN,"VWAP: toco VWAP 63.98 con volumen secandose (retroceso 26%), sin vela de rebote; 09:14 rompio el VWAP con volumen a 63.43 (habria tocado stop 63.70)"
+2026-11-16,09:05,SMCI,VWAP: tras fallar la ruptura de 25.87 volvio al VWAP 25.54 y lo perdio con volumen (25.36); sin rebote
+2026-11-16,09:00,INTC,VWAP: retroceso al VWAP 56.33 y lo perdio (55.93) sin rebote
+2026-11-16,10:01,KDP,HOD: perdio el piso de la base 36.71 antes de romper 36.93; orden cancelada
+2026-11-17,08:38,NKE,ORB REAL: polling frenado (aprobado por Lean) tras fake breakout; paper ya salio en stop -0.90R
+2026-11-17,08:43,AS,HOD 31.65 roto sin base 15 min (max previo 31.50 08:36) y extendida 1.1 ATR sobre VWAP
+2026-11-17,08:43,PCG,rompio ORB 13.56 con volumen bajo y extendida 1.0 ATR
+2026-11-18,09:02,BRBR,"Perdio VWAP, retroceso 137% de la suba del dia; antes extendida (3 verdes) sin base para HOD"
+2026-11-18,09:59,BRBR,"2do intento: extendida debajo de HOD 14.02, luego retroceso 56% (>49%) sin rebote"
+2026-11-18,09:57,RBLX,"Rompio HOD 46.99 extendida 2.5 ATR sobre VWAP; no se persigue, esperar retest"
+2026-11-18,10:22,CMG,"Puntaje ~42: pullback VWAP limpio pero rebote sin volumen, QQQ/SPY nuevos minimos, 2R pegado al HOD"
+2026-11-19,08:43,IREN,"Pre-HOD 16.41: rompio a 16.45 sin base de 15 min (regla base) y quedo extendido 1.4 ATR sobre VWAP; SPY debajo de VWAP"
+2026-11-19,08:43,RIOT,"Mineras: una por industria (se priorizo IREN); VWAP 15 min +1.0%, low perforo VWAP"
+2026-11-19,08:43,CIFR,"Mineras: una por industria; volumen bajando"
+2026-11-19,08:43,MARA,"Mineras: una por industria; ATR 0.07"
+2026-11-19,08:43,FSLY,"ORB con spread IEX 14% y volumen minimo"
+2026-11-19,08:45,APLD,"Pre-HOD 15.60: rompio a 15.63 sin base de 15 min"
+2026-11-19,08:45,WULF,"Minera: una por industria"
+2026-11-19,08:45,MSTR,"Spread IEX 1.18% y volumen minimo"
+2026-11-19,08:45,INTC,"Ya cerro sobre el HOD 58.88, ~1 ATR sobre VWAP"
+2026-11-19,08:46,GLXY,"Pullback VWAP con spread IEX 0.50% y volumen minimo; SPY debajo de VWAP"
+2026-11-19,08:46,TU,"Pre-HOD con solo 5 min de base, ATR 0.10; SPY volvio a caer debajo de VWAP"
+2026-11-19,08:48,CRWV,"Aprobada en paper; rompio sin base dos veces (52.19 y 52.25) antes de 15 min; SPY marcando minimos debajo de VWAP. No se envio."
+2026-11-19,08:48,BABA,"Pre-HOD con spread IEX 1.43%; SPY en minimos debajo de VWAP"
+2026-11-19,08:50,RGTI,"Puntaje ~50: pullback VWAP con rebote sin volumen (1.1x, 5m bajando), HOD 9.05 antes del target 2R 9.10, VWAP 15 min +0.64%"
+2026-11-19,09:01,HPE,"Pullback VWAP sin tocar VWAP (low 47.65 vs 47.53, 0.3 ATR), cierre a 0.98 ATR sobre VWAP, spread IEX 4.39%; SPY debajo de VWAP"
+2026-11-19,09:05,MXL,"Pre-HOD falso: HOD real (SIP) 52.40 no 51.98 de IEX; spread SIP 0.50% > 0.3%; volumen IEX minimo; SPY debajo de VWAP"
+2026-11-23,08:46,CDE,Pullback VWAP puntaje 38: VWAP bajando -1.41% en 15 min, debajo del ORB, target 2R justo en el HOD 11.88, SPY/QQQ debajo de VWAP; Lean decidio pasar
+2026-11-23,08:51,RIVN,"Pullback VWAP: ya volvio debajo del VWAP (11.11 vs 11.13) al analizar, retroceso 64% de la subida (ganadoras <=49%), volumen 5m bajando, vela de senal con volumen apenas sobre el promedio"
+2026-11-23,08:58,NOK,"Pre-HOD 7.66 tras 24 min de base, pero Extendido (1.1 ATR sobre VWAP): regla no entrar en la ruptura; VWAP 15 min -0.19%; precio ~$7.6"
+2026-11-23,08:54,NU,"Pullback VWAP puntaje 42: stop 5 centavos (0.5 ATR), vol 5m bajando, SPY debajo de VWAP; al revisar ya estaba +0.42% sobre la entrada (no perseguir)"
+2026-11-23,08:59,IREN,"Pullback VWAP puntaje 50: VWAP bajando -0.83%, retroceso 50% (limite 49%), vol 5m bajando; Lean eligio INTC sola"
+2026-11-23,09:00,NVTS,"Pullback VWAP puntaje 40: spread IEX 0.27%, poco volumen, misma industria que INTC (semis); Lean eligio INTC sola"
+2026-11-23,09:01,UMC,"Pullback VWAP (vela 2.9x vol, spread 0.07%): misma industria que INTC (semis), una posicion por industria"
+2026-11-23,09:12,WULF,"Pullback VWAP: retroceso 134% de la subida del dia (ganadoras <=49%), vol 5m bajando, vela de senal 1.1x vol"
+2026-11-23,09:12,RKLB,"Pullback VWAP puntaje 45: debajo del ORB, VWAP -0.20%, poco volumen IEX (spread SIP 0.08% ok); Lean la paso, anotada en sombra.csv"
+2026-11-23,09:15,IONQ,"Pullback VWAP: retroceso 111% de la subida del dia (ganadoras <=49%), vela de senal 1.06x vol, vol 5m bajando"
+2026-11-23,09:18,SNDK,"Pullback VWAP: retroceso 982% de la subida del dia (ganadoras <=49%), debajo del ORB, vol 5m bajando; spread SIP 0.14% ok"
+2026-11-23,09:18,APLD,"Pullback VWAP: retroceso 62% (ganadoras <=49%), VWAP -0.24%, al analizar ya +0.48% sobre la entrada 14.55 (no perseguir)"
+2026-11-23,09:19,CIFR,"Pullback VWAP: retroceso 88% (ganadoras <=49%), VWAP -0.50% en 15 min, vela de senal 1.1x vol"
+2026-11-23,09:21,SOFI,"Pullback VWAP puntaje 46: 1 ATR sobre VWAP, low 13.51 no toco VWAP 13.47, target sobre HOD; Lean la paso, anotada en sombra.csv"
+2026-11-23,09:22,BMNR,"Pullback VWAP: retroceso 116% de la subida del dia (ganadoras <=49%), VWAP -0.20%"
+2026-11-23,09:27,QBTS,"Pullback VWAP: retroceso 87% (ganadoras <=49%), Extendido (3 verdes 5m seguidas), vol 5m bajo"
+2026-11-23,09:32,MSTR,"Pullback VWAP: Extendido (4 verdes 5m seguidas), debajo del ORB, ya +0.27% sobre la senal, vol 5m bajando"
+2026-11-24,08:41,A,"PRE-HOD puntaje ~38, pasada por Lean: base 9 min (<15), retroceso 61% (>49%), vela de senal sin volumen IEX, PM high 189 antes del 2R, >$100 solo paper, QQQ debajo VWAP bajando"
+2026-11-24,08:41,AAOI,"PRE-HOD puntaje ~32, pasada por Lean: base 9 min (<15), retroceso 68% (>49%), volumen bajo, spread IEX 1.48%, QQQ debajo VWAP bajando, sin catalizador"
+2026-11-24,09:05,ANF,"HOD tras base 17 min (08:47-09:04) rompio 173.14 a las 09:04 sin volumen (939 vs prom 972, pide 1.5x); al revisar ultimo 173.71 = 0.32% sobre entrada: FRENO no perseguir. Puntaje ~70. Lean la habia operado a mano en Reddit (+$458)"
+2026-11-24,09:14,BBY,"Pullback VWAP puntaje ~45, pasada por Lean: extendida (3 verdes 5m), retroceso 114% (PM 104 devuelto), 2R 100.92 sobre el HOD 100.59 y PM high 104 arriba; vol 2x y VWAP plano a favor; Black Friday/resultados sin verificar"
+2026-11-24,09:21,ASO,"PRE-HOD puntaje ~35, pasada por Lean: base 7 min (<15), vela de senal sin volumen (202 vs 624), SPY y QQQ debajo del VWAP, spread IEX 16% sin dato confiable; Black Friday a favor"
+2026-11-25,08:55,BZ,"PRE-HOD puntaje ~51, aprobada por Lean en paper (juntar datos) pero order.py no la envio: rompio el HOD 13.935 con 0 min de base nueva (<15). Resultados Q3 hoy premarket sin verificar; SPY debajo del VWAP, QQQ -4%"
+2026-11-25,08:55,LI,"Pullback VWAP puntaje ~48 (<50), pasada: ya 0.3% sobre la entrada (no perseguir), sin catalizador, VWAP con pendiente +0.41%, SPY/QQQ debajo del VWAP"
+2026-11-25,09:03,SNY,"Pullback VWAP puntaje ~53, pasada por Lean: retroceso 73% (>49%), vela de senal 1.1x vol, rango chico con HOD 53.97 y PM high 54.01 arriba del target 53.92; catalizador de ayer (+5); a favor: +3.6% vs QQQ -4%, SPY sobre VWAP, VWAP plano"
+2026-11-25,09:03,CTRI,"PRE-HOD puntaje ~45, pasada por Lean: base 26 min bajo HOD 21.45 pero casi sin volumen, spread IEX 1.64% sin verificar, sin catalizador, solo +2.2%"
+2026-11-27,08:45,LUNR,"Pullback VWAP puntaje ~27: no esta en tendencia (VWAP 15m -2.4%, cayo del PM high 10.00 a 9.39), volumen bajando, HOD 9.74 y PM high 10.00 antes del target; sin catalizador; QQQ gap +1.9% y cayendo debajo de VWAP"
+2026-11-27,08:45,BABA,"PRE-HOD puntaje ~30: PM high 90.71 pegado al HOD 90.55 (resistencia antes de 2R), volumen bajando, catalizador debil (Qwen); QQQ y SPY debajo de VWAP, patron gap y caida"
+2026-11-27,08:45,SPCX,"PRE-HOD puntaje ~35: base de 5 min floja (lows 130.31-130.77), volumen bajando, spread IEX 0.49% sin verificar, PM high 134.07 y 132 redondo antes del target; QQQ y SPY debajo de VWAP"
+2026-11-27,08:46,RKLB,"Pullback VWAP puntaje ~25: no esta en tendencia (VWAP 15m -1.7%, cayo del PM high 50.90 a 47.56), volumen bajando, spread IEX 3.9%; SPY/QQQ debajo de VWAP"
+2026-11-27,08:46,WULF,"Pullback VWAP puntaje ~25: retroceso 191% (perdio toda la subida), VWAP 15m -1.4%, HOD 10.57 y PM high 10.85 antes del target; SPY/QQQ debajo de VWAP"
+2026-11-27,08:46,XPEV,"Pullback VWAP puntaje ~25: rango de 0.16 en todo el dia, VWAP 15m -0.5%, volumen bajando, HOD 9.37 y PM high 9.39 antes del target; SPY/QQQ debajo de VWAP"
+2026-11-27,08:47,BILI,"Pullback VWAP puntaje ~33: retroceso 71% (>49%), vela de rebote 1.1x vol, HOD 12.41 y PM high 12.39 antes del target, sin catalizador; SPY/QQQ debajo de VWAP"
+2026-11-27,08:49,STNE,"Pullback VWAP puntaje ~25: no esta en tendencia (VWAP 15m -2.0%, cayo del PM high 9.01), vela de rebote 1.05x vol, spread IEX 0.48%; SPY/QQQ debajo de VWAP"
+2026-11-27,08:49,SAN,"Pullback VWAP puntaje ~20: rango del dia 0.07 (ATR 0.025), sin recorrido, VWAP 15m -0.3%, debajo del ORB, PM high 12.01 arriba; SPY/QQQ debajo de VWAP"
+2026-11-27,08:50,ITUB,"Pullback VWAP puntaje ~42: aguanta vs QQQ y toco VWAP con volumen bajando, pero VWAP 15m -0.2%, HOD 7.87 a 0.5R del fill (antes del target 8.01), rebote 1.3x vol; catalizador debil (rally de Brasil: XP/NU/STNE, +5); SPY/QQQ debajo de VWAP"
+2026-11-27,08:54,SNDK,"PRE-HOD descartado por regla dura: extendido 1.4 ATR sobre VWAP (base 22 min bajo HOD 79.88, +8%, HL). PM high 82.50 arriba. Pasado a Lean como HOD manual"
+2026-11-27,08:55,PSLV,"PRE-HOD puntaje ~40: es un fondo de plata (no accion), vela de senal 0.25x vol (700 vs 2813), sin volumen para romper; plata fuerte (SLV +6.6%) pero SPY/QQQ debajo de VWAP"
+2026-11-27,08:57,AXTI,"Pullback VWAP puntaje ~25: no esta en tendencia (VWAP 15m -1.0%, cayo del PM high 36.19 a 32.03), spread IEX 2.8% sin verificar, volumen bajando; SPY/QQQ debajo de VWAP"
+2026-11-27,08:58,IONQ,"Pullback VWAP puntaje ~30: retroceso 90% de la subida, VWAP 15m -0.2%, rebote 1.3x vol, HOD 24.94 y PM high 25.30 antes del target; SPY/QQQ debajo de VWAP"
+2026-11-27,09:08,RGTI,"Pullback VWAP descartado por regla dura: ya extendido 1.1 ATR sobre VWAP al analizar (8.19), VWAP plano/bajando, HOD 8.29 y PM high 8.42 antes del target"
+2026-11-27,09:13,XP,"Pullback VWAP puntaje ~70 (rebote 2.7x vol, base 16.96-17.10, Brasil EWZ +10%) pero order.py FRENO no perseguir: al enviar ya estaba 17.18, 0.53% sobre la entrada 17.09"
+2026-11-27,09:16,SKHY,"Pullback VWAP puntaje ~41: VWAP plano, cayo del PM high 119.90, vela de rebote 1.2x vol, spread IEX 7.5% sin verificar, HOD 116.82 antes del target (~118.3); sector memoria fuerte (+5)"
+2026-11-27,09:18,PURR,"Pullback VWAP puntaje ~30: debajo del ORB, cayo del PM high 8.18 y HOD 8.00, VWAP 15m -0.1%, vela de rebote 1.0x vol"
+2026-11-27,09:19,INTC,"Pullback VWAP puntaje ~43: VWAP plano, cayo del PM high 57.71, vela de rebote 1.07x vol, HOD 56.52 a menos de 1R (target ~57.2); QQQ ya arriba de VWAP"
+2026-11-27,09:19,IREN,"Pullback VWAP puntaje ~25: retroceso 555% (perdio el gap, PM high 14.24 -> 12.77), VWAP 15m -0.1%, volumen bajando, HOD 13.68 antes del target"
+2026-11-27,09:21,PLTR,"Pullback VWAP descartado por regla dura: extendido 1.26 ATR sobre VWAP, spread IEX 5.2% sin verificar"
+2026-11-27,09:20,AAOI,"Pullback VWAP descartado por regla dura: extendido (3 velas verdes 5m seguidas), VWAP 15m -0.3%, cayo del PM high 41.02, spread IEX 1.4%"
+2026-11-27,09:36,SOFI,"Pullback VWAP descartado por regla dura: cierre de senal ya 1.19 ATR sobre VWAP (extendido)"
+2026-11-27,09:36,NFLX,"Pullback VWAP descartado por regla dura: extendido (1.0 ATR sobre VWAP y 3 velas verdes 5m seguidas); HOD 61.00 antes del target"
+2026-11-27,10:14,MRVL,"Pullback VWAP descartado por regla dura: industria (semiconductores) con INTC pendiente; ademas vela de rebote 1.16x vol"
+2026-11-27,10:42,HL,"Pullback VWAP descartado por regla dura: extendido 1.29 ATR sobre VWAP; rebote 1.35x vol"
+2026-11-30,08:41,SLS,"Senal VWAP de loop_scan: 8-K con duda de empresa en marcha (going concern), retroceso 98% de la subida, VWAP bajando"
+2026-11-30,08:52,SKHY,"Aprobada por Lean (ORB 128.70/127.85/130.40, puntaje 62) pero no lleno: retrocedio a 127.76, debajo del stop planificado y del VWAP; Claude corto el polling (setup invalidado, no se envio orden)"
+2026-11-30,08:52,MRVL,"Senal VWAP: VWAP bajando (-0.46% 15m), retroceso 41%, spread IEX 4.75%, misma industria que ASX; puntaje ~45"
+2026-11-30,08:52,SMMT,"Senal VWAP: extendido 1.5 ATR sobre VWAP (regla >1 ATR); esperar retest del VWAP. Biotech +70% catalizador fuerte (fase III)"
+2026-11-30,08:54,ASX,"Aprobada por Lean (HOD 33.72/33.40/34.36, puntaje 55) pero no lleno: a las 08:52 bajo a 33.36, debajo del stop planificado y del VWAP; QQQ debajo de VWAP; Claude corto el polling (no se envio orden)"
+2026-11-30,09:00,YPF,"Senal PRE-HOD 33.51: volumen de la vela bajo el promedio, spread IEX 28% (sin verificar), QQQ perdio el VWAP a las 09:00 (patron gap y caida); puntaje ~45 < 50"
+2026-11-30,09:05,HSAI,"Senal PRE-HOD: rango del dia 13.52-13.61 (ATR 0.06), sin movimiento, base solo 5 min"
+2026-11-30,09:05,CRWV,"Senal VWAP puntaje 50: QQQ y SPY debajo de VWAP (gap y caida), sin noticia, CDS en estres; Claude recomendo no tomarla, Lean no respondio; a las 09:10 ya estaba en 47.30 (-0.5R)"
+2026-11-30,09:20,ACMR,"Senal VWAP: volumen chico (539 IEX), sin catalizador, el pullback perforo el VWAP (45.74 vs 46.17), QQQ/SPY debajo de VWAP; puntaje ~40"
+2026-11-30,09:30,SPCX,"Senal VWAP puntaje ~48: VWAP plano, volumen bajando, no perseguir al limite, SPY/QQQ debajo de VWAP; misma noticia que el GOOGL manual de Lean"
+2026-11-30,09:30,VSAT,"Senal PRE-HOD: spread IEX 28% sin verificar, SPY haciendo minimos debajo de VWAP; puntaje ~45"
+2026-11-30,09:45,NVT,"Senal VWAP: volumen chico (652 IEX), el pullback perforo el VWAP (110.84 vs 111.55), SPY debajo de VWAP, sin catalizador; puntaje ~45"
+2026-11-30,09:55,LIND,"Senal VWAP: precio clavado por compra en efectivo (all-cash deal), ATR 0.04; no tradeable"
+2026-11-30,10:10,INTC,"Senal VWAP de Jarvis: extendido +1.05 ATR sobre VWAP (regla >1 ATR), SPY debajo de VWAP; ruptura del HOD fallo a las 09:57 (manual de Lean -$206)"
+2026-11-30,10:15,IONQ,"Senal VWAP: ya rebotó a 26.41 (no perseguir, +0.4% sobre 26.30), extendido 1.2 ATR, volumen bajando, sin catalizador; order.py lo freno en dry-run"
+2026-11-30,10:20,SMTC,"Senal VWAP: extendido 1.84 ATR sobre VWAP, spread IEX 3.67%"
+2026-12-01,08:41,HOOD,"Senal VWAP: gap y caida desde PM high 75.21, VWAP 15 min -0.87%, volumen bajando, nunca en tendencia sobre VWAP"
+2026-12-01,08:44,XE,"PRE-HOD 9.21: rompio sin base (6 min) a 9.35, quedo extendido 2.0 ATR"
+2026-12-01,08:44,IREN,"PRE-HOD 15.77: rompio sin base, extendido 2.3 ATR"
+2026-12-01,08:44,WULF,"PRE-HOD: misma industria que RIOT (mineras cripto), rompiendo sin base"
+2026-12-01,08:44,BMNR,"PRE-HOD: retroceso 125% (debajo del PM high 14.57), VWAP 15 min bajando"
+2026-12-01,08:44,FPS,"PRE-HOD: spread IEX 2.49%, volumen 1m muy bajo"
+2026-12-01,08:46,RIOT,"HOD 19.75 aprobado por Lean: rompio sin base (11 min) a 19.94, +0.91% sobre la entrada; order.py no envio (no perseguir / rompio sin base)"
+2026-12-01,08:47,UMC,"PRE-HOD 14.52: debajo del PM high 14.92 (gap que se desinfla), rango chico, volumen bajando"
+2026-12-01,08:47,AXTI,"PRE-HOD 39.89: debajo del PM high 40.38, VWAP 15 min -3.17%, volumen bajando"
+2026-12-01,08:47,MRVL,"PRE-HOD 150.18: debajo del PM high 152.55, VWAP 15 min bajando, spread IEX 4.5%, > $100"
+2026-12-01,08:47,CRCL,"PRE-HOD: spread IEX 2.63%"
+2026-12-01,08:47,CRWV,"PRE-HOD: spread IEX 4.10%"
+2026-12-01,08:47,GLXY,"PRE-HOD: spread IEX 1.80%, misma industria cripto"
+2026-12-01,08:47,HUT,"PRE-HOD: misma industria cripto que RIOT, spread IEX 1.11%"
+2026-12-01,08:47,SKHY,"PRE-HOD: spread IEX 2.25%, > $100, semis (ya evaluado MRVL)"
+2026-12-01,08:48,MSTR,"ORB 85.86 aprobado por Lean: al enviar ya estaba en 86.19 (+0.37% sobre la entrada, sobre el limit 86.13); order.py freno por no perseguir"
+2026-12-01,08:51,TTMI,"ORB 68.90: volumen apenas 1.57x, precio pegado al VWAP (+0.14 ATR), spread IEX 0.47%; puntaje ~50"
+2026-12-01,08:53,PENG,"PRE-HOD 43.50: base 11 min, volumen 1m bajo (416 vs 502), spread IEX 0.65%"
+2026-12-01,08:54,NEO,"PRE-HOD 17.28: base 5 min, spread IEX 0.81%"
+2026-12-01,08:57,ASX,"PRE-HOD 34.78: hizo nuevo HOD, base reiniciada (5 min), volumen 1m bajo (0.3x)"
+2026-12-01,08:57,RIG,"PRE-HOD 5.31: ATR 0.03, rango minimo en accion de $5; 2R = +2% poco probable; puntaje ~55"
+2026-12-01,08:59,IONQ,"PRE-HOD 27.67: base 8 min, casi extendida (+0.96 ATR), spread IEX 0.73%"
+2026-12-01,09:12,MARA,"VWAP low 6.19: misma industria que CIFR (stop -1R a las 09:03), vol solo 1.2x, SPY debajo de VWAP; puntaje ~55"
+2026-12-01,09:21,AAOI,"VWAP low 42.98: spread IEX 1.05%, SPY debajo de VWAP y en minimos, sector IA/semis que acaba de girar (NVDA -1R); puntaje ~55"
+2026-12-01,09:27,VIAV,"PRE-HOD 31.39 base 35 min: spread real SIP 0.22% (IEX 6.45% era ruido) pero volumen del dia muy bajo (357k vs 6.2M ayer), vol 1m 741 IEX; puntaje ~55. No enviado (autorizacion directa de Lean, filtro de Claude)"
+2026-12-01,09:27,INTC,"VWAP low 60.07: retroceso 70% de la subida (perdedoras >60%), vela de confirmacion vol 1.02x, debajo del PM high 61.07, volumen 5m bajando; puntaje ~50. No enviado"
+2026-12-01,09:32,WULF,"PRE-HOD 12.89 base 33 min, spread 0.08%: mismo grupo (mineras cripto/datacenter) que CIFR (-1R 09:03); a las 09:17 estaba debajo de VWAP, casi extendida (+0.86 ATR); puntaje ~58. No enviado"
+2026-12-01,09:33,HOOD,"CERCA HOD 74.85 (vigia, base 34 min): extendida 1.8 ATR sobre VWAP, PM high 75.21 justo arriba, volumen 5m bajando. No enviado"
+2026-12-01,09:46,SMTC,"VWAP low 105.82: ya reboto +1.21 ATR (extendida, perseguir), spread IEX 3.83%. No enviado"
+2026-12-01,09:56,MNSO,"VWAP low 10.19: ATR 5m 0.03 (casi no se mueve), ya +1.29 ATR sobre VWAP, vol IEX 1m 908. No enviado"
+2026-12-01,10:13,VRT,"VWAP enviada 09:32 limit 196.70 (puntaje 68) NO lleno: reboto sin volver y llego a 198.60 (target 198.90 = habria sido ~+1.7R). Cancelada a pedido de Lean (backtest 12/11: limit en espera en VWAP suma perdedoras). Caso de no fill"
+2026-12-02,08:43,NWL,"Sombra 09:00: senal PRE-HOD 08:43 CT (consolidacion 10 min bajo HOD 6.62). Plan: entrada stop-limit 6.63, stop 6.43 (ultimo minimo creciente 08:38), target 7.03 (2R). Catalizador: upgrade RBC a Outperform (12:33 UTC). No enviada por regla 09:00"
+2026-12-02,08:43,SMMT,"Sombra 09:00: senal PRE-HOD 08:43 CT (consolidacion 8 min bajo HOD 26.07), spread IEX 0.50%. Plan: entrada stop-limit 26.08, stop 24.95 (minimo 08:40), target 28.34 (2R). Catalizador: upgrade Wolfe a Outperform + fase III positiva 30/11. No enviada por regla 09:00"
+2026-12-02,08:47,RKT,"Sombra 09:00: senal PRE-HOD 08:47 CT (consolidacion 15 min bajo HOD 16.02), spread 0.06%. Plan: entrada stop-limit 16.03, stop 15.80 (base 15.805), target 16.49 (2R). Catalizador: entra al S&P 500 (anuncio 01/12 tarde). No enviada por regla 09:00"
+2026-12-02,08:47,CRWV,"Sombra 09:00: senal VWAP 08:47 CT (low 50.84) pero ya +1.95 ATR sobre VWAP (extendida) y spread IEX 4.84%: no habria pasado igual. Ref: entrada 51.90, stop 50.83, target 54.04. No enviada"
+2026-12-02,08:47,EXK,"Sombra 09:00: senal VWAP 08:47 CT (low 6.95). Plan: entrada limit 7.06, stop 6.94, target 7.30 (2R). Sin catalizador conocido. No enviada por regla 09:00"
+2026-12-02,08:48,ARIS,"Sombra 09:00: senal VWAP 08:48 CT (low 14.12) pero +3.16 ATR sobre VWAP (extendida): no habria pasado igual. Ref: entrada 14.36, stop 14.11, target 14.86"
+2026-12-02,08:48,SBSW,"Sombra 09:00: senal VWAP 08:48 CT (low 8.40) pero +1.89 ATR sobre VWAP (extendida): no habria pasado igual. Ref: entrada 8.54, stop 8.39, target 8.84"
+2026-12-02,08:50,HL,"Sombra 09:00: senal PRE-HOD 08:50 CT (consolidacion 18 min bajo HOD 12.8), dist +1.00 ATR. Plan: entrada stop-limit 12.81, stop 12.5 (minimo de la base), target 13.43 (2R). Sin catalizador conocido (plata). No enviada por regla 09:00"
+2026-12-02,08:55,ASAN,"Sombra 09:00: senal PRE-HOD 08:55 CT (consolidacion 12 min bajo HOD 11.16), volumen de la vela flojo (528 vs prom 2780). Plan: entrada stop-limit 11.17, stop 10.78 (minimo de la base), target 11.95 (2R). Catalizador: balance Q3 01/12. No enviada por regla 09:00"
+2026-12-02,09:07,BOX,"Senal VWAP 09:07 (low 47.77) pero al analizar ya perdio VWAP (48.10 < 48.36), retroceso 118% de la subida del dia, VWAP 15 min -0.48%. Balance Q3 01/12. No enviada"
+2026-12-02,09:11,AYA,"Senal PRE-HOD 09:11 (base 12 min bajo HOD 23.35) pero vela senal con volumen flojo (200 vs prom 404, IEX casi nulo) y misma industria que SBSW (mineras). No enviada"
+2026-12-02,09:15,BKD,"Senal PRE-HOD 09:15 (base 24 min bajo HOD 9.77, +6.5%, sin noticia) pero vela senal con volumen < promedio (2036 vs 2659), SPY debajo de VWAP, y volvio a rechazar 9.76 a las 09:10 (ya en 9.675, en VWAP). Puntaje ~45. Plan ref: 9.78 / stop 9.63 / target 10.08. No enviada"
+2026-12-02,09:21,SBSW,"Aprobada por Lean con regla base 15 min (order.py esperando). A los 7 min de base cayo a 8.50, debajo del piso 8.54 y del stop 8.53: setup invalido, se freno order.py (PID 36896) antes de enviar. Nada enviado"
+2026-12-02,09:26,SMMT,"Senal VWAP 09:26 (low 25.51, c=VWAP 25.76) sin rebote confirmado, vela senal 1.0x vol (no 1.5x), SPY cayendo 1.8 pts bajo VWAP. Puntaje ~43. Ref: 25.76 / 25.50 / 26.28. No enviada"
+2026-12-02,09:26,TDS,"Senal VWAP 09:26 (low 32.74) pero +1.03 ATR sobre VWAP (extendida), spread IEX 15%, vol casi nulo, SPY bajo VWAP. No enviada"
+2026-12-02,10:48,GTLB,"SOMBRA a pedido de Lean (simular sin operar): senal VWAP 10:48 (low 52.02), puntaje ~65, catalizador balance + RBC PT $67 (+10), riesgo clave gap y caida del dia (843% retroceso). Plan: limit 52.55, stop 52.01, target 53.63 (2R), 507 acciones, 1R $274. Simulada con sim_sombra.py (reglas manage.py)"
+2026-12-02,15:15,RESUMEN,"Sombra 09:00 evaluada al cierre (reglas manage.py, 2% de $26.6k): NWL +2.00R +$1066 (target 09:52); SMMT 0R (90 min); RKT HOD sin fill; CRWV -1R -$533, ARIS -1R -$464, SBSW 0R (las 3 extendidas, no pasaban); EXK -1R -$453; HL -1R -$533; ASAN sin fill. Total bruto -2R -$917; solo las que pasaban filtros y 1 por industria (HL antes que EXK): NWL+SMMT+HL = +1R +$533"
+2026-12-03,08:41,AKAM,"Sombra 09:00: senal ORB 08:41 CT (ruptura 99.71, vol 1.7x), spread IEX 0.84% a verificar. Plan: entrada stop-limit 99.72, stop 97.25 (minimo ORB), target 104.66 (2R). ORB no va al real. No enviada por regla 09:00"
+2026-12-03,08:41,ARIS,"Sombra 09:00: senal PRE-HOD 08:41 CT (consolidacion 7 min bajo HOD 14.88; base < 15 min). Plan: entrada stop-limit 14.89, stop 14.59 (LOD), target 15.49 (2R). Minera. No enviada por regla 09:00"
+2026-12-03,08:41,B,"Sombra 09:00: senal PRE-HOD 08:41 CT (consolidacion 5 min bajo HOD 37.53; base < 15 min). Plan: entrada stop-limit 37.54, stop 37.19 (LOD), target 38.24 (2R). Minera (Barrick). No enviada por regla 09:00"
+2026-12-03,08:41,EXK,"Sombra 09:00: senal VWAP 08:41 CT (low 7.09, VWAP 7.11). Plan: entrada 7.12, stop 7.08, target 7.20 (2R). Minera plata. No enviada por regla 09:00"
+2026-12-03,08:41,IAG,"Sombra 09:00: senal PRE-HOD 08:41 CT (consolidacion 5 min bajo HOD 18.36; base < 15 min). Plan: entrada stop-limit 18.37, stop 18.13 (LOD), target 18.85 (2R). Minera. No enviada por regla 09:00"
+2026-12-03,08:41,RMBS,"Sombra 09:00: senal VWAP 08:41 CT (low 86.12, retroceso 46%), spread IEX 0.72% a verificar. Plan: entrada 88.14, stop 86.11, target 92.20 (2R). No enviada por regla 09:00"
+2026-12-03,08:43,NTSK,"Sombra 09:00: senal PRE-HOD 08:43 CT (consolidacion 5 min bajo HOD 35.21; base < 15 min), spread IEX 5.23% (dato IEX poco fiable). Plan: entrada stop-limit 35.22, stop minimo de la base, target 2R. No enviada por regla 09:00"
+2026-12-03,08:44,MRVL,"Sombra 09:00: senal VWAP 08:44 CT (low 159.67) pero +1.79 ATR sobre VWAP (extendida): no habria pasado igual. > $100: solo paper. Ref: entrada 161.93, stop 159.66, target 166.47"
+2026-12-03,09:02,B,"Senal PRE-HOD 09:02 (base 8 min < 15) y misma industria que HMY (mineras de oro, ya abierta/pendiente): descartada"
+2026-12-03,09:02,NEM,"Senal PRE-HOD 09:02 (base 21 min), > $100 solo paper; misma industria que HMY (mineras de oro): descartada por 1 posicion por industria"
+2026-12-03,09:02,INFQ,"Senal VWAP 09:02 pero +1.14 ATR sobre VWAP (extendida): descartada"
+2026-12-03,09:02,SAIL,"Senal PRE-HOD 09:02 (base 5 min < 15, spread IEX 2.35%): descartada"
+2026-12-03,09:00,FROG,"Senal PRE-HOD 09:00 (base 8 min < 15, vela con vol 0.7x, > $100): descartada"
+2026-12-03,09:00,SGHC,"Senal PRE-HOD 09:00 (base 8 min < 15, vela con vol 0.2x): descartada"
+2026-12-03,09:04,ARIS,"Senal PRE-HOD 09:04 (base 30 min, vol 5.9x): misma industria que HMY (mineras de oro): descartada por 1 posicion por industria"
+2026-12-03,09:04,CDE,"Senal PRE-HOD 09:04 (base 32 min): misma industria que HMY (mineras): descartada por 1 posicion por industria"
+2026-12-03,09:04,EGO,"Senal PRE-HOD 09:04 (base 10 min, spread IEX 3.58%): minera, misma industria que HMY: descartada"
+2026-12-03,09:04,EQX,"Senal VWAP 09:04 (low 9.97): minera, misma industria que HMY: descartada por 1 posicion por industria"
+2026-12-03,09:08,S,"HOD 27.46 cancelado antes del fill (paper): el precio cayo a 27.01, debajo del VWAP 27.11 y del stop planeado 27.07, antes de romper. No se preparo en real"
+2026-12-03,09:08,ASX,"REAL no enviado: al preparar, ASX 35.21 ya estaba debajo del stop 35.23 (la limit 35.37 llenaba y salia por stop al instante). Paper lleno 35.26 y salio en BE"
+2026-12-03,09:08,QNT,"Senal VWAP 09:08 descartada: retroceso 85% de la subida (ganadoras <=49%), VWAP 15 min bajando, 5 verdes seguidas (extendida), spread IEX 0.86%"
+2026-12-03,09:12,QBTS,"Senal PRE-HOD 09:12 (base 38 min, vol 1.5x) descartada: extendida 1.0 ATR sobre VWAP (regla: extendida no entra en la ruptura)"
+2026-12-03,09:14,FSLY,"Puntaje 55: Senal VWAP 09:13 descartada por Lean (solo senales claras, puntaje >= 70). Plan: entrada 18.96, stop 18.83, target 19.22 (2R). Retroceso 44%, VWAP 15 min +0.22%, spread IEX 1.06%"
+2026-12-03,09:17,TENB,"Puntaje 60 (< 70, no se propone): senal VWAP 09:17, low 52.69, VWAP 52.80, vol 1.75x, retroceso 37%, VWAP 15 min +0.18% (subiendo rapido), spread IEX 15% sin verificar, sin catalizador. Plan: entrada 52.85, stop 52.68, target 53.19 (2R)"
+2026-12-03,09:17,CRWV,"Puntaje 55 (< 70, no se propone): senal VWAP 09:17, low 52.53, ya +0.77 ATR sobre VWAP al senal, vela con vol 1.2x. Plan: entrada 53.09, stop 52.52, target 54.23 (2R)"
+2026-12-03,09:19,CRWV,"Paper enviada 09:18 (puntaje 55) y cancelada sin fill 09:19: Lean subio el corte de paper a > 60"
+2026-12-03,09:21,FTNT,"Puntaje 50 (<= 60, no se manda): senal VWAP 09:21, low 163.38, vela con vol 1.0x, +0.64 ATR sobre VWAP, spread IEX 5.37% sin verificar, > $100. Plan: entrada 164.78, stop 163.37, target 167.60 (2R)"
+2026-12-03,09:41,ANT,"Puntaje 60 (no > 60, no se manda): senal PRE-HOD 09:41, base 68 min bajo HOD 119.98, vela con vol 0.8x, +0.75 ATR sobre VWAP, > $100 (solo paper). Plan: stop-limit 119.99, stop ~118.58 (VWAP), target 2R"
+2026-12-03,09:49,MRVL,"Puntaje 45: senal VWAP 09:49 descartada, +1.35 ATR sobre VWAP (extendida), vela vol 1.0x, > $100"
+2026-12-03,09:50,CSCO,"Puntaje 55: senal VWAP 09:50 descartada, el pullback no toco el VWAP (low 108.28 vs VWAP 107.88, 0.6 ATR arriba), +0.92 ATR sobre VWAP; vol 3.8x; > $100"
+2026-12-03,09:52,SNDK,"Puntaje 55: senal VWAP 09:52 descartada, cierre justo en el VWAP (97.23, sin rebote claro), low 96.46 perforo 0.5 ATR, vela vol 1.2x, spread IEX 0.58%. Plan: entrada 97.23, stop 96.45, target 98.79 (2R)"
+2026-12-03,09:58,TAC,"Puntaje 40: senal VWAP 09:58 descartada, retroceso 173% de la subida del dia (HOD 15.64 -> 14.76; ganadoras <=49%)"
+2026-12-03,09:58,SMCI,"Puntaje 50: senal VWAP 09:58 descartada, low 25.82 perforo el VWAP 26.12 por 0.9 ATR, ya +0.63 ATR arriba al senal, vela vol 1.05x"
+2026-12-03,11:09,BB,"Puntaje 40: senal VWAP 11:09 descartada, retroceso 122% de la subida del dia (HOD 11.47 en el ORB -> 10.69; ganadoras <=49%), precio dentro del ORB, volumen 5m bajando"
+2026-12-04,08:40,CPRT,"Sombra 09:00 (Puntaje 45): pre-HOD 28.87 antes de las 09:00 CT, base 6 min (<15), vol vela 0.74x, SPY debajo de VWAP"
+2026-12-04,08:52,DOCU,"Sombra 09:00 (Puntaje 50): pre-HOD 93.12 antes de las 09:00 CT, base 14 min (<15), vol 1.2x, spread IEX 4.7% (verificar), SPY debajo de VWAP y con minimo nuevo"
+2026-12-04,09:03,CPRT,"Puntaje 50: pre-HOD 28.89 con base 17 min y vela 1.06x, pero rango del dia 1% (accion dormida, vol 5m 5k bajando), PM high 29.14 es resistencia antes del target 2R, SPY debajo de VWAP"
+2026-12-04,09:03,VSXY,"Puntaje 40: pre-HOD 76.91 con base 9 min (<15, order.py no la manda), accion que cayo -28% en el dia (rebote dentro de caida), VWAP 15 min +1.11% (ganadoras ~0%), spread IEX 0.80%"
+2026-12-04,09:14,TTAN,"Puntaje 35: senal VWAP descartada, retroceso 104% de la subida del dia (HOD 79.26 -> 75.82; ganadoras <=49%), VWAP 15 min -1.39% (cayendo), vela 1.0x, spread IEX 13%, muy poco volumen, SPY debajo de VWAP"
+2026-12-04,09:18,JBS,"Puntaje 50: pre-HOD 13.36 con base 5 min (<15, order.py no la manda); vela 5.7x volumen, spread 0.07%, SPY debajo de VWAP. Re-chequear 09:29 si sigue sin nuevo HOD"
+2026-12-04,09:18,AGLT,"Puntaje 40: senal VWAP descartada, retroceso 77% de la subida del dia (HOD 9.29 -> low 8.63; ganadoras <=49%), VWAP 15 min -0.36%, spread IEX 6.9%, poco volumen, SPY debajo de VWAP"
+2026-12-04,11:09,FTNT,"Puntaje 55: senal VWAP 11:09 descartada, ya +0.82 ATR arriba del VWAP al senal (low 173.90 vs VWAP 173.51), vol 5m bajando, precio dentro del ORB; a favor vela 2.3x, retroceso 42%, VWAP plano. >$100 solo paper"
+2026-12-07,09:32,FIGR,"Puntaje 45: senal pre-HOD con base de 5 min bajo HOD 28.11 (<15 min, order.py no la manda); vol 5m bajando, spread IEX 1.91%. Re-chequear si arma base de 15 min"
+2026-12-07,09:33,MOD,"Puntaje 50: senal VWAP con SPY DEBAJO de VWAP; gap +45% (dia de noticia, ATR 5m 3.32 = stop ancho), vela 1.4x, spread IEX 7.65% sin verificar, >$100 solo paper; ademas SHOP pendiente"
+2026-12-07,09:35,BHVN,"Puntaje 55: senal VWAP con vela 3.9x (a favor), pero retroceso 46% (limite <=49%), VWAP 15 min +0.28% (subiendo; ganadoras ~0%), SPY DEBAJO de VWAP, sin catalizador en Alpaca, spread IEX 1.53% sin verificar"
+2026-12-07,09:46,TCOM,"Puntaje 40: senal VWAP pero no toco el VWAP (low 42.24 vs VWAP 42.13 = 0.73 ATR) y cierra +1.16 ATR arriba = Extendido; SPY DEBAJO de VWAP. A favor vela 3.6x, spread 0.07%"
+2026-12-08,08:43,SAIL,"Puntaje 60 (no pasa >60): PRE-HOD bajo 26.09, pero el HOD es una mecha de la vela de apertura rechazada (26.09 -> 24.46) y despues una V con serrucho, no consolidacion limpia; vela de senal 1.2x (pide 1.5x) y volumen 5m bajando; high premarket 26.45 justo arriba (sin espacio a 2R: stop 24.92 -> target 28.46). A favor: QQQ/SPY arriba de VWAP, +9% vs QQQ +0.3%, catalizador medio +10 (resultados Q3 + guidance FY27). Spread IEX 0.66% / SIP diferido 0.47% sin verificar"
+2026-12-08,08:44,SKHY,"Puntaje 40: PRE-HOD bajo 128.87 pero el HOD es un print aislado de 477 acc (08:35) en velas IEX con huecos; vela de senal 0.45x el promedio; high premarket 130.52 arriba (sin espacio a 2R); ADR de SK hynix sin catalizador del dia (noticias 05-07/12 de fabricas); spread IEX 13.4% sin verificar. A favor: QQQ/SPY arriba de VWAP"
+2026-12-08,08:45,U,"Puntaje 45: PRE-HOD bajo 52.19 pero no hay consolidacion: V completa (52.19 -> 50.65 -> 52.00) con la ultima vela subiendo derecho al HOD; vela de senal 0.86x el promedio; VWAP 15 min -0.72%; sin catalizador del dia (ultima noticia 02/12); volumen IEX muy bajo; spread IEX 5.2% sin verificar. A favor: QQQ/SPY arriba de VWAP, +3% vs QQQ +0.3%"
+2026-12-08,08:50,CHTR,"Sombra 09:00 (Puntaje 70): HOD 176.58 / stop 174.33 / target 181.08, 146 acc. order.py FRENO: antes de las 09:00 CT no se entra (regla 02/12); ademas a las 08:50 ya rompio (IEX 176.83) con solo 7 min de base (regla base 15 min). +9.5% vs QQQ, sector cable fuerte (upgrade Comcast); spread SIP diferido 0.31% a las 08:35"
+2026-12-08,10:42,INFY,"Puntaje 60 (no pasa >60): pullback VWAP limpio (low 13.62 = VWAP) con vela 2x y espacio a 2R (entrada ~13.65, stop 13.61, target 13.73 < HOD 13.77), spread 0.07%, catalizador debil +5 (alianza con TITAN 11:01 ET). En contra: QQQ -1.19 ATR y SPY DEBAJO de VWAP (contexto 0/25), retroceso 47% (limite 49%), VWAP 15 min plano, ATR 5m 0.035 (movimiento minimo)"

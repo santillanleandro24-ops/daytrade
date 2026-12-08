@@ -1,0 +1,129 @@
+# Revision Jarvis: 60 trades cerrados (2026-10-22 -> 2026-12-08)
+
+## General
+   60 tr |  48% gan |  +3.87R (+0.06R/tr) | $  +1,096 | PF 1.16
+  capital $25,000 -> $26,096 (+4.4%); dias 28: 13 positivos / 14 negativos; max drawdown 11.4%; peor racha 9 perdedores seguidos
+  peores dias: 2026-11-23 $-883, 2026-12-01 $-783, 2026-11-06 $-757
+  $ por R efectivo (mediana, trades con |R|>=0.3): $253 (teorico 2% = ~$500-$550)
+  R promedio +0.064; intervalo 90% (bootstrap) -0.179 a +0.304; P(R promedio <= 0) = 34%
+  proximos 60 trades (re-muestreo): total mediana $+1,074 (5%: $-2,977 / 95%: $+5,045); max drawdown mediana 7.5%, peor 5% 16.5%; P(perder en 60) 33%
+
+## Por periodo
+  Hasta 11/11 (revision 30)     31 tr |  65% gan | +12.76R (+0.41R/tr) | $  +2,879 | PF 1.97
+  12/11 -> 30/11                18 tr |  39% gan |  -3.19R (-0.18R/tr) | $    -355 | PF 0.85
+  Diciembre                     11 tr |  18% gan |  -5.70R (-0.52R/tr) | $  -1,427 | PF 0.14
+  Ultimos 20 trades             20 tr |  30% gan |  -7.78R (-0.39R/tr) | $  -1,998 | PF 0.31
+
+## Por setup
+  VWAP                          37 tr |  43% gan |  +0.27R (+0.01R/tr) | $    -888 | PF 0.78
+  HOD                           18 tr |  56% gan |  +2.83R (+0.16R/tr) | $  +1,807 | PF 1.74
+  ORB                            5 tr |  60% gan |  +0.77R (+0.15R/tr) | $    +177 | PF 1.36
+  VWAP desde 12/11              21 tr |  19% gan | -10.68R (-0.51R/tr) | $  -2,939 | PF 0.15
+  HOD desde 12/11                6 tr |  67% gan |  +2.04R (+0.34R/tr) | $  +1,109 | PF 4.04
+  ORB desde 12/11                2 tr |  50% gan |  -0.25R (-0.12R/tr) | $     +47 | PF 1.29
+
+(analisis_patrones: 60 de 60 trades con datos de velas)
+
+## Por hora de entrada (CT)
+  08:30-08:55                   15 tr |  33% gan |  -4.87R (-0.32R/tr) | $  -1,266 | PF 0.54
+  08:55-09:30                   24 tr |  46% gan |  +0.92R (+0.04R/tr) | $    +943 | PF 1.29
+  09:30 o despues               21 tr |  62% gan |  +7.82R (+0.37R/tr) | $  +1,419 | PF 2.41
+  08:30-09:00 desde 02/12      -
+  09:00+ desde 02/12             7 tr |  14% gan |  -2.73R (-0.39R/tr) | $    -645 | PF 0.25
+
+## Base desde el HOD
+  < 15 min                      15 tr |  27% gan |  -5.52R (-0.37R/tr) | $  -1,008 | PF 0.67
+  15 min o mas                  45 tr |  56% gan |  +9.39R (+0.21R/tr) | $  +2,104 | PF 1.54
+
+## Volumen de la vela de entrada
+  < 1x                          30 tr |  30% gan |  -7.15R (-0.24R/tr) | $  -1,408 | PF 0.69
+  >= 1x                         30 tr |  67% gan | +11.02R (+0.37R/tr) | $  +2,504 | PF 2.06
+
+## Racimo (otra entrada +-5 min)
+  En racimo                     18 tr |  44% gan |  +0.79R (+0.04R/tr) | $    +117 | PF 1.05
+  Sola                          42 tr |  50% gan |  +3.08R (+0.07R/tr) | $    +979 | PF 1.21
+
+## QQQ al entrar
+  QQQ debajo del VWAP           21 tr |  57% gan |  +7.56R (+0.36R/tr) | $  +1,978 | PF 2.15
+  QQQ arriba del VWAP           39 tr |  44% gan |  -3.69R (-0.09R/tr) | $    -882 | PF 0.83
+
+## Por regimen HMM del dia
+  CALMO                          8 tr |  62% gan |  +3.24R (+0.40R/tr) | $      +6 | PF 1.01
+  NERVIOSO                      30 tr |  43% gan |  -2.53R (-0.08R/tr) | $    -240 | PF 0.94
+  NORMAL                        22 tr |  50% gan |  +3.16R (+0.14R/tr) | $  +1,331 | PF 1.65
+  perdedores que llegaron a +0.5R antes de perder: 15 de 30; a +1R: 5
+
+## Salida segun plan vs manual
+  Segun plan                    55 tr |  47% gan |  +2.16R (+0.04R/tr) | $    +923 | PF 1.14
+  Manual                         5 tr |  60% gan |  +1.71R (+0.34R/tr) | $    +173 | PF 2.06
+  Sin dato                     -
+  Manuales vs lo que habria dado el plan (velas 1m SIP, simulador de sombra_05r):
+    2026-10-22 CSX   manual +1.70R $+179 | plan +1.52R $+160 (Stop movido (51.80)) | Venta manual del usuario (stop movido 51
+    2026-10-23 RITM  manual +0.13R $+52 | plan +0.43R $+168 (Stop movido (9.25)) | Venta manual del usuario (target bajado 
+    2026-10-26 TENB  manual +0.53R $+107 | plan +0.26R $+53 (Stop movido (46.92)) | Cierre manual pedido por el usuario a CI
+    2026-11-11 OKLO  manual -0.11R $-21 | plan -1.00R $-190 (Stop) | Stop manual a breakeven 26.48 (pedido de
+    2026-12-03 ARIS  manual -0.54R $-143 | plan -1.00R $-250 (Stop) | Cierre manual/flatten
+    las salidas manuales ganaron $231 vs el plan
+
+## Puntaje (23 trades con puntaje)
+  < 60                           5 tr |  40% gan |  -1.79R (-0.36R/tr) | $    -674 | PF 0.39
+  60-69                         16 tr |  19% gan |  -8.19R (-0.51R/tr) | $  -2,039 | PF 0.13
+  70 o mas                       2 tr |  50% gan |  -0.07R (-0.04R/tr) | $     +17 | PF 1.12
+
+## Catalizador (desde que se anota)
+  Con catalizador fuerte         6 tr |   0% gan |  -4.79R (-0.80R/tr) | $  -1,168 | PF 0.00
+  Sin catalizador / debil       17 tr |  35% gan |  -5.26R (-0.31R/tr) | $  -1,529 | PF 0.37
+  Sin anotar                    37 tr |  62% gan | +13.92R (+0.38R/tr) | $  +3,793 | PF 2.13
+
+## Sombra VWAP (salir al perder el VWAP): se activo en 4 trades
+    2026-11-02 CDE   real -1.00R $-384 | saliendo en el VWAP -0.05R
+    2026-11-05 SONY  real +1.17R $+136 | saliendo en el VWAP -0.04R
+    2026-11-17 CHYM  real -1.03R $-239 | saliendo en el VWAP -0.30R
+    2026-11-23 INTC  real -1.00R $-557 | saliendo en el VWAP -0.44R
+    la regla habria sumado ~$705
+
+## Sombra +0.5R en dias NERVIOSO: 2 trades, real $+224 vs plan normal $+387
+    2026-11-27 AG    real +0.47R $+159.46 | plan +1.13R $+387.26 (Stop movido (12.21))
+    2026-11-27 XP    real +0.50R $+64.04 | plan +0.00R $+0.00 (Stop movido (17.14))
+
+## Regla 09:00 (senales antes de las 09:00 no enviadas): simulacion con el plan normal
+    2026-12-02 NWL   senal 08:43 fill 6.63 08:48 -> 7.03 09:52 (Target) +2.00R $+1,000
+    2026-12-02 SMMT  senal 08:43 fill 26.08 08:43 -> 26.17 10:12 (Tiempo 90 min) +0.08R $+40
+    2026-12-02 RKT   08:47 no lleno (nunca toco 16.03)
+    2026-12-02 CRWV  senal 08:47 fill 52.05 08:47 -> 52.97 08:59 (Stop movido (52.97)) +0.76R $+380
+    2026-12-02 EXK   senal 08:47 fill 7.08 08:47 -> 6.94 09:25 (Stop) -1.00R $-494
+    2026-12-02 ARIS  senal 08:48 fill 14.36 08:48 -> 14.11 09:53 (Stop) -1.00R $-435
+    2026-12-02 SBSW  senal 08:48 fill 8.54 08:48 -> 8.54 14:15 (Tiempo 90 min) +0.03R $+15
+    2026-12-02 HL    senal 08:50 fill 12.81 08:51 -> 12.50 09:28 (Stop) -1.00R $-500
+    2026-12-02 ASAN  08:55 no lleno (nunca toco 11.17)
+    2026-12-02 RESUMEN: sin plan legible
+    2026-12-03 AKAM  senal 08:41 fill 99.83 08:41 -> 103.50 09:26 (Stop movido (103.50)) +1.43R $+713
+    2026-12-03 ARIS  senal 08:41 fill 14.89 09:11 -> 14.59 11:30 (Stop) -1.00R $-500
+    2026-12-03 B     senal 08:41 fill 37.54 08:41 -> 37.75 09:30 (Stop movido (37.75)) +0.59R $+136
+    2026-12-03 EXK   senal 08:41 fill 7.12 09:11 -> 7.08 09:31 (Stop) -1.00R $-140
+    2026-12-03 IAG   senal 08:41 fill 18.37 08:41 -> 18.50 09:15 (Stop movido (18.50)) +0.53R $+173
+    2026-12-03 RMBS  senal 08:41 fill 88.40 08:41 -> 86.11 08:45 (Stop) -1.00R $-499
+    2026-12-03 NTSK: sin plan legible
+    2026-12-03 MRVL  senal 08:44 fill 161.93 08:44 -> 159.66 08:46 (Stop) -1.00R $-350
+    2026-12-04 CPRT: sin plan legible
+    2026-12-04 DOCU: sin plan legible
+    2026-12-08 CHTR: sin plan legible
+    TOTAL bloqueado por la regla: 14 trades (de 16 senales), -1.58R $-462; ganadores 7
+
+## Cuenta real: 4 trades, +1.65R, $+700.16
+    2026-11-12 CRWV  real +0.53R $+278 | paper +0.47R $+288
+    2026-11-13 NU    real +2.10R $+668 | paper +1.98R $+710
+    2026-11-16 CMCSA real +0.00R $+0 | paper +0.00R $+0
+    2026-11-17 CHYM  real -0.98R $-245 | paper -1.03R $-239
+
+## Por motivo de salida
+  Stop                          26 tr |   4% gan | -26.50R (-1.02R/tr) | $  -6,722 | PF 0.00
+  Stop movido                   18 tr |  78% gan | +11.43R (+0.64R/tr) | $  +3,224 | PF 101.71
+  Target                         7 tr | 100% gan | +14.99R (+2.14R/tr) | $  +3,837 | PF inf
+  Venta manual del usuario       2 tr | 100% gan |  +1.83R (+0.92R/tr) | $    +230 | PF inf
+  Target +0.5R                   2 tr | 100% gan |  +0.97R (+0.48R/tr) | $    +224 | PF inf
+  Cierre manual pedido por       1 tr | 100% gan |  +0.53R (+0.53R/tr) | $    +107 | PF inf
+  Lock 50%                       1 tr | 100% gan |  +0.56R (+0.56R/tr) | $    +166 | PF inf
+  Tiempo 90 min                  1 tr | 100% gan |  +0.71R (+0.71R/tr) | $    +194 | PF inf
+  Stop manual a breakeven        1 tr |   0% gan |  -0.11R (-0.11R/tr) | $     -21 | PF 0.00
+  Cierre manual/flatten          1 tr |   0% gan |  -0.54R (-0.54R/tr) | $    -143 | PF 0.00

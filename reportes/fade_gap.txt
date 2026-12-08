@@ -1,0 +1,28 @@
+2347 eventos (gap >= +10%, vol 3x, $vol $10M-$200M, precio >= $5)
+
+20 dias, stop cierre > max gap +10%   | 2023 H2:  182 +1.6% gana 43% | 2024:  631 +2.1% gana 48% | 2025:  810 +4.7% gana 54% | 2026:  724 +9.3% gana 59%
+
+20 dias, stop cierre > max gap +25%   | 2023 H2:  182 +1.0% gana 45% | 2024:  631 +2.5% gana 50% | 2025:  810 +4.8% gana 57% | 2026:  724 +9.7% gana 62%
+   peor trade -295%, percentil 5 -46%, stops 10%, MAE mediana +11% (cuanto sube en contra)
+   regimen CALMO   : 1102 +5.7% | antes 2025 +1.1% (441) | 2025-26 +8.7% (661)
+   regimen NORMAL  : 1027 +4.6% | antes 2025 +3.7% (318) | 2025-26 +5.1% (709)
+   regimen NERVIOSO:  218 +7.4% | antes 2025 +1.4% (54) | 2025-26 +9.4% (164)
+   facil de pedir prestado (hoy) : 1658 -2.1% gana 46%
+   NO facil / deslistada         :  689 +23.3% gana 80%
+   gap 10%-20%: 1382 +0.3% gana 49%
+   gap 20%-50%:  771 +10.1% gana 62%
+   gap 50%-999%:  194 +22.9% gana 77%
+
+20 dias, sin stop                     | 2023 H2:  182 +2.9% gana 46% | 2024:  631 +4.8% gana 52% | 2025:  810 +7.8% gana 59% | 2026:  724 +13.9% gana 65%
+
+10 dias, stop cierre > max gap +10%   | 2023 H2:  182 +1.8% gana 49% | 2024:  631 +1.9% gana 50% | 2025:  810 +4.1% gana 57% | 2026:  724 +6.4% gana 60%
+
+10 dias, stop cierre > max gap +25%   | 2023 H2:  182 +1.8% gana 51% | 2024:  631 +2.3% gana 52% | 2025:  810 +4.4% gana 59% | 2026:  724 +6.8% gana 62%
+
+10 dias, sin stop                     | 2023 H2:  182 +2.9% gana 51% | 2024:  631 +3.9% gana 53% | 2025:  810 +6.0% gana 60% | 2026:  724 +9.1% gana 63%
+
+ 5 dias, stop cierre > max gap +10%   | 2023 H2:  182 +2.7% gana 52% | 2024:  631 +1.4% gana 51% | 2025:  810 +3.1% gana 57% | 2026:  724 +4.1% gana 58%
+
+ 5 dias, stop cierre > max gap +25%   | 2023 H2:  182 +3.0% gana 53% | 2024:  631 +1.6% gana 53% | 2025:  810 +3.2% gana 58% | 2026:  724 +4.1% gana 59%
+
+ 5 dias, sin stop                     | 2023 H2:  182 +3.7% gana 53% | 2024:  631 +2.2% gana 53% | 2025:  810 +3.6% gana 58% | 2026:  724 +5.0% gana 60%

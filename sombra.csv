@@ -1,0 +1,3 @@
+﻿Fecha,Ticker,Setup,Hora señal,Hora registro,Entrada plan,Limit,Stop,Target,Acciones,Capital,Frenos,Motivo selección,Fill entrada,Hora fill,Min base,Acciones fill,Precio salida,Hora salida,Resultado R,Resultado $,Motivo salida
+2026-11-23,RKLB,VWAP,09:12,09:12:43,50.17,50.17,49.53,51.45,560,28135.28,,"Pullback VWAP puntaje 45 que Lean paso (debajo del ORB, VWAP -0.20%, poco vol IEX; spread SIP 0.08%). Sombra pedida por Lean",50.17,09:12,41,560,50.55,09:35,0.59,212.80,Stop movido (lock/trailing)
+2026-11-23,SOFI,VWAP,09:21,09:21:52,13.58,13.58,13.50,13.74,2070,28135.28,,"Pullback VWAP puntaje 46 que Lean paso (1 ATR sobre VWAP, low no toco VWAP del todo, target sobre HOD)",13.58,09:36,65,2070,13.50,09:41,-1.00,-165.60,Stop

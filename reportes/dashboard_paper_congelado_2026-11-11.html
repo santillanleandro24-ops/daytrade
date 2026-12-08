@@ -1,0 +1,212 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Day trading paper</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Tablero: resumen en tarjetas arriba, graficos al medio, detalle de trades abajo */
+:root{--bg:#f6f7f5;--card:#fff;--ink:#101311;--ink2:#4f5550;--muted:#858b86;--line:rgba(16,19,17,.1);--grid:#e2e5e1;--up:#1a7f37;--down:#c93a3a;--accent:#2a6fc9}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121513;--card:#1b1f1c;--ink:#eef0ed;--ink2:#c0c5bf;--muted:#878d88;--line:rgba(255,255,255,.1);--grid:#2a2f2b;--up:#3fb950;--down:#e66767;--accent:#5a9be8;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121513;--card:#1b1f1c;--ink:#eef0ed;--ink2:#c0c5bf;--muted:#878d88;--line:rgba(255,255,255,.1);--grid:#2a2f2b;--up:#3fb950;--down:#e66767;--accent:#5a9be8;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1100px;margin:0 auto;padding-block:24px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+button:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between;margin-bottom:20px}
+h1{font-size:22px;font-weight:500;margin:0}.sub{color:var(--muted);font-size:13px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+select,button{font:inherit;font-size:14px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+button.on{border-color:var(--accent);color:var(--accent)}
+#setups button{padding:6px 12px}#setups button:not(.on){color:var(--muted);text-decoration:line-through}
+.flt{color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-bottom:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;min-width:0}
+.lbl{font-size:13px;color:var(--ink2);margin-bottom:6px}.big{font-size:30px;font-weight:500;line-height:1.2}
+.row{display:flex;justify-content:space-between;gap:8px;font-size:14px;margin-top:6px;color:var(--ink2)}.row b{color:var(--ink);font-weight:500}
+.up{color:var(--up)}.down{color:var(--down)}
+.bar{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:12px 0 4px;background:var(--grid);gap:2px}
+.bar span{display:block;height:100%}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:12px;margin-bottom:12px}
+.chart{position:relative;height:260px}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:6px 8px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--muted);font-weight:500}td.n,th.n{text-align:right}.tbl{overflow-x:auto}
+.note{color:var(--muted);font-size:12px;margin-top:12px}
+</style>
+<main>
+<header><div><h1>Day trading paper</h1><div class="sub" id="sub"></div></div>
+<div class="filters" style="margin-left:auto"><div class="filters" id="setups" role="group" aria-label="Setups incluidos"></div><select id="period" aria-label="Periodo"></select></div></header>
+<p class="sub flt" id="fltNote" hidden style="margin:-12px 0 16px"></p>
+
+<div class="grid">
+ <div class="card"><div class="lbl">Capital</div><div class="big" id="cap"></div>
+  <div class="row"><span>Inicio del periodo</span><b id="capStart"></b></div>
+  <div class="row"><span>Ganancia / pérdida</span><b id="pnl"></b></div></div>
+ <div class="card"><div class="lbl">Trades</div><div class="big" id="nTrades"></div>
+  <div class="bar" id="wlBar"></div>
+  <div class="row"><span class="up">Ganadores <b id="nWin"></b></span><span class="down">Perdedores <b id="nLoss"></b></span></div></div>
+ <div class="card"><div class="lbl">Ganancia diaria promedio</div><div class="big" id="daily"></div>
+  <div class="row"><span>Días operados</span><b id="days"></b></div>
+  <div class="row"><span>R total / promedio por trade</span><b id="rtot"></b></div></div>
+ <div class="card"><div class="lbl">Rendimiento del periodo</div><div class="big" id="pct"></div>
+  <div class="row"><span>Mejor trade en R</span><b id="best"></b></div>
+  <div class="row"><span>Peor trade en R</span><b id="worst"></b></div></div>
+</div>
+
+<div class="grid">
+ <div class="card"><div class="lbl">Mejor día</div><div class="big" id="bdV"></div><div class="row"><span id="bdD"></span><b id="bdR"></b></div></div>
+ <div class="card"><div class="lbl">Peor día</div><div class="big" id="wdV"></div><div class="row"><span id="wdD"></span><b id="wdR"></b></div></div>
+ <div class="card"><div class="lbl">Mejor trade</div><div class="big" id="btV"></div><div class="row"><span id="btD"></span><b id="btR"></b></div></div>
+ <div class="card"><div class="lbl">Peor trade</div><div class="big" id="wtV"></div><div class="row"><span id="wtD"></span><b id="wtR"></b></div></div>
+</div>
+
+<div class="charts">
+ <div class="card"><div class="lbl">Capital acumulado</div><div class="chart"><canvas id="eqChart" role="img" aria-label="Evolución del capital trade a trade"></canvas></div></div>
+ <div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+  <div class="lbl" style="margin:0">% ganado por <span id="byLbl">semana</span></div>
+  <div class="filters"><button id="byW" class="on">Semana</button><button id="byM">Mes</button></div></div>
+  <div class="chart"><canvas id="pctChart" role="img" aria-label="Porcentaje ganado por semana o por mes"></canvas></div></div>
+</div>
+
+<div class="card"><div class="lbl">Trades del periodo</div><div class="tbl"><table>
+<thead><tr><th>Fecha</th><th>Ticker</th><th>Setup</th><th class="n">R</th><th class="n">P&amp;L</th><th>Salida</th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+<div class="note" id="note"></div></div>
+
+<div class="card" id="shCard" style="margin-top:12px"><div class="lbl">HOD en sombra: no operados, resultado simulado</div>
+<div class="sub" id="shSub"></div>
+<div class="grid" style="margin:12px 0 0">
+ <div><div class="lbl">Resultado simulado</div><div class="big" id="shPnl"></div><div class="row"><span>R total</span><b id="shR"></b></div></div>
+ <div><div class="lbl">Señales con fill</div><div class="big" id="shN"></div><div class="row"><span class="up">Ganadores <b id="shW"></b></span><span class="down">Perdedores <b id="shL"></b></span></div></div>
+ <div><div class="lbl">Si se hubieran operado: real + HOD en sombra</div><div class="big" id="shTot"></div><div class="row"><span>Real del periodo (todos los setups operados)</span><b id="shReal"></b></div></div>
+</div>
+<div class="tbl" style="margin-top:12px"><table>
+<thead><tr><th>Fecha</th><th>Ticker</th><th>Fill</th><th class="n">Base</th><th class="n">R</th><th class="n">P&amp;L</th><th>Salida</th></tr></thead>
+<tbody id="shRows"></tbody></table></div>
+<div class="note">Desde el lunes 09/11 los HOD no se operan. Cada señal HOD se registra con el tamaño que habría tenido y se simula con velas de 1 minuto y las reglas actuales del bot (entrada stop-limit hasta las 11:30, mitad antes de 08:55, breakeven, lock, trailing, stop por tiempo, flatten 14:45). No suman al capital ni a los trades de arriba; sigue el filtro de periodo. Base: minutos desde que se hizo el máximo que se rompe (hasta el 06/11 los HOD ganadores tuvieron 16–35 min de base y 4 de 5 perdedores, 0–8 min).</div></div>
+
+<div class="card" style="margin-top:12px"><div class="lbl">Forecast reinvirtiendo la ganancia cada día</div>
+<div class="sub" id="fcRate"></div>
+<div class="row" style="justify-content:flex-start;gap:16px;flex-wrap:wrap;font-size:12px;margin-top:10px">
+ <span style="display:flex;align-items:center;gap:6px"><span style="width:10px;height:10px;border-radius:2px;background:var(--accent)"></span>Ritmo actual</span>
+ <span style="display:flex;align-items:center;gap:6px"><span style="width:10px;height:10px;border-radius:2px;background:var(--accent);opacity:.4"></span>Mitad del ritmo (escenario realista)</span></div>
+<div class="charts" style="margin:8px 0 0">
+ <div><div class="lbl">Arrancando con $25.000</div><div class="chart"><canvas id="fc25" role="img" aria-label="Forecast de capital a 1, 3 y 6 meses arrancando con 25.000 dólares"></canvas></div></div>
+ <div><div class="lbl">Arrancando con $50.000</div><div class="chart"><canvas id="fc50" role="img" aria-label="Forecast de capital a 1, 3 y 6 meses arrancando con 50.000 dólares"></canvas></div></div>
+</div>
+<div class="tbl" style="margin-top:12px"><table>
+<thead><tr><th>Capital inicial</th><th>Escenario</th><th class="n">1 mes</th><th class="n">3 meses</th><th class="n">6 meses</th></tr></thead>
+<tbody id="fcRows"></tbody></table></div>
+<div class="note">Proyección: supone que el rendimiento diario de todo el historial se repite cada día hábil (21 por mes), con la ganancia reinvertida. Con pocos trades es una estimación muy inestable. Por encima de ~$150–200k la liquidez de acciones de $10–15 empieza a empeorar los fills y el crecimiento compuesto deja de escalar igual.</div></div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+const D={"initial": 25000.0, "trades": [{"d": "2026-10-22", "tk": "CSX", "setup": "VWAP", "r": 1.7, "pnl": 178.54, "scaled": true, "exit": "Venta manual del usuario (stop movido 51.22>51.45>51.56)"}, {"d": "2026-10-23", "tk": "RITM", "setup": "ORB", "r": 0.13, "pnl": 51.71, "scaled": true, "exit": "Venta manual del usuario (target bajado 9.49>9.28>9.19)"}, {"d": "2026-10-26", "tk": "TENB", "setup": "VWAP", "r": 0.53, "pnl": 106.67, "scaled": true, "exit": "Cierre manual pedido por el usuario a CIC (plan CIC: BE +1R, trailing HL 1m)"}, {"d": "2026-10-28", "tk": "GMAB", "setup": "HOD", "r": 1.74, "pnl": 913.94, "scaled": true, "exit": "Target"}, {"d": "2026-10-28", "tk": "ADT", "setup": "VWAP", "r": 0.56, "pnl": 166.44, "scaled": true, "exit": "Lock 50%"}, {"d": "2026-10-29", "tk": "GEN", "setup": "HOD", "r": -1.03, "pnl": -366.54, "scaled": false, "exit": "Stop"}, {"d": "2026-10-29", "tk": "CMG", "setup": "VWAP", "r": 0.57, "pnl": 161.0, "scaled": false, "exit": "Stop movido (30.99)"}, {"d": "2026-10-29", "tk": "CVNA", "setup": "VWAP", "r": 0.75, "pnl": 93.0, "scaled": false, "exit": "Stop movido (67.99)"}, {"d": "2026-10-29", "tk": "BHC", "setup": "VWAP", "r": 0.71, "pnl": 291.7, "scaled": false, "exit": "Stop movido (8.54)"}, {"d": "2026-11-02", "tk": "RIVN", "setup": "HOD", "r": 1.38, "pnl": 685.8, "scaled": false, "exit": "Stop movido (13.48)"}, {"d": "2026-11-02", "tk": "CDE", "setup": "HOD", "r": -1.0, "pnl": -384.3, "scaled": false, "exit": "Stop"}, {"d": "2026-11-03", "tk": "INTC", "setup": "HOD", "r": -1.0, "pnl": -186.76, "scaled": false, "exit": "Stop"}, {"d": "2026-11-03", "tk": "IONQ", "setup": "VWAP", "r": -1.05, "pnl": -178.92, "scaled": false, "exit": "Stop"}, {"d": "2026-11-03", "tk": "NVTS", "setup": "VWAP", "r": 2.09, "pnl": 673.44, "scaled": false, "exit": "Target"}, {"d": "2026-11-03", "tk": "TEVA", "setup": "HOD", "r": 0.7, "pnl": 151.84, "scaled": false, "exit": "Stop movido (43.06)"}, {"d": "2026-11-04", "tk": "NVO", "setup": "HOD", "r": -1.04, "pnl": -328.12, "scaled": false, "exit": "Stop"}, {"d": "2026-11-04", "tk": "RKT", "setup": "ORB", "r": -1.0, "pnl": -331.2, "scaled": false, "exit": "Stop"}, {"d": "2026-11-04", "tk": "MDLN", "setup": "VWAP", "r": 2.53, "pnl": 336.48, "scaled": false, "exit": "Target"}, {"d": "2026-11-04", "tk": "UBS", "setup": "VWAP", "r": 1.75, "pnl": 149.52, "scaled": false, "exit": "Stop movido (50.37)"}, {"d": "2026-11-05", "tk": "VERX", "setup": "VWAP", "r": 0.71, "pnl": 199.16, "scaled": false, "exit": "Stop movido (17.81)"}, {"d": "2026-11-05", "tk": "SONY", "setup": "VWAP", "r": 1.17, "pnl": 136.36, "scaled": false, "exit": "Stop movido (28.04)"}, {"d": "2026-11-06", "tk": "SMCI", "setup": "VWAP", "r": -1.04, "pnl": -210.98, "scaled": false, "exit": "Stop"}, {"d": "2026-11-06", "tk": "LUNR", "setup": "HOD", "r": -1.06, "pnl": -546.06, "scaled": false, "exit": "Stop"}, {"d": "2026-11-09", "tk": "CDE", "setup": "VWAP", "r": -1.25, "pnl": -147.87, "scaled": false, "exit": "Stop"}, {"d": "2026-11-09", "tk": "CNH", "setup": "ORB", "r": 1.89, "pnl": 409.26, "scaled": false, "exit": "Target"}, {"d": "2026-11-09", "tk": "TTD", "setup": "HOD", "r": 0.48, "pnl": 241.67, "scaled": false, "exit": "Stop movido (14.51)"}, {"d": "2026-11-09", "tk": "DB", "setup": "VWAP", "r": 1.33, "pnl": 117.92, "scaled": false, "exit": "Stop movido (36.46)"}, {"d": "2026-11-11", "tk": "INTC", "setup": "HOD", "r": -1.0, "pnl": -252.88, "scaled": false, "exit": "Stop"}, {"d": "2026-11-11", "tk": "SMCI", "setup": "HOD", "r": 1.91, "pnl": 575.19, "scaled": false, "exit": "Target"}, {"d": "2026-11-11", "tk": "RKLB", "setup": "HOD", "r": 0.71, "pnl": 193.8, "scaled": false, "exit": "Tiempo 90 min"}, {"d": "2026-11-11", "tk": "OKLO", "setup": "VWAP", "r": -0.11, "pnl": -21.06, "scaled": false, "exit": "Stop manual a breakeven 26.48 (pedido del usuario); disparo con precio 26.475, fill 26.46"}], "shadow": [], "shadow_from": "2026-11-09", "shadow_on": false, "generated": "11/11/2026 10:35"};
+const MES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const money=v=>(v<0?'-':v>0?'+':'')+'$'+Math.abs(v).toLocaleString('es-AR',{maximumFractionDigits:0});
+const usd=v=>'$'+v.toLocaleString('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2});
+const pct=v=>(v>0?'+':'')+v.toFixed(2)+'%';
+const dmy=s=>s.slice(8,10)+'/'+s.slice(5,7);
+const monday=s=>{const d=new Date(s+'T12:00:00');d.setDate(d.getDate()-((d.getDay()+6)%7));return d.toISOString().slice(0,10)};
+const friday=m=>{const d=new Date(m+'T12:00:00');d.setDate(d.getDate()+4);return d.toISOString().slice(0,10)};
+const ALL=D.trades;ALL.forEach(t=>{t.w=monday(t.d);t.m=t.d.slice(0,7)});
+const weeks=[...new Set(ALL.map(t=>t.w))],months=[...new Set(ALL.map(t=>t.m))];
+/* Filtro por setup: recalcula el capital como si solo se hubieran operado los setups activos */
+const SETUPS=['VWAP','HOD','ORB','N/D'].filter(s=>ALL.some(t=>t.setup===s)).concat([...new Set(ALL.map(t=>t.setup))].filter(s=>!['VWAP','HOD','ORB','N/D'].includes(s)));
+const SNAME={'N/D':'Sin setup'};
+let on=new Set(SETUPS);
+try{const s=JSON.parse(localStorage.getItem('dtSetups')||'null');if(Array.isArray(s)){const v=s.filter(x=>SETUPS.includes(x));if(v.length)on=new Set(v)}}catch(e){}
+let S=[],cum=D.initial;
+function build(){let c=D.initial;S=ALL.filter(t=>on.has(t.setup));S.forEach(t=>{t.before=c;c+=t.pnl;t.after=c});cum=c}
+const stEl=document.getElementById('setups');
+function drawSetups(){stEl.innerHTML=SETUPS.map(s=>{const n=ALL.filter(t=>t.setup===s).length;return `<button data-s="${s}" class="${on.has(s)?'on':''}" aria-pressed="${on.has(s)}">${SNAME[s]||s} <span style="opacity:.7">${n}</span></button>`}).join('')}
+stEl.onclick=e=>{const b=e.target.closest('button');if(!b)return;const s=b.dataset.s;if(on.has(s)){if(on.size===1)return;on.delete(s)}else on.add(s);
+ try{localStorage.setItem('dtSetups',JSON.stringify([...on]))}catch(e){}drawSetups();build();render();fcUpdate()};
+drawSetups();build();
+const wName=w=>'Semana '+dmy(w)+' – '+dmy(friday(w)),mName=m=>MES[+m.slice(5,7)-1]+' '+m.slice(0,4);
+const sel=document.getElementById('period');
+sel.innerHTML='<option value="all">Todo desde el inicio</option><optgroup label="Por semana">'+weeks.slice().reverse().map(w=>`<option value="w:${w}">${wName(w)}</option>`).join('')+'</optgroup><optgroup label="Por mes">'+months.slice().reverse().map(m=>`<option value="m:${m}">${mName(m)}</option>`).join('')+'</optgroup>';
+try{const s=localStorage.getItem('dtPeriod');if(s&&[...sel.options].some(o=>o.value===s))sel.value=s}catch(e){}
+let by='w',eq,pc;
+function pick(){const v=sel.value;if(v==='all')return S;const[k,x]=v.split(':');return S.filter(t=>(k==='w'?t.w:t.m)===x)}
+function startOf(){const v=sel.value;if(v==='all')return D.initial;const[k,x]=v.split(':');const p=S.filter(t=>(k==='w'?t.w:t.m)<x);return p.length?p[p.length-1].after:D.initial}
+function setTxt(id,txt,cls){const e=document.getElementById(id);e.textContent=txt;e.classList.remove('up','down');if(cls)e.classList.add(cls)}
+function render(){
+ const T=pick(),start=T.length?T[0].before:startOf(),pnl=T.reduce((a,t)=>a+t.pnl,0),end=start+pnl;
+ const W=T.filter(t=>t.r>0),L=T.filter(t=>t.r<=0),days=new Set(T.map(t=>t.d)).size,R=T.reduce((a,t)=>a+t.r,0);
+ const sgn=v=>v>0?'up':v<0?'down':'';
+ const off=SETUPS.filter(s=>!on.has(s));
+ document.getElementById('sub').innerHTML=(sel.value==='all'?'Desde el '+dmy(ALL[0].d)+' · ':'')+'Inversión inicial '+usd(D.initial)+' · actualizado '+D.generated;
+ const fn=document.getElementById('fltNote');fn.hidden=!off.length;
+ fn.textContent=off.length?'Simulación sin '+off.map(s=>SNAME[s]||s).join(', ')+': el capital se recalcula como si esos trades no se hubieran hecho.':'';
+ setTxt('cap',usd(end));setTxt('capStart',usd(start));setTxt('pnl',money(pnl),sgn(pnl));
+ setTxt('nTrades',T.length);setTxt('nWin',W.length+' ('+(T.length?Math.round(W.length/T.length*100):0)+'%)');setTxt('nLoss',L.length+' ('+(T.length?Math.round(L.length/T.length*100):0)+'%)');
+ document.getElementById('wlBar').innerHTML=T.length?`<span style="width:${W.length/T.length*100}%;background:var(--up)"></span><span style="width:${L.length/T.length*100}%;background:var(--down)"></span>`:'';
+ const dly=days?pnl/days:0;setTxt('daily',money(dly),sgn(dly));setTxt('days',days);
+ setTxt('rtot',(R>0?'+':'')+R.toFixed(2)+'R / '+(T.length?(R/T.length>0?'+':'')+(R/T.length).toFixed(2)+'R':'–'));
+ setTxt('pct',pct(start?pnl/start*100:0),sgn(pnl));
+ const b=T.reduce((a,t)=>!a||t.r>a.r?t:a,null),w=T.reduce((a,t)=>!a||t.r<a.r?t:a,null);
+ setTxt('best',b?b.tk+' '+dmy(b.d)+' ('+(b.r>0?'+':'')+b.r.toFixed(2)+'R)':'–');setTxt('worst',w?w.tk+' '+dmy(w.d)+' ('+(w.r>0?'+':'')+w.r.toFixed(2)+'R)':'–');
+ const R2=v=>(v>0?'+':'')+v.toFixed(2)+'R';
+ const dm=new Map();T.forEach(t=>{const x=dm.get(t.d)||{d:t.d,pnl:0,r:0,n:0};x.pnl+=t.pnl;x.r+=t.r;x.n++;dm.set(t.d,x)});
+ const DY=[...dm.values()],ext=(A,f)=>A.reduce((a,x)=>!a||f(x,a)?x:a,null);
+ const bd=ext(DY,(x,a)=>x.pnl>a.pnl),wd=ext(DY,(x,a)=>x.pnl<a.pnl),bt=ext(T,(x,a)=>x.pnl>a.pnl),wt=ext(T,(x,a)=>x.pnl<a.pnl);
+ const fill=(p,o,lbl)=>{if(!o){setTxt(p+'V','–');setTxt(p+'D','Sin trades');setTxt(p+'R','');return}
+  setTxt(p+'V',money(o.pnl)+(o.scaled?'*':''),sgn(o.pnl));setTxt(p+'D',lbl(o));setTxt(p+'R',R2(o.r),sgn(o.r))};
+ fill('bd',bd,o=>dmy(o.d)+' · '+o.n+(o.n===1?' trade':' trades'));fill('wd',wd,o=>dmy(o.d)+' · '+o.n+(o.n===1?' trade':' trades'));
+ fill('bt',bt,o=>o.tk+' '+dmy(o.d)+' · '+o.setup);fill('wt',wt,o=>o.tk+' '+dmy(o.d)+' · '+o.setup);
+ document.getElementById('rows').innerHTML=T.slice().reverse().map(t=>`<tr><td>${dmy(t.d)}</td><td>${t.tk}</td><td>${t.setup}</td><td class="n ${sgn(t.r)}">${t.r>0?'+':''}${t.r.toFixed(2)}</td><td class="n ${sgn(t.pnl)}">${money(t.pnl)}${t.scaled?'*':''}</td><td>${t.exit}</td></tr>`).join('');
+ document.getElementById('note').textContent=T.some(t=>t.scaled)?'* Trades anteriores al 29/10: se operaron sobre el equity real (~$99k) y su P&L está escalado a $25.000 para que sea comparable.':'';
+ renderShadow(pnl,sgn);
+ charts(T);try{localStorage.setItem('dtPeriod',sel.value)}catch(e){}
+}
+/* HOD en sombra: no operados desde shadow_from; resultado simulado por sombra_eval.py */
+function renderShadow(realPnl,sgn){
+ const card=document.getElementById('shCard');card.hidden=!D.shadow_on&&!(D.shadow||[]).length;if(card.hidden)return;
+ const v=sel.value,[k,x]=v.split(':');
+ const SH=(D.shadow||[]).map(t=>({...t,w:monday(t.d),m:t.d.slice(0,7)})).filter(t=>v==='all'||(k==='w'?t.w:t.m)===x);
+ const F=SH.filter(t=>t.r!==null),pnl=F.reduce((a,t)=>a+t.pnl,0),R=F.reduce((a,t)=>a+t.r,0),W=F.filter(t=>t.pnl>0).length;
+ setTxt('shSub',SH.length?SH.length+(SH.length===1?' señal registrada':' señales registradas')+' en el periodo':'Todavía no hay HOD en sombra en este periodo (empieza el '+dmy(D.shadow_from)+').');
+ setTxt('shPnl',F.length?money(pnl):'–',sgn(pnl));setTxt('shR',F.length?(R>0?'+':'')+R.toFixed(2)+'R':'–',sgn(R));
+ setTxt('shN',SH.length?F.length+' de '+SH.length:'0');setTxt('shW',W);setTxt('shL',F.length-W);
+ setTxt('shTot',money(realPnl+pnl),sgn(realPnl+pnl));setTxt('shReal',money(realPnl),sgn(realPnl));
+ document.getElementById('shRows').innerHTML=SH.slice().reverse().map(t=>`<tr><td>${dmy(t.d)}</td><td>${t.tk}</td><td>${t.fill_t||'–'}</td><td class="n">${t.base!==''&&t.base!=null?t.base+' min':'–'}</td><td class="n ${t.r===null?'':sgn(t.r)}">${t.r===null?'–':(t.r>0?'+':'')+t.r.toFixed(2)}</td><td class="n ${t.pnl===null?'':sgn(t.pnl)}">${t.pnl===null?'–':money(t.pnl)}</td><td>${t.exit}${t.freno?' · en real lo frenaba: '+t.freno:''}</td></tr>`).join('');
+}
+function charts(T){
+ const ink=css('--ink2'),mut=css('--muted'),grid=css('--grid'),acc=css('--accent'),up=css('--up'),dn=css('--down');
+ const base={responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{grid:{display:false},ticks:{color:mut,autoSkip:true,maxRotation:0}},y:{grid:{color:grid},border:{display:false},ticks:{color:mut}}}};
+ const pts=[{x:'Inicio',y:T.length?T[0].before:startOf()}].concat(T.map(t=>({x:t.tk+' '+dmy(t.d),y:+t.after.toFixed(2)})));
+ eq&&eq.destroy();eq=new Chart(document.getElementById('eqChart'),{type:'line',data:{labels:pts.map(p=>p.x),datasets:[{data:pts.map(p=>p.y),borderColor:acc,backgroundColor:acc+'1a',fill:true,borderWidth:2,pointRadius:3,pointBackgroundColor:acc,tension:0}]},
+  options:{...base,interaction:{mode:'index',intersect:false},plugins:{legend:{display:false},tooltip:{callbacks:{label:i=>usd(i.raw)}}},scales:{...base.scales,y:{...base.scales.y,ticks:{color:mut,callback:v=>'$'+v.toLocaleString('es-AR')}}}}});
+ const keys=by==='w'?weeks:months,cur=sel.value==='all'?null:sel.value.split(':');
+ const vals=keys.map(k=>{const g=S.filter(t=>(by==='w'?t.w:t.m)===k);return g.length?g.reduce((a,t)=>a+t.pnl,0)/g[0].before*100:0});
+ const hi=k=>!cur||(cur[0]===by&&cur[1]===k)||(cur[0]!==by&&ALL.some(t=>(by==='w'?t.w:t.m)===k&&(cur[0]==='w'?t.w:t.m)===cur[1]));
+ pc&&pc.destroy();pc=new Chart(document.getElementById('pctChart'),{type:'bar',data:{labels:keys.map(k=>by==='w'?dmy(k)+'–'+dmy(friday(k)):mName(k)),datasets:[{data:vals.map(v=>+v.toFixed(2)),backgroundColor:keys.map((k,i)=>(vals[i]>=0?up:dn)+(hi(k)?'':'55')),borderRadius:4,maxBarThickness:36}]},
+  options:{...base,plugins:{legend:{display:false},tooltip:{callbacks:{label:i=>pct(i.raw)}}},scales:{...base.scales,y:{...base.scales.y,ticks:{color:mut,callback:v=>v+'%'}}}}});
+}
+const wdays=(a,b)=>{let n=0;const d=new Date(a+'T12:00:00'),e=new Date(b+'T12:00:00');for(;d<=e;d.setDate(d.getDate()+1)){const k=d.getDay();if(k&&k<6)n++}return n};
+const FCH=[['1 mes',21],['3 meses',63],['6 meses',126]];
+const fcN=wdays(ALL[0].d,ALL[ALL.length-1].d);let fcLr=0;
+const fcVal=(c,lr,days)=>c*Math.exp(lr*days);
+function fcUpdate(){
+ fcLr=Math.log(cum/D.initial)/fcN;
+ document.getElementById('fcRate').textContent=`Ritmo actual: ${pct((cum/D.initial-1)*100)} en ${fcN} días hábiles = ${((Math.exp(fcLr)-1)*100).toFixed(2)}% por día. Mitad del ritmo: ${((Math.exp(fcLr/2)-1)*100).toFixed(2)}% por día.`;
+ document.getElementById('fcRows').innerHTML=[25000,50000].flatMap(c=>[['Ritmo actual',fcLr],['Mitad del ritmo',fcLr/2]].map(([n,lr])=>`<tr><td>${usd(c)}</td><td>${n}</td>${FCH.map(([,d])=>{const v=fcVal(c,lr,d);return `<td class="n">${usd(Math.round(v))} <span class="${v>=c?'up':'down'}">(${money(v-c)})</span></td>`}).join('')}</tr>`)).join('');
+ fcDraw();
+}
+let fcc={};
+function fcDraw(){
+ const mut=css('--muted'),grid=css('--grid'),acc=css('--accent');
+ [['fc25',25000],['fc50',50000]].forEach(([id,c])=>{
+  fcc[id]&&fcc[id].destroy();
+  fcc[id]=new Chart(document.getElementById(id),{type:'bar',data:{labels:FCH.map(h=>h[0]),datasets:[
+   {label:'Ritmo actual',data:FCH.map(([,d])=>Math.round(fcVal(c,fcLr,d))),backgroundColor:acc,borderRadius:4,maxBarThickness:28},
+   {label:'Mitad del ritmo',data:FCH.map(([,d])=>Math.round(fcVal(c,fcLr/2,d))),backgroundColor:acc+'66',borderRadius:4,maxBarThickness:28}]},
+   options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:i=>i.dataset.label+': '+usd(i.raw)+' ('+money(i.raw-c)+')'}}},
+    scales:{x:{grid:{display:false},ticks:{color:mut}},y:{beginAtZero:true,grid:{color:grid},border:{display:false},ticks:{color:mut,callback:v=>'$'+(v/1000).toLocaleString('es-AR')+'k'}}}}});
+ });
+}
+const bw=document.getElementById('byW'),bm=document.getElementById('byM');
+bw.onclick=()=>{by='w';bw.className='on';bm.className='';document.getElementById('byLbl').textContent='semana';charts(pick())};
+bm.onclick=()=>{by='m';bm.className='on';bw.className='';document.getElementById('byLbl').textContent='mes';charts(pick())};
+sel.onchange=render;render();fcUpdate();
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{charts(pick());fcDraw()});
+new MutationObserver(()=>{charts(pick());fcDraw()}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+</script>

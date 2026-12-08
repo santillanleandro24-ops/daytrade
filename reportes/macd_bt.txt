@@ -1,0 +1,35 @@
+=== INTRADIA QQQ/SPY (RTH, cierra 15:55) ===
+QQQ  5m 1.5R     2025:  199 tr win  52% +0.082R | 2026:  163 tr win  51% +0.089R
+QQQ  5m personal 2025:  205 tr win  56% +0.037R | 2026:  165 tr win  56% +0.093R
+QQQ 15m 1.5R     2025:   78 tr win  45% -0.059R | 2026:   57 tr win  49% -0.023R
+QQQ 15m personal 2025:   78 tr win  50% -0.038R | 2026:   57 tr win  51% -0.045R
+QQQ 30m 1.5R     2025:   37 tr win  46% -0.157R | 2026:   27 tr win  48% +0.086R
+QQQ 30m personal 2025:   37 tr win  46% -0.157R | 2026:   27 tr win  48% +0.107R
+QQQ 60m 1.5R     2025:   15 tr win  47% -0.017R | 2026:   22 tr win  27% -0.126R
+QQQ 60m personal 2025:   15 tr win  47% -0.014R | 2026:   22 tr win  27% -0.126R
+SPY  5m 1.5R     2025:  207 tr win  48% -0.017R | 2026:  166 tr win  51% +0.100R
+SPY  5m personal 2025:  209 tr win  52% -0.021R | 2026:  170 tr win  55% +0.103R
+SPY 15m 1.5R     2025:   83 tr win  48% -0.046R | 2026:   61 tr win  51% +0.019R
+SPY 15m personal 2025:   83 tr win  49% -0.052R | 2026:   61 tr win  51% -0.026R
+SPY 30m 1.5R     2025:   33 tr win  36% -0.220R | 2026:   30 tr win  50% +0.050R
+SPY 30m personal 2025:   33 tr win  36% -0.223R | 2026:   30 tr win  50% +0.007R
+SPY 60m 1.5R     2025:   15 tr win  47% -0.061R | 2026:   18 tr win  28% -0.209R
+SPY 60m personal 2025:   15 tr win  47% -0.044R | 2026:   18 tr win  28% -0.209R
+
+=== DIARIO ETFs 2016-2026 ===
+SPY 1D 1.5R     2016-2020:    6 tr win  67% +0.655R | 2021-2024:   11 tr win  55% +0.322R | 2025:    1 tr win   0% -1.013R | 2026:    2 tr win  50% +0.213R
+SPY 1D personal 2016-2020:    6 tr win  67% +0.321R | 2021-2024:   11 tr win  55% +0.458R | 2025:    1 tr win   0% -1.013R | 2026:    2 tr win  50% +0.338R
+QQQ 1D 1.5R     2016-2020:    5 tr win 100% +1.489R | 2021-2024:   11 tr win  64% +0.576R | 2025:    1 tr win   0% -1.008R | 2026:    2 tr win  50% +0.243R
+QQQ 1D personal 2016-2020:    6 tr win 100% +0.988R | 2021-2024:   12 tr win  67% +0.694R | 2025:    1 tr win   0% -1.008R | 2026:    2 tr win  50% +0.368R
+IWM 1D 1.5R     2016-2020:    7 tr win  71% +0.776R | 2021-2024:    9 tr win  56% +0.371R | 2025:    4 tr win  25% -0.432R | 2026:    4 tr win  25% -0.390R
+IWM 1D personal 2016-2020:    7 tr win  71% +0.526R | 2021-2024:   10 tr win  70% +0.601R | 2025:    4 tr win  25% -0.754R | 2026:    4 tr win  50% -0.015R
+DIA 1D 1.5R     2016-2020:    8 tr win  62% +0.549R | 2021-2024:    9 tr win  56% +0.366R | 2025:    2 tr win   0% -1.016R | 2026:    2 tr win 100% +1.472R
+DIA 1D personal 2016-2020:    8 tr win  75% +0.487R | 2021-2024:    9 tr win  67% +0.302R | 2025:    2 tr win  50% -0.391R | 2026:    2 tr win 100% +1.722R
+
+=== DIARIO universo acciones liquidas (precio >= $5, $vol 20d >= $20M) ===
+universo 1.5R     2025: 4945 tr win  39% -0.073R | 2026 ene-jun: 2551 tr win  43% +0.044R | 2026 jul-nov: 2468 tr win  39% -0.108R
+   long: 2025: 2820 tr win  44% +0.053R | 2026 ene-jun: 1522 tr win  49% +0.194R | 2026 jul-nov: 1521 tr win  37% -0.149R
+   short: 2025: 2125 tr win  33% -0.239R | 2026 ene-jun: 1029 tr win  35% -0.178R | 2026 jul-nov:  947 tr win  42% -0.044R
+universo personal 2025: 5057 tr win  47% -0.062R | 2026 ene-jun: 2635 tr win  52% +0.049R | 2026 jul-nov: 2555 tr win  45% -0.103R
+   long: 2025: 2894 tr win  51% +0.053R | 2026 ene-jun: 1575 tr win  56% +0.178R | 2026 jul-nov: 1574 tr win  44% -0.144R
+   short: 2025: 2163 tr win  41% -0.216R | 2026 ene-jun: 1060 tr win  46% -0.142R | 2026 jul-nov:  981 tr win  46% -0.037R

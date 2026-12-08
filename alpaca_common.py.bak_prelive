@@ -1,0 +1,69 @@
+"""Helpers compartidos para los scripts de Alpaca PAPER (solo lectura).
+
+Nunca imprime las keys.
+"""
+import os
+import sys
+from pathlib import Path
+
+from dotenv import load_dotenv
+
+HERE = Path(__file__).resolve().parent
+EXPECTED_ACCOUNT = "PA3YVWVSEVR7"
+DATA_URL = "https://data.alpaca.markets"
+REQUIRED = ("APCA_API_KEY_ID", "APCA_API_SECRET_KEY", "APCA_API_BASE_URL")
+
+# Capital virtual: los trades se dimensionan como si la cuenta tuviera VIRTUAL_CAPITAL, reinvirtiendo
+# ganancias y descontando perdidas desde VIRTUAL_BASE_EQUITY (equity real al arrancar, 28/10/2026).
+# None = usar el equity real de la cuenta.
+VIRTUAL_CAPITAL = 25_000.00
+VIRTUAL_BASE_EQUITY = 97_475.70
+# Historia de la base: 99_226.37 (29/10) -> -318.24 (HMY y DAL del 02/11 no cuentan) -> -1_417.30 (03/11: suma
+# los 5 trades del 22-28/10 escalados a $25k, tambien del bot) -> -10.58 (ajuste journal vs. equity real; escala fija 25k/99_226.37) para que
+# el capital virtual coincida con el dashboard (25.000 + todos los trades del journal).
+
+
+def load_env():
+    """Carga las APCA_* del .env (override: el .env manda sobre el entorno)."""
+    load_dotenv(HERE / ".env", override=True)
+    missing = [k for k in REQUIRED if not os.getenv(k)]
+    if missing:
+        sys.exit(f"ERROR: faltan variables en .env: {', '.join(missing)}")
+
+    base = os.environ["APCA_API_BASE_URL"].rstrip("/")
+    if base.endswith("/v2"):
+        base = base[:-3]
+    if "paper-api" not in base:
+        sys.exit("ERROR: APCA_API_BASE_URL no es el endpoint PAPER. Abortando.")
+    return base
+
+
+def verify_account(base):
+    """Devuelve la cuenta; frena si no es la cuenta paper del experimento."""
+    import requests
+
+    r = requests.get(f"{base}/v2/account", headers=headers(), timeout=10)
+    r.raise_for_status()
+    acct = r.json()
+    if acct.get("account_number") != EXPECTED_ACCOUNT:
+        sys.exit(f"ERROR: account_number {acct.get('account_number')!r} != {EXPECTED_ACCOUNT}. Abortando.")
+    return acct
+
+
+def trading_equity(acct):
+    """Capital sobre el que se calculan riesgo, tope de nocional y lock (virtual si esta configurado)."""
+    real = float(acct["equity"])
+    if VIRTUAL_CAPITAL is None:
+        return real
+    return VIRTUAL_CAPITAL + (real - VIRTUAL_BASE_EQUITY)
+
+
+def capital_label():
+    return "capital virtual" if VIRTUAL_CAPITAL is not None else "equity"
+
+
+def headers():
+    return {
+        "APCA-API-KEY-ID": os.environ["APCA_API_KEY_ID"],
+        "APCA-API-SECRET-KEY": os.environ["APCA_API_SECRET_KEY"],
+    }

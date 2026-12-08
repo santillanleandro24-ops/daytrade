@@ -1,0 +1,21 @@
+Fecha,Ticker,Hora senal CT,Detectada CT,Accion,Motivo,Entrada plan,Stop,Acciones,Fill,Hora fill CT,Salida,Hora salida CT,Motivo salida,R,$,Ranking,Sube %,RVOL
+2026-12-04,CHPT,08:32:00,08:32:12,No opero,Sin fill en 20s (limit +2%),12.11,10.899,,,,,,,,,3,42.8,25.2
+2026-12-04,EHGO,08:34:10,08:34:12,No opero,Sin fill en 20s (limit +2%),3.73,3.357,,,,,,,,,1,89.7,41.8
+2026-12-04,EHGO,08:38:10,08:38:13,No opero,Re-entrada (regla: una sola entrada por accion),4.09,3.681,,,,,,,,,1,108.2,72.3
+2026-12-04,CHPT,08:41:30,08:41:42,No opero,Re-entrada (regla: una sola entrada por accion),12.66,11.394,,,,,,,,,2,49.4,30.5
+2026-12-04,CHPT,08:42:50,08:44:11,No opero,Senal vieja: detectada 81s despues (> 30s),12.99,11.691,,,,,,,,,2,52.4,30.6
+2026-12-04,GOVX,09:35:50,09:35:55,Opero,Senal v2 (1ra entrada),14.16,12.744,353,14.23,09:35:57,16.2843,09:43:07,Spike: pierde minimo 10s,1.38,725.18,1,150.3,13.0
+2026-12-04,GOVX,09:43:00,09:43:11,No opero,Re-entrada (regla: una sola entrada por accion),16.25,14.625,,,,,,,,,1,187.1,15.4
+2026-12-04,GOVX,09:44:50,09:44:55,No opero,Re-entrada (regla: una sola entrada por accion),18.08,16.272,,,,,,,,,1,229.0,16.1
+2026-12-07,POAS,07:29:30,07:29:38,Opero,Senal v2 (1ra entrada),2.62,2.358,1908,2.65,07:29:40,2.5542,07:31:46,Bailout 2 min,-0.33,-182.81,1,77.4,89.1
+2026-12-07,POAS,07:32:20,07:32:23,No opero,Re-entrada (regla: una sola entrada por accion),2.61,2.349,,,,,,,,,1,74.0,122.9
+2026-12-07,VEEA,09:05:00,09:05:08,Opero,Senal v2 (1ra entrada),9.24,8.316,541,9.2,09:05:13,9.2598,09:07:17,Bailout 2 min,0.07,32.33,2,64.2,6.5
+2026-12-07,VEEA,09:07:30,09:07:38,No opero,Re-entrada (regla: una sola entrada por accion),9.4,8.46,,,,,,,,,1,65.8,6.7
+2026-12-07,VEEA,09:11:00,09:11:09,No opero,Re-entrada (regla: una sola entrada por accion),9.12,8.208,,,,,,,,,2,59.5,9.0
+2026-12-07,WFF,09:32:20,09:32:23,Opero,Senal v2 (1ra entrada),2.25,2.025,163,2.29,09:32:45,2.39,09:34:48,Bailout 2 min,0.38,16.3,1,207.6,7.7
+2026-12-07,WFF,09:52:30,09:52:39,No opero,Re-entrada (regla: una sola entrada por accion),2.505,2.2545,,,,,,,,,1,238.4,6.8
+2026-12-07,JLHL,09:59:30,09:59:39,Opero,Senal v2 (1ra entrada),8.24,7.416,606,8.17,09:59:42,7.2524,10:00:44,Stop,-1.22,-556.07,2,89.0,55.3
+2026-12-08,CRE,07:05:20,07:05:34,Opero,Senal v2 (1ra entrada),3.85,3.465,1298,3.8,07:05:37,3.66,07:07:41,Bailout 2 min,-0.42,-181.72,1,59.9,645.2
+2026-12-08,STAK,07:08:20,07:08:34,Opero,Senal v2 (1ra entrada),2.92,2.628,1712,2.9,07:08:38,2.6,07:10:05,Stop,-1.1,-513.6,2,41.9,6.6
+2026-12-08,STAK,08:16:00,08:16:21,No opero,Re-entrada (regla: una sola entrada por accion),3.08,2.772,,,,,,,,,2,47.8,18.7
+2026-12-08,SMX,09:15:30,09:15:37,Opero,Senal v2 (1ra entrada),4.29,3.861,1165,4.29,09:15:40,3.87,10:24:07,"Emergencia: la PC se apago ~09:15 CT (reinicio 10:20) y el ejecutor murio con la posicion abierta sin gestion; cierre manual limit marketable (procedimiento de emergencia de la tarea)",-0.98,-489.3,1,51.1,

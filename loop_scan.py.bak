@@ -1,0 +1,167 @@
+"""Escaner en loop (solo lectura): busca senales de los 3 setups y termina al encontrar una.
+
+Uso: python loop_scan.py [--until HH:MM] [--interval 120] [--exclude ADT,PRCH]
+
+Universo: movers + most-actives de Alpaca, filtrados con TradingView (precio $5-$100,
+market cap > $2B, volumen promedio 10d > 1M, cambio > +2%). Se refresca cada 10 min.
+
+Senales (sobre la ultima vela 1m cerrada, siempre sobre VWAP, no extendido y SPY sin minimo nuevo):
+  ORB   cierre 1m sobre el maximo de los primeros 5 min (recien roto), vol > 1.5x prom 5; solo hasta 09:15 CT.
+  HOD   cierre 1m sobre el HOD previo, con el HOD previo hecho hace >= 5 min, vol > 1.5x prom 5.
+  VWAP  pullback que toco VWAP (<= 0.15 ATR) en las ultimas 5 velas, tras haber estado >= 1 ATR arriba
+        en los 45 min previos; volumen promedio 1m >= 1,000 (IEX);
+        vela verde que cierra sobre el maximo anterior con mas volumen.
+Al encontrar una senal imprime "SENAL ..." y termina (exit 0). El spread se informa; > 0.3% en IEX
+queda marcado (IEX es cota superior del spread real).
+"""
+import argparse
+import sys
+import time as t
+from datetime import datetime, time, timedelta
+from zoneinfo import ZoneInfo
+
+import requests
+
+from alpaca_common import DATA_URL, headers, load_env
+from analyze import atr, completed, get_bars, green_streak, vwap
+from scan import TV_URL
+
+ET, CT = ZoneInfo("America/New_York"), ZoneInfo("America/Chicago")
+VOL_MULT = 1.5
+MIN_AVG_VOL_1M = 1000  # IEX; filtra acciones finas donde cualquier oscilacion parece tendencia (HTHT 30/10)
+ORB_UNTIL = time(9, 15)
+UNIVERSE_REFRESH_S = 600
+
+
+def universe(exclude):
+    h = headers()
+    movers = requests.get(f"{DATA_URL}/v1beta1/screener/stocks/movers", headers=h, params={"top": 50}, timeout=10).json()
+    actives = requests.get(f"{DATA_URL}/v1beta1/screener/stocks/most-actives", headers=h,
+                           params={"by": "trades", "top": 50}, timeout=10).json()
+    # Gappers de premarket (dato de hoy aun con la demora de TradingView), ya filtrados por fundamentals.
+    gap = requests.post(TV_URL, timeout=15, headers={"User-Agent": "Mozilla/5.0"}, json={
+        "markets": ["america"], "columns": ["name"], "range": [0, 60],
+        "sort": {"sortBy": "premarket_volume", "sortOrder": "desc"},
+        "filter": [{"left": "premarket_change", "operation": "greater", "right": 3},
+                   {"left": "market_cap_basic", "operation": "greater", "right": 2e9},
+                   {"left": "average_volume_10d_calc", "operation": "greater", "right": 1e6}]}).json().get("data", [])
+    syms = list(dict.fromkeys([g["symbol"] for g in movers.get("gainers", [])] +
+                              [a["symbol"] for a in actives.get("most_actives", [])] +
+                              [r["d"][0] for r in gap]))
+    # TradingView solo para market cap y volumen promedio: su precio/% cambio llega demorado y en los
+    # primeros minutos muestra la sesion anterior. Precio y cambio del dia salen de snapshots de Alpaca.
+    cols = ["name", "market_cap_basic", "average_volume_10d_calc"]
+    rows = requests.post(TV_URL, timeout=15, headers={"User-Agent": "Mozilla/5.0"}, json={
+        "markets": ["america"], "columns": cols, "range": [0, 300],
+        "filter": [{"left": "name", "operation": "in_range", "right": syms}]}).json().get("data", [])
+    fund = [x["name"] for x in (dict(zip(cols, r["d"])) for r in rows)
+            if x["name"] not in exclude and (x["market_cap_basic"] or 0) > 2e9
+            and (x["average_volume_10d_calc"] or 0) > 1e6]
+    if not fund:
+        return []
+    snaps = requests.get(f"{DATA_URL}/v2/stocks/snapshots", headers=h,
+                         params={"symbols": ",".join(fund), "feed": "iex"}, timeout=10).json()
+    out = []
+    for s, sn in snaps.items():
+        price = ((sn or {}).get("latestTrade") or {}).get("p")
+        prev = ((sn or {}).get("prevDailyBar") or {}).get("c")
+        if price and prev and 5 <= price <= 100 and (price / prev - 1) * 100 > 2:
+            out.append(s)
+    return sorted(set(out))
+
+
+def spreads(syms):
+    q = requests.get(f"{DATA_URL}/v2/stocks/quotes/latest", headers=headers(),
+                     params={"symbols": ",".join(syms), "feed": "iex"}, timeout=10).json().get("quotes", {})
+    out = {}
+    for s, v in q.items():
+        if v.get("bp") and v.get("ap") and v["ap"] >= v["bp"]:
+            out[s] = (v["ap"] - v["bp"]) / ((v["ap"] + v["bp"]) / 2) * 100
+    return out
+
+
+def check(sym, b1, b5, open_, now):
+    """Devuelve (setup, detalle) o None."""
+    c1 = [b for b in completed(b1, 1, now) if b["t"] >= open_]
+    c5 = completed(b5, 5, now)
+    if len(c1) < 8 or len(c5) < 2:
+        return None
+    last, prev = c1[-1], c1[-2]
+    vw, a = vwap([b for b in b1 if b["t"] >= open_]), atr(c5)
+    if not vw or not a or last["c"] <= vw:
+        return None
+    dist = (last["c"] - vw) / a
+    streak = green_streak(c5)
+    if dist > 1 or streak >= 3:
+        return None  # extendido: solo valdria un pullback, que lo cubre la senal VWAP mas abajo
+    avg = sum(b["v"] for b in c1[-6:-1]) / 5
+    if avg < MIN_AVG_VOL_1M:
+        return None
+    vol_ok = last["v"] > VOL_MULT * avg
+    base = f"c={last['c']:.2f} vwap={vw:.2f} atr={a:.2f} dist={dist:+.2f} vol={last['v']} avg5={avg:.0f}"
+
+    orb = [b for b in c1 if b["t"] < open_ + timedelta(minutes=5)]
+    if orb and now.astimezone(CT).time() <= ORB_UNTIL:
+        orb_h = max(b["h"] for b in orb)
+        if last["c"] > orb_h >= prev["c"] and vol_ok:
+            return "ORB", f"ruptura ORB {orb_h:.2f}; {base}"
+
+    prior = c1[:-1]
+    hod_prev = max(b["h"] for b in prior)
+    hod_bar = max(range(len(prior)), key=lambda i: prior[i]["h"])
+    consolid = len(prior) - 1 - hod_bar  # velas desde el HOD previo
+    if last["c"] > hod_prev and consolid >= 5 and vol_ok:
+        return "HOD", f"ruptura HOD {hod_prev:.2f} tras {consolid} min; {base}"
+
+    window = c1[-6:-1]
+    touched = min(b["l"] for b in window) <= vw + 0.15 * a
+    # Tendencia previa: >= 1 ATR sobre VWAP en los 45 min antes del pullback (no el pico de la apertura):
+    # filtra rangos alrededor de VWAP (RKT/HTHT 30/10). BHC/CMG/CVNA 29/10 siguen pasando.
+    recent = c1[-50:-5]
+    was_up = bool(recent) and max(b["h"] for b in recent) >= vw + a
+    vol_down = window[-1]["v"] <= max(b["v"] for b in window[:3])
+    if touched and was_up and vol_down and last["c"] > last["o"] and last["c"] > prev["h"] and last["v"] > prev["v"] and last["v"] >= avg:
+        low = min(b["l"] for b in c1[-6:])
+        return "VWAP", f"pullback VWAP, low {low:.2f}; {base}"
+    return None
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--until", default="11:25", help="hora CT de fin (default 11:25)")
+    ap.add_argument("--interval", type=int, default=120)
+    ap.add_argument("--exclude", default="", help="tickers a ignorar, separados por coma")
+    a = ap.parse_args()
+    until = time.fromisoformat(a.until)
+    exclude = {s.strip().upper() for s in a.exclude.split(",") if s.strip()}
+    load_env()
+
+    syms, refreshed = [], 0.0
+    while datetime.now(CT).time() < until:
+        now = datetime.now(ET)
+        open_ = datetime.combine(now.date(), time(9, 30), ET)
+        if t.monotonic() - refreshed > UNIVERSE_REFRESH_S:
+            syms, refreshed = universe(exclude), t.monotonic()
+            print(f"{now.astimezone(CT):%H:%M} CT universo: {', '.join(syms) or '(vacio)'}", flush=True)
+        if syms:
+            b1 = get_bars(syms + ["SPY"], "1Min", open_, now)
+            b5 = get_bars(syms, "5Min", open_, now)
+            spy = completed(b1["SPY"], 1, now)
+            spy_new_low = len(spy) > 1 and spy[-1]["l"] <= min(b["l"] for b in spy[:-1])
+            hits = [] if spy_new_low else [(s, *r) for s in syms if (r := check(s, b1[s], b5[s], open_, now))]
+            if hits:
+                sp = spreads([h[0] for h in hits])
+                spy_vw = vwap([b for b in b1["SPY"] if b["t"] >= open_])
+                spy_ctx = f"SPY {spy[-1]['c']:.2f} vs VWAP {spy_vw:.2f} ({'arriba' if spy[-1]['c'] >= spy_vw else 'DEBAJO'})"
+                for s, setup, det in hits:
+                    flag = "" if sp.get(s, 99) <= 0.3 else f"  [spread IEX {sp.get(s, float('nan')):.2f}%: verificar]"
+                    print(f"SENAL {s} {setup}: {det}  spread IEX {sp.get(s, float('nan')):.2f}%{flag}  | {spy_ctx}", flush=True)
+                sys.exit(0)
+            print(f"{now.astimezone(CT):%H:%M:%S} CT sin senal ({len(syms)} tickers{', SPY minimo nuevo' if spy_new_low else ''})",
+                  flush=True)
+        t.sleep(a.interval)
+    print(f"FIN {a.until} CT sin senal", flush=True)
+
+
+if __name__ == "__main__":
+    main()

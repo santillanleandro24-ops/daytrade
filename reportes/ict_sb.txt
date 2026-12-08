@@ -1,0 +1,32 @@
+
+=== QQQ Silver Bullet AM 10-11: 631 setups candidatos ===
+base (rr>=0)    2025: 191 tr win  48% -0.15R $ -13,857 | 2026 ene-jun: 100 tr win  58% +0.03R $  +1,285 | 2026 jul-nov:  72 tr win  53% +0.00R $     +71
+rr>=1           2025: 108 tr win  35% -0.18R $  -9,893 | 2026 ene-jun:  36 tr win  42% +0.18R $  +3,282 | 2026 jul-nov:  35 tr win  43% +0.03R $    +469
+rr>=2           2025:  27 tr win  30% -0.05R $    -671 | 2026 ene-jun:  10 tr win  50% +0.94R $  +4,717 | 2026 jul-nov:  10 tr win  30% -0.12R $    -582
+sesgo diario    2025: 113 tr win  46% -0.19R $ -10,721 | 2026 ene-jun:  59 tr win  64% +0.12R $  +3,619 | 2026 jul-nov:  43 tr win  56% +0.05R $    +970
+sesgo + rr>=1   2025:  49 tr win  35% -0.24R $  -5,880 | 2026 ene-jun:  13 tr win  54% +0.47R $  +3,080 | 2026 jul-nov:  17 tr win  41% +0.04R $    +362
+sesgo + rr>=2   2025:  10 tr win   0% -1.03R $  -5,137 | 2026 ene-jun:   3 tr win  67% +1.57R $  +2,348 | 2026 jul-nov:   6 tr win  50% +0.48R $  +1,449
+
+=== QQQ Silver Bullet PM 14-15: 632 setups candidatos ===
+base (rr>=0)    2025: 188 tr win  41% -0.13R $ -12,237 | 2026 ene-jun:  95 tr win  49% +0.14R $  +6,820 | 2026 jul-nov:  83 tr win  46% +0.18R $  +7,357
+rr>=1           2025: 146 tr win  36% -0.12R $  -8,410 | 2026 ene-jun:  73 tr win  45% +0.16R $  +5,991 | 2026 jul-nov:  67 tr win  49% +0.37R $ +12,243
+rr>=2           2025:  71 tr win  24% -0.27R $  -9,637 | 2026 ene-jun:  28 tr win  43% +0.48R $  +6,748 | 2026 jul-nov:  32 tr win  47% +0.47R $  +7,505
+sesgo diario    2025: 124 tr win  38% -0.20R $ -12,401 | 2026 ene-jun:  60 tr win  48% +0.01R $    +363 | 2026 jul-nov:  57 tr win  44% +0.10R $  +2,785
+sesgo + rr>=1   2025:  80 tr win  29% -0.30R $ -11,813 | 2026 ene-jun:  39 tr win  38% -0.05R $    -937 | 2026 jul-nov:  40 tr win  45% +0.25R $  +5,049
+sesgo + rr>=2   2025:  35 tr win  14% -0.59R $ -10,406 | 2026 ene-jun:   9 tr win  44% +0.49R $  +2,199 | 2026 jul-nov:  18 tr win  61% +0.90R $  +8,102
+
+=== SPY Silver Bullet AM 10-11: 629 setups candidatos ===
+base (rr>=0)    2025: 180 tr win  43% -0.12R $ -10,702 | 2026 ene-jun: 100 tr win  48% -0.10R $  -5,182 | 2026 jul-nov:  83 tr win  42% -0.14R $  -5,701
+rr>=1           2025: 123 tr win  36% -0.10R $  -5,992 | 2026 ene-jun:  67 tr win  34% -0.22R $  -7,458 | 2026 jul-nov:  68 tr win  32% -0.22R $  -7,547
+rr>=2           2025:  51 tr win  27% -0.05R $  -1,225 | 2026 ene-jun:  25 tr win  24% -0.44R $  -5,510 | 2026 jul-nov:  33 tr win  27% -0.04R $    -678
+sesgo diario    2025: 109 tr win  51% +0.05R $  +2,771 | 2026 ene-jun:  67 tr win  45% -0.18R $  -5,898 | 2026 jul-nov:  56 tr win  48% +0.03R $    +864
+sesgo + rr>=1   2025:  62 tr win  42% +0.05R $  +1,683 | 2026 ene-jun:  36 tr win  28% -0.37R $  -6,706 | 2026 jul-nov:  39 tr win  38% -0.04R $    -711
+sesgo + rr>=2   2025:  17 tr win  29% -0.05R $    -430 | 2026 ene-jun:   7 tr win   0% -1.02R $  -3,586 | 2026 jul-nov:  11 tr win  27% -0.09R $    -489
+
+=== SPY Silver Bullet PM 14-15: 565 setups candidatos ===
+base (rr>=0)    2025: 176 tr win  47% +0.12R $ +10,702 | 2026 ene-jun:  92 tr win  35% -0.17R $  -7,827 | 2026 jul-nov:  78 tr win  46% +0.13R $  +5,021
+rr>=1           2025: 147 tr win  41% +0.12R $  +8,631 | 2026 ene-jun:  81 tr win  33% -0.10R $  -4,031 | 2026 jul-nov:  69 tr win  41% +0.08R $  +2,883
+rr>=2           2025:  80 tr win  39% +0.27R $ +10,898 | 2026 ene-jun:  44 tr win  25% -0.15R $  -3,302 | 2026 jul-nov:  48 tr win  40% +0.14R $  +3,399
+sesgo diario    2025: 111 tr win  41% -0.02R $  -1,374 | 2026 ene-jun:  64 tr win  42% -0.01R $    -285 | 2026 jul-nov:  51 tr win  43% +0.17R $  +4,260
+sesgo + rr>=1   2025:  86 tr win  36% -0.03R $  -1,385 | 2026 ene-jun:  51 tr win  41% +0.05R $  +1,271 | 2026 jul-nov:  41 tr win  37% +0.16R $  +3,268
+sesgo + rr>=2   2025:  32 tr win  38% +0.31R $  +5,032 | 2026 ene-jun:  19 tr win  42% +0.28R $  +2,684 | 2026 jul-nov:  28 tr win  36% +0.25R $  +3,540

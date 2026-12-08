@@ -1,0 +1,192 @@
+C:\Users\lean2\projects\openclaw\daytrading\riley\bt_riley.py:62: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  h60 = rth.groupby("d", group_keys=False).apply(
+
+=== QQQ  sobreextension K=1.5 x ATR5m: 1465 senales candidatas ===
+base              2R       2025: 393 tr  win  29%  -0.21R  $ -41,333 | 2026 ene-jun: 206 tr  win  33%  -0.09R  $  -9,645 | 2026 jul-nov: 176 tr  win  29%  -0.19R  $ -16,431
+base              3R       2025: 389 tr  win  22%  -0.23R  $ -45,161 | 2026 ene-jun: 202 tr  win  28%  +0.04R  $  +4,015 | 2026 jul-nov: 174 tr  win  22%  -0.16R  $ -13,897
+base              origen   2025: 388 tr  win  14%  -0.43R  $ -82,774 | 2026 ene-jun: 203 tr  win  16%  -0.18R  $ -18,177 | 2026 jul-nov: 170 tr  win  16%  -0.07R  $  -5,998
+base              parcial  2025: 391 tr  win  45%  -0.25R  $ -48,567 | 2026 ene-jun: 205 tr  win  45%  -0.18R  $ -18,197 | 2026 jul-nov: 173 tr  win  43%  -0.10R  $  -8,441
+vol2x             2R       2025:  79 tr  win  29%  -0.22R  $  -8,574 | 2026 ene-jun:  30 tr  win  23%  -0.35R  $  -5,311 | 2026 jul-nov:  35 tr  win  31%  -0.12R  $  -2,023
+vol2x             3R       2025:  79 tr  win  20%  -0.27R  $ -10,618 | 2026 ene-jun:  30 tr  win  23%  -0.18R  $  -2,712 | 2026 jul-nov:  35 tr  win  23%  -0.14R  $  -2,523
+vol2x             origen   2025:  79 tr  win  11%  -0.35R  $ -13,881 | 2026 ene-jun:  30 tr  win  20%  +0.08R  $  +1,181 | 2026 jul-nov:  35 tr  win  11%  -0.75R  $ -13,120
+vol2x             parcial  2025:  79 tr  win  47%  -0.13R  $  -5,263 | 2026 ene-jun:  30 tr  win  37%  -0.16R  $  -2,351 | 2026 jul-nov:  35 tr  win  51%  -0.24R  $  -4,128
+rr>=2             2R       2025: 378 tr  win  28%  -0.25R  $ -47,491 | 2026 ene-jun: 198 tr  win  32%  -0.12R  $ -12,308 | 2026 jul-nov: 172 tr  win  28%  -0.22R  $ -19,269
+rr>=2             3R       2025: 376 tr  win  20%  -0.29R  $ -54,455 | 2026 ene-jun: 194 tr  win  27%  -0.01R  $    -648 | 2026 jul-nov: 170 tr  win  22%  -0.19R  $ -16,231
+rr>=2             origen   2025: 371 tr  win  10%  -0.47R  $ -87,027 | 2026 ene-jun: 192 tr  win  13%  -0.19R  $ -18,000 | 2026 jul-nov: 165 tr  win  14%  -0.08R  $  -6,989
+rr>=2             parcial  2025: 374 tr  win  44%  -0.28R  $ -52,486 | 2026 ene-jun: 195 tr  win  44%  -0.20R  $ -19,349 | 2026 jul-nov: 168 tr  win  41%  -0.12R  $ -10,290
+tendencia         2R       2025: 278 tr  win  33%  -0.08R  $ -11,675 | 2026 ene-jun: 156 tr  win  36%  +0.01R  $    +941 | 2026 jul-nov: 126 tr  win  28%  -0.22R  $ -13,933
+tendencia         3R       2025: 276 tr  win  24%  -0.15R  $ -20,605 | 2026 ene-jun: 152 tr  win  26%  -0.03R  $  -1,904 | 2026 jul-nov: 125 tr  win  21%  -0.22R  $ -13,918
+tendencia         origen   2025: 277 tr  win  14%  -0.33R  $ -45,091 | 2026 ene-jun: 153 tr  win  17%  -0.19R  $ -14,490 | 2026 jul-nov: 121 tr  win  14%  -0.33R  $ -19,979
+tendencia         parcial  2025: 277 tr  win  45%  -0.20R  $ -27,558 | 2026 ene-jun: 154 tr  win  47%  -0.11R  $  -8,279 | 2026 jul-nov: 123 tr  win  41%  -0.23R  $ -13,997
+1ra hora          2R       2025: 306 tr  win  29%  -0.20R  $ -30,696 | 2026 ene-jun: 163 tr  win  32%  -0.11R  $  -9,152 | 2026 jul-nov: 142 tr  win  28%  -0.21R  $ -14,759
+1ra hora          3R       2025: 300 tr  win  23%  -0.18R  $ -26,409 | 2026 ene-jun: 159 tr  win  26%  -0.01R  $    -992 | 2026 jul-nov: 141 tr  win  21%  -0.20R  $ -14,246
+1ra hora          origen   2025: 299 tr  win  15%  -0.37R  $ -55,133 | 2026 ene-jun: 158 tr  win  15%  -0.35R  $ -27,470 | 2026 jul-nov: 138 tr  win  17%  -0.10R  $  -6,907
+1ra hora          parcial  2025: 301 tr  win  45%  -0.21R  $ -32,171 | 2026 ene-jun: 161 tr  win  46%  -0.19R  $ -15,552 | 2026 jul-nov: 140 tr  win  45%  -0.07R  $  -4,608
+vol2x+rr>=2       2R       2025:  71 tr  win  31%  -0.17R  $  -5,929 | 2026 ene-jun:  27 tr  win  26%  -0.28R  $  -3,790 | 2026 jul-nov:  33 tr  win  33%  -0.07R  $  -1,150
+vol2x+rr>=2       3R       2025:  71 tr  win  21%  -0.24R  $  -8,473 | 2026 ene-jun:  27 tr  win  26%  -0.09R  $  -1,191 | 2026 jul-nov:  33 tr  win  24%  -0.10R  $  -1,650
+vol2x+rr>=2       origen   2025:  71 tr  win  11%  -0.31R  $ -11,076 | 2026 ene-jun:  27 tr  win  19%  +0.16R  $  +2,193 | 2026 jul-nov:  33 tr  win   9%  -0.79R  $ -13,088
+vol2x+rr>=2       parcial  2025:  71 tr  win  51%  -0.06R  $  -2,288 | 2026 ene-jun:  27 tr  win  37%  -0.10R  $  -1,340 | 2026 jul-nov:  33 tr  win  52%  -0.25R  $  -4,097
+vol2x+rr>=2+tend  2R       2025:  41 tr  win  37%  +0.01R  $    +155 | 2026 ene-jun:  12 tr  win  50%  +0.45R  $  +2,715 | 2026 jul-nov:  19 tr  win  26%  -0.28R  $  -2,700
+vol2x+rr>=2+tend  3R       2025:  41 tr  win  27%  +0.01R  $    +111 | 2026 ene-jun:  12 tr  win  50%  +0.80R  $  +4,814 | 2026 jul-nov:  19 tr  win  16%  -0.44R  $  -4,200
+vol2x+rr>=2+tend  origen   2025:  41 tr  win  15%  -0.26R  $  -5,420 | 2026 ene-jun:  12 tr  win  33%  +1.10R  $  +6,615 | 2026 jul-nov:  19 tr  win   0%  -1.07R  $ -10,200
+vol2x+rr>=2+tend  parcial  2025:  41 tr  win  56%  -0.02R  $    -507 | 2026 ene-jun:  12 tr  win  50%  +0.61R  $  +3,665 | 2026 jul-nov:  19 tr  win  47%  -0.36R  $  -3,450
+C:\Users\lean2\projects\openclaw\daytrading\riley\bt_riley.py:62: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  h60 = rth.groupby("d", group_keys=False).apply(
+
+=== QQQ  sobreextension K=2.5 x ATR5m: 920 senales candidatas ===
+base              2R       2025: 326 tr  win  27%  -0.28R  $ -45,655 | 2026 ene-jun: 173 tr  win  32%  -0.11R  $  -9,333 | 2026 jul-nov: 150 tr  win  30%  -0.16R  $ -11,896
+base              3R       2025: 321 tr  win  18%  -0.36R  $ -58,078 | 2026 ene-jun: 170 tr  win  26%  -0.03R  $  -2,256 | 2026 jul-nov: 147 tr  win  21%  -0.22R  $ -15,866
+base              origen   2025: 317 tr  win   9%  -0.51R  $ -80,767 | 2026 ene-jun: 168 tr  win  12%  -0.28R  $ -23,570 | 2026 jul-nov: 145 tr  win  13%  -0.08R  $  -5,965
+base              parcial  2025: 319 tr  win  43%  -0.29R  $ -46,296 | 2026 ene-jun: 171 tr  win  44%  -0.23R  $ -19,644 | 2026 jul-nov: 147 tr  win  41%  -0.11R  $  -7,961
+vol2x             2R       2025:  54 tr  win  30%  -0.18R  $  -4,933 | 2026 ene-jun:  20 tr  win  35%  -0.01R  $    -129 | 2026 jul-nov:  21 tr  win  33%  -0.04R  $    -420
+vol2x             3R       2025:  54 tr  win  22%  -0.17R  $  -4,477 | 2026 ene-jun:  20 tr  win  35%  +0.25R  $  +2,471 | 2026 jul-nov:  21 tr  win  19%  -0.28R  $  -2,920
+vol2x             origen   2025:  53 tr  win  13%  -0.23R  $  -6,122 | 2026 ene-jun:  20 tr  win  20%  +0.23R  $  +2,272 | 2026 jul-nov:  21 tr  win  14%  -0.49R  $  -5,111
+vol2x             parcial  2025:  53 tr  win  49%  -0.04R  $  -1,101 | 2026 ene-jun:  20 tr  win  40%  +0.08R  $    +821 | 2026 jul-nov:  21 tr  win  52%  -0.05R  $    -515
+rr>=2             2R       2025: 319 tr  win  27%  -0.28R  $ -44,279 | 2026 ene-jun: 172 tr  win  32%  -0.12R  $ -10,332 | 2026 jul-nov: 146 tr  win  29%  -0.18R  $ -12,888
+rr>=2             3R       2025: 316 tr  win  18%  -0.36R  $ -56,995 | 2026 ene-jun: 169 tr  win  26%  -0.04R  $  -3,755 | 2026 jul-nov: 144 tr  win  22%  -0.20R  $ -14,352
+rr>=2             origen   2025: 311 tr  win   9%  -0.51R  $ -79,309 | 2026 ene-jun: 167 tr  win  12%  -0.29R  $ -24,190 | 2026 jul-nov: 141 tr  win  13%  -0.08R  $  -5,302
+rr>=2             parcial  2025: 313 tr  win  43%  -0.29R  $ -46,139 | 2026 ene-jun: 170 tr  win  44%  -0.23R  $ -19,452 | 2026 jul-nov: 143 tr  win  42%  -0.09R  $  -6,687
+tendencia         2R       2025: 189 tr  win  31%  -0.14R  $ -13,595 | 2026 ene-jun: 107 tr  win  34%  -0.06R  $  -2,981 | 2026 jul-nov:  87 tr  win  30%  -0.16R  $  -6,890
+tendencia         3R       2025: 186 tr  win  21%  -0.26R  $ -24,483 | 2026 ene-jun: 106 tr  win  25%  -0.09R  $  -5,029 | 2026 jul-nov:  86 tr  win  23%  -0.13R  $  -5,376
+tendencia         origen   2025: 185 tr  win  10%  -0.41R  $ -38,295 | 2026 ene-jun: 106 tr  win  11%  -0.47R  $ -24,701 | 2026 jul-nov:  84 tr  win  13%  -0.26R  $ -11,101
+tendencia         parcial  2025: 187 tr  win  43%  -0.25R  $ -23,794 | 2026 ene-jun: 107 tr  win  44%  -0.18R  $  -9,495 | 2026 jul-nov:  85 tr  win  41%  -0.21R  $  -8,973
+1ra hora          2R       2025: 237 tr  win  27%  -0.29R  $ -33,868 | 2026 ene-jun: 130 tr  win  30%  -0.17R  $ -11,126 | 2026 jul-nov: 110 tr  win  30%  -0.16R  $  -8,541
+1ra hora          3R       2025: 232 tr  win  19%  -0.34R  $ -39,235 | 2026 ene-jun: 127 tr  win  24%  -0.09R  $  -5,993 | 2026 jul-nov: 108 tr  win  20%  -0.24R  $ -13,031
+1ra hora          origen   2025: 229 tr  win  10%  -0.47R  $ -53,651 | 2026 ene-jun: 124 tr  win  10%  -0.47R  $ -29,448 | 2026 jul-nov: 106 tr  win  13%  -0.03R  $  -1,465
+1ra hora          parcial  2025: 231 tr  win  43%  -0.27R  $ -31,336 | 2026 ene-jun: 128 tr  win  43%  -0.28R  $ -18,125 | 2026 jul-nov: 107 tr  win  43%  -0.05R  $  -2,862
+vol2x+rr>=2       2R       2025:  50 tr  win  32%  -0.12R  $  -2,881 | 2026 ene-jun:  19 tr  win  37%  +0.04R  $    +382 | 2026 jul-nov:  21 tr  win  33%  -0.04R  $    -420
+vol2x+rr>=2       3R       2025:  50 tr  win  24%  -0.10R  $  -2,424 | 2026 ene-jun:  19 tr  win  37%  +0.31R  $  +2,981 | 2026 jul-nov:  21 tr  win  19%  -0.28R  $  -2,920
+vol2x+rr>=2       origen   2025:  49 tr  win  14%  -0.17R  $  -4,070 | 2026 ene-jun:  19 tr  win  21%  +0.29R  $  +2,782 | 2026 jul-nov:  21 tr  win  14%  -0.49R  $  -5,111
+vol2x+rr>=2       parcial  2025:  49 tr  win  51%  +0.01R  $    +201 | 2026 ene-jun:  19 tr  win  42%  +0.14R  $  +1,332 | 2026 jul-nov:  21 tr  win  52%  -0.05R  $    -515
+vol2x+rr>=2+tend  2R       2025:  29 tr  win  38%  +0.07R  $  +1,038 | 2026 ene-jun:  12 tr  win  50%  +0.45R  $  +2,715 | 2026 jul-nov:  11 tr  win  45%  +0.32R  $  +1,763
+vol2x+rr>=2+tend  3R       2025:  29 tr  win  28%  +0.07R  $    +994 | 2026 ene-jun:  12 tr  win  50%  +0.80R  $  +4,814 | 2026 jul-nov:  11 tr  win  27%  +0.05R  $    +263
+vol2x+rr>=2+tend  origen   2025:  29 tr  win  17%  -0.30R  $  -4,284 | 2026 ene-jun:  12 tr  win  33%  +1.10R  $  +6,615 | 2026 jul-nov:  11 tr  win   9%  -0.46R  $  -2,534
+vol2x+rr>=2+tend  parcial  2025:  29 tr  win  59%  +0.00R  $     +39 | 2026 ene-jun:  12 tr  win  50%  +0.61R  $  +3,665 | 2026 jul-nov:  11 tr  win  64%  +0.16R  $    +865
+C:\Users\lean2\projects\openclaw\daytrading\riley\bt_riley.py:62: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  h60 = rth.groupby("d", group_keys=False).apply(
+
+=== QQQ  sobreextension K=3.5 x ATR5m: 434 senales candidatas ===
+base              2R       2025: 182 tr  win  23%  -0.41R  $ -37,735 | 2026 ene-jun: 100 tr  win  33%  -0.07R  $  -3,616 | 2026 jul-nov:  65 tr  win  40%  +0.15R  $  +4,736
+base              3R       2025: 179 tr  win  17%  -0.43R  $ -38,640 | 2026 ene-jun:  99 tr  win  26%  -0.01R  $    -263 | 2026 jul-nov:  64 tr  win  30%  +0.13R  $  +4,236
+base              origen   2025: 178 tr  win   6%  -0.71R  $ -63,059 | 2026 ene-jun:  97 tr  win   8%  -0.54R  $ -26,423 | 2026 jul-nov:  64 tr  win  20%  +0.57R  $ +18,195
+base              parcial  2025: 180 tr  win  36%  -0.44R  $ -39,718 | 2026 ene-jun:  99 tr  win  44%  -0.31R  $ -15,567 | 2026 jul-nov:  64 tr  win  52%  +0.30R  $  +9,696
+vol2x             2R       2025:  24 tr  win  21%  -0.45R  $  -5,456 | 2026 ene-jun:   9 tr  win  22%  -0.40R  $  -1,814 | 2026 jul-nov:   6 tr  win  33%  -0.03R  $     -80
+vol2x             3R       2025:  24 tr  win  12%  -0.58R  $  -6,956 | 2026 ene-jun:   9 tr  win  22%  -0.18R  $    -814 | 2026 jul-nov:   6 tr  win  17%  -0.36R  $  -1,080
+vol2x             origen   2025:  23 tr  win   4%  -0.90R  $ -10,293 | 2026 ene-jun:   9 tr  win   0%  -1.07R  $  -4,814 | 2026 jul-nov:   6 tr  win  17%  -0.68R  $  -2,047
+vol2x             parcial  2025:  23 tr  win  35%  -0.49R  $  -5,611 | 2026 ene-jun:   9 tr  win  22%  -0.74R  $  -3,314 | 2026 jul-nov:   6 tr  win  67%  +0.06R  $    +186
+rr>=2             2R       2025: 177 tr  win  23%  -0.41R  $ -36,675 | 2026 ene-jun: 100 tr  win  33%  -0.07R  $  -3,616 | 2026 jul-nov:  65 tr  win  38%  +0.10R  $  +3,221
+rr>=2             3R       2025: 175 tr  win  17%  -0.43R  $ -37,854 | 2026 ene-jun:  99 tr  win  26%  -0.01R  $    -263 | 2026 jul-nov:  64 tr  win  30%  +0.13R  $  +4,236
+rr>=2             origen   2025: 173 tr  win   6%  -0.72R  $ -61,898 | 2026 ene-jun:  97 tr  win   8%  -0.54R  $ -26,423 | 2026 jul-nov:  64 tr  win  20%  +0.57R  $ +18,195
+rr>=2             parcial  2025: 175 tr  win  37%  -0.44R  $ -38,358 | 2026 ene-jun:  99 tr  win  44%  -0.31R  $ -15,567 | 2026 jul-nov:  64 tr  win  52%  +0.30R  $  +9,696
+tendencia         2R       2025: 106 tr  win  28%  -0.23R  $ -12,301 | 2026 ene-jun:  61 tr  win  34%  -0.02R  $    -572 | 2026 jul-nov:  30 tr  win  40%  +0.15R  $  +2,311
+tendencia         3R       2025: 104 tr  win  19%  -0.33R  $ -17,218 | 2026 ene-jun:  60 tr  win  25%  -0.04R  $  -1,219 | 2026 jul-nov:  29 tr  win  28%  +0.06R  $    +826
+tendencia         origen   2025: 102 tr  win   7%  -0.69R  $ -34,950 | 2026 ene-jun:  59 tr  win   8%  -0.50R  $ -14,857 | 2026 jul-nov:  29 tr  win  21%  +0.79R  $ +11,515
+tendencia         parcial  2025: 104 tr  win  38%  -0.43R  $ -22,579 | 2026 ene-jun:  61 tr  win  46%  -0.23R  $  -7,036 | 2026 jul-nov:  29 tr  win  55%  +0.48R  $  +6,976
+1ra hora          2R       2025: 139 tr  win  23%  -0.40R  $ -27,865 | 2026 ene-jun:  76 tr  win  37%  +0.05R  $  +1,764 | 2026 jul-nov:  51 tr  win  35%  +0.00R  $    +114
+1ra hora          3R       2025: 136 tr  win  17%  -0.43R  $ -29,271 | 2026 ene-jun:  75 tr  win  29%  +0.11R  $  +4,273 | 2026 jul-nov:  50 tr  win  24%  -0.10R  $  -2,386
+1ra hora          origen   2025: 135 tr  win   8%  -0.59R  $ -39,689 | 2026 ene-jun:  73 tr  win  10%  -0.45R  $ -16,484 | 2026 jul-nov:  50 tr  win  16%  +0.07R  $  +1,868
+1ra hora          parcial  2025: 137 tr  win  37%  -0.39R  $ -26,849 | 2026 ene-jun:  75 tr  win  48%  -0.23R  $  -8,687 | 2026 jul-nov:  50 tr  win  50%  +0.04R  $    +885
+vol2x+rr>=2       2R       2025:  24 tr  win  21%  -0.45R  $  -5,456 | 2026 ene-jun:   9 tr  win  22%  -0.40R  $  -1,814 | 2026 jul-nov:   6 tr  win  33%  -0.03R  $     -80
+vol2x+rr>=2       3R       2025:  24 tr  win  12%  -0.58R  $  -6,956 | 2026 ene-jun:   9 tr  win  22%  -0.18R  $    -814 | 2026 jul-nov:   6 tr  win  17%  -0.36R  $  -1,080
+vol2x+rr>=2       origen   2025:  23 tr  win   4%  -0.90R  $ -10,293 | 2026 ene-jun:   9 tr  win   0%  -1.07R  $  -4,814 | 2026 jul-nov:   6 tr  win  17%  -0.68R  $  -2,047
+vol2x+rr>=2       parcial  2025:  23 tr  win  35%  -0.49R  $  -5,611 | 2026 ene-jun:   9 tr  win  22%  -0.74R  $  -3,314 | 2026 jul-nov:   6 tr  win  67%  +0.06R  $    +186
+vol2x+rr>=2+tend  2R       2025:  11 tr  win  27%  -0.25R  $  -1,375 | 2026 ene-jun:   6 tr  win  33%  -0.03R  $     -77 | 2026 jul-nov:   2 tr  win  50%  +0.48R  $    +480
+vol2x+rr>=2+tend  3R       2025:  11 tr  win   9%  -0.70R  $  -3,875 | 2026 ene-jun:   6 tr  win  33%  +0.31R  $    +923 | 2026 jul-nov:   2 tr  win   0%  -1.02R  $  -1,020
+vol2x+rr>=2+tend  origen   2025:  11 tr  win   0%  -1.07R  $  -5,875 | 2026 ene-jun:   6 tr  win   0%  -1.03R  $  -3,077 | 2026 jul-nov:   2 tr  win   0%  -1.02R  $  -1,020
+vol2x+rr>=2+tend  parcial  2025:  11 tr  win  27%  -0.66R  $  -3,625 | 2026 ene-jun:   6 tr  win  33%  -0.53R  $  -1,577 | 2026 jul-nov:   2 tr  win 100%  +0.48R  $    +480
+C:\Users\lean2\projects\openclaw\daytrading\riley\bt_riley.py:62: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  h60 = rth.groupby("d", group_keys=False).apply(
+
+=== SPY  sobreextension K=1.5 x ATR5m: 1554 senales candidatas ===
+base              2R       2025: 382 tr  win  32%  -0.13R  $ -24,769 | 2026 ene-jun: 212 tr  win  38%  +0.04R  $  +4,652 | 2026 jul-nov: 185 tr  win  34%  -0.07R  $  -6,700
+base              3R       2025: 378 tr  win  25%  -0.11R  $ -20,537 | 2026 ene-jun: 211 tr  win  31%  +0.14R  $ +14,550 | 2026 jul-nov: 183 tr  win  27%  -0.06R  $  -5,522
+base              origen   2025: 376 tr  win  19%  -0.12R  $ -23,081 | 2026 ene-jun: 212 tr  win  23%  +0.26R  $ +27,966 | 2026 jul-nov: 182 tr  win  18%  -0.22R  $ -20,411
+base              parcial  2025: 378 tr  win  48%  -0.06R  $ -10,696 | 2026 ene-jun: 213 tr  win  50%  -0.00R  $    -198 | 2026 jul-nov: 184 tr  win  45%  -0.21R  $ -18,962
+vol2x             2R       2025:  97 tr  win  30%  -0.21R  $ -10,157 | 2026 ene-jun:  48 tr  win  35%  -0.04R  $  -1,042 | 2026 jul-nov:  44 tr  win  34%  -0.02R  $    -505
+vol2x             3R       2025:  96 tr  win  25%  -0.12R  $  -5,632 | 2026 ene-jun:  48 tr  win  29%  +0.04R  $    +958 | 2026 jul-nov:  43 tr  win  23%  -0.12R  $  -2,480
+vol2x             origen   2025:  97 tr  win  20%  -0.28R  $ -13,655 | 2026 ene-jun:  48 tr  win  23%  -0.05R  $  -1,278 | 2026 jul-nov:  43 tr  win  21%  -0.17R  $  -3,603
+vol2x             parcial  2025:  98 tr  win  50%  -0.23R  $ -11,129 | 2026 ene-jun:  48 tr  win  48%  -0.11R  $  -2,521 | 2026 jul-nov:  43 tr  win  56%  -0.03R  $    -549
+rr>=2             2R       2025: 367 tr  win  32%  -0.16R  $ -30,014 | 2026 ene-jun: 202 tr  win  37%  -0.01R  $  -1,390 | 2026 jul-nov: 177 tr  win  31%  -0.17R  $ -15,426
+rr>=2             3R       2025: 363 tr  win  24%  -0.14R  $ -25,866 | 2026 ene-jun: 202 tr  win  28%  -0.01R  $    -803 | 2026 jul-nov: 176 tr  win  22%  -0.22R  $ -19,326
+rr>=2             origen   2025: 359 tr  win  15%  -0.08R  $ -14,943 | 2026 ene-jun: 202 tr  win  17%  +0.23R  $ +22,977 | 2026 jul-nov: 174 tr  win  10%  -0.38R  $ -33,412
+rr>=2             parcial  2025: 361 tr  win  47%  -0.07R  $ -12,187 | 2026 ene-jun: 203 tr  win  48%  -0.03R  $  -3,529 | 2026 jul-nov: 176 tr  win  41%  -0.32R  $ -27,824
+tendencia         2R       2025: 258 tr  win  34%  -0.08R  $ -10,147 | 2026 ene-jun: 164 tr  win  41%  +0.15R  $ +12,062 | 2026 jul-nov: 141 tr  win  32%  -0.13R  $  -9,206
+tendencia         3R       2025: 257 tr  win  26%  -0.07R  $  -9,316 | 2026 ene-jun: 164 tr  win  32%  +0.16R  $ +12,723 | 2026 jul-nov: 140 tr  win  21%  -0.24R  $ -17,059
+tendencia         origen   2025: 254 tr  win  20%  +0.07R  $  +9,481 | 2026 ene-jun: 162 tr  win  24%  +0.32R  $ +25,567 | 2026 jul-nov: 139 tr  win  14%  -0.44R  $ -30,517
+tendencia         parcial  2025: 256 tr  win  48%  +0.03R  $  +3,934 | 2026 ene-jun: 164 tr  win  54%  +0.10R  $  +8,464 | 2026 jul-nov: 139 tr  win  46%  -0.20R  $ -13,695
+1ra hora          2R       2025: 300 tr  win  34%  -0.08R  $ -11,504 | 2026 ene-jun: 163 tr  win  41%  +0.14R  $ +11,235 | 2026 jul-nov: 131 tr  win  34%  -0.06R  $  -3,680
+1ra hora          3R       2025: 297 tr  win  27%  -0.02R  $  -2,245 | 2026 ene-jun: 160 tr  win  34%  +0.24R  $ +19,184 | 2026 jul-nov: 126 tr  win  29%  +0.00R  $    +141
+1ra hora          origen   2025: 293 tr  win  20%  -0.10R  $ -14,669 | 2026 ene-jun: 160 tr  win  26%  +0.45R  $ +35,654 | 2026 jul-nov: 125 tr  win  22%  -0.07R  $  -4,485
+1ra hora          parcial  2025: 296 tr  win  50%  -0.02R  $  -2,361 | 2026 ene-jun: 162 tr  win  52%  +0.11R  $  +9,223 | 2026 jul-nov: 128 tr  win  48%  -0.14R  $  -9,026
+vol2x+rr>=2       2R       2025:  92 tr  win  28%  -0.24R  $ -11,263 | 2026 ene-jun:  40 tr  win  38%  +0.00R  $     +64 | 2026 jul-nov:  39 tr  win  33%  -0.07R  $  -1,418
+vol2x+rr>=2       3R       2025:  91 tr  win  24%  -0.13R  $  -5,738 | 2026 ene-jun:  40 tr  win  30%  +0.05R  $  +1,064 | 2026 jul-nov:  38 tr  win  21%  -0.23R  $  -4,393
+vol2x+rr>=2       origen   2025:  91 tr  win  15%  -0.32R  $ -14,587 | 2026 ene-jun:  40 tr  win  20%  -0.06R  $  -1,196 | 2026 jul-nov:  38 tr  win  16%  -0.23R  $  -4,360
+vol2x+rr>=2       parcial  2025:  92 tr  win  49%  -0.25R  $ -11,684 | 2026 ene-jun:  40 tr  win  50%  -0.10R  $  -1,928 | 2026 jul-nov:  38 tr  win  55%  -0.06R  $  -1,131
+vol2x+rr>=2+tend  2R       2025:  52 tr  win  25%  -0.33R  $  -8,579 | 2026 ene-jun:  24 tr  win  42%  +0.11R  $  +1,282 | 2026 jul-nov:  17 tr  win  29%  -0.24R  $  -2,028
+vol2x+rr>=2+tend  3R       2025:  51 tr  win  20%  -0.30R  $  -7,553 | 2026 ene-jun:  24 tr  win  33%  +0.15R  $  +1,782 | 2026 jul-nov:  17 tr  win  18%  -0.42R  $  -3,528
+vol2x+rr>=2+tend  origen   2025:  51 tr  win  14%  -0.41R  $ -10,330 | 2026 ene-jun:  24 tr  win  21%  -0.08R  $    -904 | 2026 jul-nov:  17 tr  win  12%  -0.30R  $  -2,574
+vol2x+rr>=2+tend  parcial  2025:  51 tr  win  45%  -0.33R  $  -8,400 | 2026 ene-jun:  24 tr  win  54%  -0.11R  $  -1,311 | 2026 jul-nov:  17 tr  win  47%  -0.06R  $    -551
+C:\Users\lean2\projects\openclaw\daytrading\riley\bt_riley.py:62: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  h60 = rth.groupby("d", group_keys=False).apply(
+
+=== SPY  sobreextension K=2.5 x ATR5m: 1006 senales candidatas ===
+base              2R       2025: 310 tr  win  33%  -0.10R  $ -16,187 | 2026 ene-jun: 179 tr  win  39%  +0.06R  $  +5,431 | 2026 jul-nov: 159 tr  win  32%  -0.13R  $ -10,315
+base              3R       2025: 308 tr  win  26%  -0.06R  $  -8,973 | 2026 ene-jun: 178 tr  win  33%  +0.21R  $ +18,497 | 2026 jul-nov: 158 tr  win  25%  -0.09R  $  -6,995
+base              origen   2025: 301 tr  win  17%  +0.04R  $  +5,774 | 2026 ene-jun: 176 tr  win  22%  +0.56R  $ +48,903 | 2026 jul-nov: 157 tr  win  13%  -0.22R  $ -17,059
+base              parcial  2025: 303 tr  win  50%  +0.02R  $  +2,583 | 2026 ene-jun: 178 tr  win  48%  -0.01R  $  -1,234 | 2026 jul-nov: 159 tr  win  43%  -0.26R  $ -20,674
+vol2x             2R       2025:  84 tr  win  23%  -0.41R  $ -17,304 | 2026 ene-jun:  38 tr  win  34%  -0.09R  $  -1,803 | 2026 jul-nov:  36 tr  win  33%  -0.02R  $    -443
+vol2x             3R       2025:  83 tr  win  18%  -0.37R  $ -15,278 | 2026 ene-jun:  38 tr  win  29%  +0.01R  $    +197 | 2026 jul-nov:  35 tr  win  23%  -0.11R  $  -1,918
+vol2x             origen   2025:  84 tr  win  12%  -0.50R  $ -20,897 | 2026 ene-jun:  38 tr  win  18%  -0.21R  $  -3,961 | 2026 jul-nov:  35 tr  win  20%  +0.01R  $    +152
+vol2x             parcial  2025:  85 tr  win  41%  -0.37R  $ -15,632 | 2026 ene-jun:  38 tr  win  42%  -0.20R  $  -3,794 | 2026 jul-nov:  35 tr  win  54%  +0.04R  $    +613
+rr>=2             2R       2025: 306 tr  win  33%  -0.11R  $ -17,487 | 2026 ene-jun: 176 tr  win  40%  +0.10R  $  +8,387 | 2026 jul-nov: 154 tr  win  31%  -0.17R  $ -12,741
+rr>=2             3R       2025: 304 tr  win  26%  -0.07R  $  -9,915 | 2026 ene-jun: 175 tr  win  34%  +0.23R  $ +19,954 | 2026 jul-nov: 154 tr  win  24%  -0.14R  $ -10,606
+rr>=2             origen   2025: 297 tr  win  16%  +0.02R  $  +2,885 | 2026 ene-jun: 173 tr  win  21%  +0.57R  $ +49,242 | 2026 jul-nov: 152 tr  win  11%  -0.27R  $ -20,460
+rr>=2             parcial  2025: 299 tr  win  49%  -0.00R  $    -658 | 2026 ene-jun: 175 tr  win  49%  +0.01R  $    +534 | 2026 jul-nov: 153 tr  win  43%  -0.29R  $ -22,076
+tendencia         2R       2025: 188 tr  win  35%  -0.06R  $  -5,308 | 2026 ene-jun: 116 tr  win  41%  +0.13R  $  +7,674 | 2026 jul-nov:  97 tr  win  37%  +0.02R  $  +1,183
+tendencia         3R       2025: 187 tr  win  29%  +0.05R  $  +5,136 | 2026 ene-jun: 115 tr  win  34%  +0.24R  $ +13,722 | 2026 jul-nov:  97 tr  win  26%  -0.06R  $  -2,817
+tendencia         origen   2025: 185 tr  win  18%  +0.32R  $ +29,384 | 2026 ene-jun: 114 tr  win  23%  +0.45R  $ +25,596 | 2026 jul-nov:  97 tr  win  11%  -0.36R  $ -17,228
+tendencia         parcial  2025: 187 tr  win  48%  +0.16R  $ +14,904 | 2026 ene-jun: 116 tr  win  50%  +0.08R  $  +4,711 | 2026 jul-nov:  98 tr  win  48%  -0.11R  $  -5,468
+1ra hora          2R       2025: 214 tr  win  36%  -0.02R  $  -2,582 | 2026 ene-jun: 130 tr  win  40%  +0.10R  $  +6,206 | 2026 jul-nov: 100 tr  win  35%  -0.05R  $  -2,356
+1ra hora          3R       2025: 212 tr  win  29%  +0.05R  $  +5,125 | 2026 ene-jun: 129 tr  win  33%  +0.19R  $ +12,272 | 2026 jul-nov:  97 tr  win  29%  +0.04R  $  +2,044
+1ra hora          origen   2025: 208 tr  win  19%  +0.11R  $ +11,870 | 2026 ene-jun: 125 tr  win  22%  +0.52R  $ +32,385 | 2026 jul-nov:  97 tr  win  16%  -0.14R  $  -6,990
+1ra hora          parcial  2025: 210 tr  win  53%  +0.05R  $  +5,753 | 2026 ene-jun: 127 tr  win  47%  -0.03R  $  -1,690 | 2026 jul-nov:  99 tr  win  43%  -0.25R  $ -12,185
+vol2x+rr>=2       2R       2025:  81 tr  win  26%  -0.32R  $ -12,782 | 2026 ene-jun:  36 tr  win  36%  -0.04R  $    -775 | 2026 jul-nov:  33 tr  win  33%  -0.05R  $    -874
+vol2x+rr>=2       3R       2025:  80 tr  win  21%  -0.24R  $  -9,756 | 2026 ene-jun:  36 tr  win  31%  +0.07R  $  +1,225 | 2026 jul-nov:  32 tr  win  22%  -0.18R  $  -2,849
+vol2x+rr>=2       origen   2025:  80 tr  win  14%  -0.37R  $ -14,916 | 2026 ene-jun:  36 tr  win  19%  -0.16R  $  -2,934 | 2026 jul-nov:  32 tr  win  19%  -0.01R  $    -130
+vol2x+rr>=2       parcial  2025:  81 tr  win  44%  -0.31R  $ -12,452 | 2026 ene-jun:  36 tr  win  44%  -0.15R  $  -2,767 | 2026 jul-nov:  32 tr  win  56%  +0.03R  $    +507
+vol2x+rr>=2+tend  2R       2025:  45 tr  win  24%  -0.35R  $  -7,812 | 2026 ene-jun:  21 tr  win  38%  -0.01R  $    -138 | 2026 jul-nov:  11 tr  win  27%  -0.27R  $  -1,493
+vol2x+rr>=2+tend  3R       2025:  44 tr  win  20%  -0.26R  $  -5,786 | 2026 ene-jun:  21 tr  win  33%  +0.13R  $  +1,362 | 2026 jul-nov:  11 tr  win  18%  -0.36R  $  -1,993
+vol2x+rr>=2+tend  origen   2025:  44 tr  win  14%  -0.43R  $  -9,451 | 2026 ene-jun:  21 tr  win  19%  -0.33R  $  -3,439 | 2026 jul-nov:  11 tr  win  18%  +0.17R  $    +961
+vol2x+rr>=2+tend  parcial  2025:  44 tr  win  43%  -0.35R  $  -7,634 | 2026 ene-jun:  21 tr  win  48%  -0.19R  $  -1,980 | 2026 jul-nov:  11 tr  win  45%  +0.13R  $    +734
+C:\Users\lean2\projects\openclaw\daytrading\riley\bt_riley.py:62: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  h60 = rth.groupby("d", group_keys=False).apply(
+
+=== SPY  sobreextension K=3.5 x ATR5m: 469 senales candidatas ===
+base              2R       2025: 166 tr  win  30%  -0.20R  $ -16,760 | 2026 ene-jun: 101 tr  win  33%  -0.14R  $  -7,193 | 2026 jul-nov:  91 tr  win  32%  -0.14R  $  -6,409
+base              3R       2025: 166 tr  win  25%  -0.09R  $  -7,734 | 2026 ene-jun: 100 tr  win  24%  -0.17R  $  -8,677 | 2026 jul-nov:  90 tr  win  23%  -0.16R  $  -7,367
+base              origen   2025: 163 tr  win  10%  -0.29R  $ -23,467 | 2026 ene-jun:  99 tr  win  11%  -0.16R  $  -7,925 | 2026 jul-nov:  90 tr  win   9%  -0.30R  $ -13,532
+base              parcial  2025: 165 tr  win  49%  -0.07R  $  -5,937 | 2026 ene-jun:  99 tr  win  42%  -0.23R  $ -11,316 | 2026 jul-nov:  90 tr  win  43%  -0.26R  $ -11,830
+vol2x             2R       2025:  36 tr  win  17%  -0.61R  $ -10,940 | 2026 ene-jun:  16 tr  win  25%  -0.42R  $  -3,349 | 2026 jul-nov:  17 tr  win  12%  -0.65R  $  -5,550
+vol2x             3R       2025:  36 tr  win  14%  -0.55R  $  -9,940 | 2026 ene-jun:  16 tr  win  19%  -0.48R  $  -3,849 | 2026 jul-nov:  17 tr  win   0%  -1.01R  $  -8,550
+vol2x             origen   2025:  36 tr  win   6%  -0.62R  $ -11,084 | 2026 ene-jun:  16 tr  win  12%  -0.64R  $  -5,110 | 2026 jul-nov:  17 tr  win   0%  -1.01R  $  -8,550
+vol2x             parcial  2025:  37 tr  win  41%  -0.45R  $  -8,363 | 2026 ene-jun:  16 tr  win  31%  -0.46R  $  -3,693 | 2026 jul-nov:  18 tr  win  44%  -0.40R  $  -3,561
+rr>=2             2R       2025: 165 tr  win  30%  -0.20R  $ -16,254 | 2026 ene-jun: 100 tr  win  33%  -0.13R  $  -6,688 | 2026 jul-nov:  89 tr  win  31%  -0.15R  $  -6,889
+rr>=2             3R       2025: 165 tr  win  25%  -0.09R  $  -7,228 | 2026 ene-jun:  99 tr  win  24%  -0.17R  $  -8,173 | 2026 jul-nov:  88 tr  win  23%  -0.19R  $  -8,347
+rr>=2             origen   2025: 162 tr  win  10%  -0.28R  $ -22,962 | 2026 ene-jun:  98 tr  win  11%  -0.15R  $  -7,420 | 2026 jul-nov:  88 tr  win   8%  -0.31R  $ -13,845
+rr>=2             parcial  2025: 164 tr  win  49%  -0.07R  $  -5,431 | 2026 ene-jun:  98 tr  win  43%  -0.22R  $ -10,811 | 2026 jul-nov:  88 tr  win  43%  -0.27R  $ -11,977
+tendencia         2R       2025: 109 tr  win  31%  -0.17R  $  -9,096 | 2026 ene-jun:  63 tr  win  35%  -0.08R  $  -2,578 | 2026 jul-nov:  49 tr  win  41%  +0.12R  $  +2,832
+tendencia         3R       2025: 109 tr  win  24%  -0.15R  $  -8,070 | 2026 ene-jun:  62 tr  win  26%  -0.11R  $  -3,563 | 2026 jul-nov:  49 tr  win  27%  -0.05R  $  -1,168
+tendencia         origen   2025: 108 tr  win   9%  -0.09R  $  -4,807 | 2026 ene-jun:  61 tr  win  13%  -0.10R  $  -3,162 | 2026 jul-nov:  49 tr  win  10%  -0.23R  $  -5,531
+tendencia         parcial  2025: 110 tr  win  49%  +0.09R  $  +4,686 | 2026 ene-jun:  61 tr  win  43%  -0.20R  $  -5,965 | 2026 jul-nov:  49 tr  win  47%  -0.11R  $  -2,766
+1ra hora          2R       2025: 119 tr  win  32%  -0.14R  $  -8,382 | 2026 ene-jun:  71 tr  win  38%  +0.02R  $    +864 | 2026 jul-nov:  58 tr  win  34%  -0.06R  $  -1,843
+1ra hora          3R       2025: 119 tr  win  27%  -0.02R  $  -1,355 | 2026 ene-jun:  70 tr  win  29%  +0.01R  $    +380 | 2026 jul-nov:  57 tr  win  25%  -0.12R  $  -3,301
+1ra hora          origen   2025: 116 tr  win  11%  -0.18R  $ -10,551 | 2026 ene-jun:  69 tr  win  13%  +0.00R  $     +10 | 2026 jul-nov:  57 tr  win   9%  -0.32R  $  -9,185
+1ra hora          parcial  2025: 118 tr  win  53%  -0.01R  $    -540 | 2026 ene-jun:  69 tr  win  45%  -0.07R  $  -2,509 | 2026 jul-nov:  57 tr  win  42%  -0.33R  $  -9,313
+vol2x+rr>=2       2R       2025:  35 tr  win  17%  -0.60R  $ -10,435 | 2026 ene-jun:  16 tr  win  25%  -0.42R  $  -3,349 | 2026 jul-nov:  16 tr  win  12%  -0.63R  $  -5,039
+vol2x+rr>=2       3R       2025:  35 tr  win  14%  -0.54R  $  -9,435 | 2026 ene-jun:  16 tr  win  19%  -0.48R  $  -3,849 | 2026 jul-nov:  16 tr  win   0%  -1.00R  $  -8,039
+vol2x+rr>=2       origen   2025:  35 tr  win   6%  -0.60R  $ -10,578 | 2026 ene-jun:  16 tr  win  12%  -0.64R  $  -5,110 | 2026 jul-nov:  16 tr  win   0%  -1.00R  $  -8,039
+vol2x+rr>=2       parcial  2025:  36 tr  win  42%  -0.44R  $  -7,857 | 2026 ene-jun:  16 tr  win  31%  -0.46R  $  -3,693 | 2026 jul-nov:  17 tr  win  47%  -0.36R  $  -3,051
+vol2x+rr>=2+tend  2R       2025:  20 tr  win   5%  -0.94R  $  -9,366 | 2026 ene-jun:   9 tr  win  11%  -0.92R  $  -4,161 | 2026 jul-nov:   6 tr  win  17%  -0.58R  $  -1,743
+vol2x+rr>=2+tend  3R       2025:  20 tr  win   5%  -0.89R  $  -8,866 | 2026 ene-jun:   9 tr  win  11%  -0.92R  $  -4,161 | 2026 jul-nov:   6 tr  win   0%  -1.08R  $  -3,243
+vol2x+rr>=2+tend  origen   2025:  20 tr  win   0%  -1.09R  $ -10,866 | 2026 ene-jun:   9 tr  win  11%  -0.92R  $  -4,161 | 2026 jul-nov:   6 tr  win   0%  -1.08R  $  -3,243
+vol2x+rr>=2+tend  parcial  2025:  20 tr  win  30%  -0.64R  $  -6,366 | 2026 ene-jun:   9 tr  win  11%  -0.92R  $  -4,125 | 2026 jul-nov:   7 tr  win  43%  -0.43R  $  -1,515

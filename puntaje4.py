@@ -5,9 +5,12 @@ Cuatro factores medidos en la vela 1m de la entrada (mismas definiciones que ana
   minutos de base desde el HOD de la sesion regular                   >= 15  +10 | < 15  -10
   hora (minutos desde las 08:30 CT)                       >= 09:30 +10 | 08:55-09:30 0 | < 08:55 -10
   QQQ debajo de su VWAP                                                        +5 | arriba 0
-P4 = 50 + factores (15 a 85). Pesos fijados de antemano (iguales), no optimizados.
-En los 60 trades (dentro de la muestra): P4 >= 70 24 trades +7.99R +$1,612 (67% gan); < 70 36 trades -4.12R.
-Desde el 12/11: >= 70 -1.88R (13 tr) vs < 70 -7.01R (16 tr). Hay que validarlo con trades nuevos.
+  tendencia (desde 08/12, Lean): cierre previo de QQQ vs su promedio de 200 dias  arriba +10 | debajo -10
+P4 = 50 + factores (5 a 95). Pesos fijados de antemano, no optimizados.
+En los 60 trades (dentro de la muestra), con la tendencia (p4_tendencia_bt.py): P4 >= 70 20 trades +13.61R
++$3,072 (80% gan); desde el 12/11 7 trades -0.05R (+$449). Sin la tendencia: 24 trades +7.99R, desde el 12/11 -1.88R.
+No pasa a sombra ningun ganador de +1R que el P4 sin tendencia enviaba. Hay que validarlo con trades nuevos.
+Con QQQ debajo del promedio, una senal necesita volumen + base + hora >= 09:30 a favor para llegar a 70.
 
 Regla (order.py): en PAPER solo se envian senales con P4 >= 70; las de menos van a descartados.csv como
 "Sombra P4" con el plan, para medirlas despues.
@@ -56,6 +59,28 @@ def velas(sym, t):
     return [x for x in b if op <= x["dt"] and x["dt"] + timedelta(minutes=1) <= t]
 
 
+_tend = {}
+
+
+def tendencia_qqq(t):
+    """(arriba: bool, cierre, promedio 200) con el cierre de QQQ del dia ANTERIOR a t (lo que se sabe a la manana)."""
+    d = t.date().isoformat()
+    if d not in _tend:
+        ini = datetime.fromisoformat(d).replace(tzinfo=CT) - timedelta(days=430)
+        fin = datetime.fromisoformat(d).replace(tzinfo=CT)          # 00:00 del dia: solo sesiones anteriores
+        p = {"timeframe": "1Day", "start": ini.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+             "end": fin.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "feed": "sip", "limit": 10000,
+             "adjustment": "all"}
+        r = requests.get(f"{DATA_URL}/v2/stocks/QQQ/bars", headers=headers(), params=p, timeout=15)
+        r.raise_for_status()
+        cs = [x["c"] for x in r.json().get("bars") or [] if x["t"][:10] < d]
+        if len(cs) < 200:
+            raise ValueError(f"QQQ: solo {len(cs)} cierres diarios para el promedio de 200")
+        s200 = sum(cs[-200:]) / 200
+        _tend[d] = (cs[-1] > s200, cs[-1], s200)
+    return _tend[d]
+
+
 def calcular(sym, t=None):
     """{'p4': int, 'detalle': str, ...} o levanta excepcion si no hay datos."""
     t = (t or datetime.now(CT)).astimezone(CT)
@@ -77,10 +102,14 @@ def calcular(sym, t=None):
     f_base = 10 if base >= 15 else -10
     f_hora = 10 if mins >= 60 else (0 if mins >= 25 else -10)
     f_qqq = 5 if qqq == "debajo" else 0
-    p4 = 50 + f_vol + f_base + f_hora + f_qqq
+    arriba, qc, q200 = tendencia_qqq(t)
+    f_tend = 10 if arriba else -10
+    p4 = 50 + f_vol + f_base + f_hora + f_qqq + f_tend
     det = (f"P4 {p4} (vol vela {volx:.1f}x {f_vol:+d}, base {base} min {f_base:+d}, "
-           f"hora {t:%H:%M} {f_hora:+d}, QQQ {qqq} del VWAP {f_qqq:+d})")
-    return {"p4": p4, "detalle": det, "volx": round(volx, 2), "base": base, "min": mins, "qqq": qqq}
+           f"hora {t:%H:%M} {f_hora:+d}, QQQ {qqq} del VWAP {f_qqq:+d}, "
+           f"QQQ {'arriba' if arriba else 'debajo'} del prom. 200d {f_tend:+d})")
+    return {"p4": p4, "detalle": det, "volx": round(volx, 2), "base": base, "min": mins, "qqq": qqq,
+            "tendencia": "arriba" if arriba else "debajo", "qqq_cierre": qc, "qqq_200": round(q200, 2)}
 
 
 def progreso(desde="2026-12-09"):

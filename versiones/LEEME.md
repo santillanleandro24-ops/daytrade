@@ -8,3 +8,4 @@ Para volver a una version: copiarla encima del archivo original (avisando a Lean
 |---|---|---|---|
 | 08/12/2026 | order.py | order_2026-12-08_antes-de-P4-y-pausa-real.py | Opciones C + D: envio en paper solo con P4 >= 70 y cuenta real en pausa |
 | 08/12/2026 | ~/.claude/scheduled-tasks/ross-paper-reddit-diario/SKILL.md | tarea-ross-paper-reddit-diario_2026-12-08_antes-de-linea-combinada.md | Linea "v5 + segunda pierna" en el informe diario |
+| 08/12/2026 | puntaje4.py | puntaje4_2026-12-08_antes-de-tendencia-QQQ.py | Suma +10/-10 segun QQQ vs su promedio de 200 dias |

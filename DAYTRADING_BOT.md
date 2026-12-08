@@ -426,5 +426,11 @@ Revision completa: `reportes/revision_60_trades_2026-12-08.md` (`python -u revis
   plan (revision_60.py las simula con el plan normal). En los 60 trades (dentro de la muestra): P4 >= 70 24 trades
   +7.99R; < 70 36 trades -4.12R; habria pasado a sombra 8 ganadores >= 1R (entre ellos SPCX 08/12 +2.85R, P4 65).
   El puntaje 1-100 manual (seccion de 18/11) sigue como dato, pero ya no decide el envio en paper.
+- **Quinto factor de P4, tendencia (08/12, Lean):** cierre del dia anterior de QQQ vs su promedio de 200 dias:
+  arriba +10, debajo -10 (`tendencia_qqq` en `puntaje4.py`, se sabe antes de abrir). Backtest `p4_tendencia_bt.py`
+  en los 60 trades: P4 >= 70 pasa a 20 trades +13.61R (+$3,072), 80% ganadores; desde el 12/11 7 trades -0.05R
+  (+$449). No pasa a sombra ningun ganador >= 1R que el P4 de 4 factores enviaba. Con QQQ debajo del promedio
+  (desde el 13/11) una senal necesita volumen + base + hora >= 09:30 a favor para llegar a 70: habra pocas senales.
+  Version anterior: `versiones/puntaje4_2026-12-08_antes-de-tendencia-QQQ.py`.
 - **D - Cuenta real en pausa:** `order.py` (LIVE_PAUSED = True) frena toda orden --live. Vuelve cuando 20 trades paper
   con P4 >= 70 (desde el 09/12) den resultado positivo y Lean lo decida. Avance: `python puntaje4.py --progreso`.

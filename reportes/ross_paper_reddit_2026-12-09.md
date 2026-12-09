@@ -20,8 +20,15 @@
 
 ## Qull — ⚠️ URGENTE para Lean
 - watchlist.csv (datos al 08/12): **0 selectivas** para hoy. Sin posiciones Qull en la cuenta.
-- El log qull\logs\paper_2026-12-09.txt existe pero **el ejecutor se cayó a las 08:15 CT**: `JSONDecodeError` al leer `qull\estado_paper_reddit.json`. El archivo tiene 21 bytes, todos nulos (\0), modificado 08/12 09:16 CT — coincide con el cuelgue de la PC del 08/12 ~09:15. Hoy no costó nada (0 selectivas, sin posiciones), pero **va a fallar todos los días hasta que se arregle el estado** (el estado vacío correcto, sin posiciones abiertas, sería `{"abiertas": {}}`). No lo toqué (no es mi bot).
+- El log qull\logs\paper_2026-12-09.txt existe pero **el ejecutor se cayó a las 08:15 CT**: `JSONDecodeError` al leer `qull\estado_paper_reddit.json`. El archivo tiene 21 bytes, todos nulos (\0), modificado 08/12 09:16 CT — coincide con el cuelgue de la PC del 08/12 ~09:15. Hoy no costó nada (0 selectivas, sin posiciones), pero **va a fallar todos los días hasta que se arregle el estado** **ARREGLADO por la tarde con OK de Lean:** estado reemplazado por `{"abiertas": {}}` (commit deb9da8) y guardado atómico en Qull (9a8aa4f) e IBIT (a71fa65).
 
 ## v5 + segunda pierna
-- HOY: combo_v5_sp.py no imprimió fila de 09/12 (v5 0 trades; segunda pierna todavía pendiente, cierra ~10:50 CT, 0 señales a 10:15).
+- HOY (actualizado 13:50 CT): v5 0 tr $0 | segunda pierna 0 tr $0 | juntas 0 tr $0
 - ACUMULADO desde 16/11: v5 14 tr +2,32R $+1.160 | segunda pierna 8 tr +0,78R $+394 | juntas 22 tr +3,10R $+1.554
+
+## Agregado por la tarde (con Lean)
+- **Ross real (video HjpYFzuu5b4, día 7): +$798.** MOBX −$45 y +$173 (entradas 1,41 y 1,83; cierre previo $0,94) y CODX +$670 (1,20 → 3,50). Cobertura del bot: 0 de 2.
+  - MOBX: la deja afuera el precio mínimo de $2.
+  - CODX: fue líder #1 desde las 08:10 CT, pero IEX vio solo 434 acciones en su primer minuto (SIP: 731.000) y no hubo señal. Con SIP, el mismo código daba 08:09:30 CT 2,56 → 3,25, **+2,71R / +$1.355**.
+- **Backtest precio mínimo $1 (2024-26, reglas del paper):** $2 −$89.657 contra $1 −$185.717. Las entradas < $2 dieron 836 tr −0,29R −$111.914, negativas en los 5 períodos. No se aplica al paper.
+- **Decisión de Lean: "Sombra $1, paper $2".** Nuevo modo "vivo IEX px1" en vivo.py, calculado al cierre; ya aparece en comparar_ross, en el dashboard y en el informe diario. Replay de hoy: px1 tomó MOBX 3 veces, −1,01R / −$505 (Ross +$128), y no tomó CODX. Revisar px1 contra Ross en 2-3 semanas. Commit ea7c79b.

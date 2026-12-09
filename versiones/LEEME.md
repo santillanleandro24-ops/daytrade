@@ -12,3 +12,4 @@ Para volver a una version: copiarla encima del archivo original (avisando a Lean
 | 09/12/2026 | pilares/vivo.py | vivo_2026-12-09_antes-de-modo-px1.py | Modo sombra "px1" (precio minimo $1) calculado al cierre; paper sigue en $2 |
 | 09/12/2026 | ~/.claude/scheduled-tasks/ross-paper-reddit-diario/SKILL.md | tarea-ross-paper-reddit-diario_2026-12-09_antes-de-px1.md | Informe diario incluye la sombra px1 ($1) |
 | 09/12/2026 | qull/estado_paper_reddit.json | estado_paper_reddit_2026-12-09_corrupto_nulos.json | Archivo de estado danado (21 bytes nulos desde el cuelgue de la PC del 08/12); se reemplazo por {"abiertas": {}} |
+| 09/12/2026 | qull/ejecutor_reddit.py | qull_ejecutor_reddit_2026-12-09_antes-de-guardado-atomico.py | guardar() escribe a un .tmp y reemplaza con os.replace (un corte ya no deja el estado roto) |

@@ -118,7 +118,13 @@ def cargar():
 
 def guardar(st, enviar):
     if enviar:
-        EST.write_text(json.dumps(st, indent=1))
+        # 09/12/2026: escritura atomica (el cuelgue de la PC del 08/12 dejo el estado en bytes nulos y el bot se caia)
+        tmp = EST.with_suffix(".tmp")
+        with tmp.open("w", encoding="utf-8") as f:
+            f.write(json.dumps(st, indent=1))
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp, EST)
 
 
 def anotar(fila, enviar):

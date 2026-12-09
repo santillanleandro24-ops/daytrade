@@ -18,9 +18,9 @@
 ## IBIT
 - Sin señal: cierre 26,85 < SMA20 34,39 (sí) pero RSI2 = 3 (no > 75). Sin posición abierta.
 
-## Qull — ⚠️ URGENTE para Lean
+## Qull — (arreglado por la tarde)
 - watchlist.csv (datos al 08/12): **0 selectivas** para hoy. Sin posiciones Qull en la cuenta.
-- El log qull\logs\paper_2026-12-09.txt existe pero **el ejecutor se cayó a las 08:15 CT**: `JSONDecodeError` al leer `qull\estado_paper_reddit.json`. El archivo tiene 21 bytes, todos nulos (\0), modificado 08/12 09:16 CT — coincide con el cuelgue de la PC del 08/12 ~09:15. Hoy no costó nada (0 selectivas, sin posiciones), pero **va a fallar todos los días hasta que se arregle el estado** **ARREGLADO por la tarde con OK de Lean:** estado reemplazado por `{"abiertas": {}}` (commit deb9da8) y guardado atómico en Qull (9a8aa4f) e IBIT (a71fa65).
+- El log qull\logs\paper_2026-12-09.txt existe pero **el ejecutor se cayó a las 08:15 CT**: `JSONDecodeError` al leer `qull\estado_paper_reddit.json`. El archivo tiene 21 bytes, todos nulos (\0), modificado 08/12 09:16 CT — coincide con el cuelgue de la PC del 08/12 ~09:15. Hoy no costó nada (0 selectivas, sin posiciones), pero **va a fallar todos los días hasta que se arregle el estado**. **ARREGLADO por la tarde con OK de Lean:** estado reemplazado por `{"abiertas": {}}` (commit deb9da8) y guardado atómico en Qull (9a8aa4f) e IBIT (a71fa65).
 
 ## v5 + segunda pierna
 - HOY (actualizado 13:50 CT): v5 0 tr $0 | segunda pierna 0 tr $0 | juntas 0 tr $0

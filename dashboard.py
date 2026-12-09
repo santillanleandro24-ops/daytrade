@@ -89,7 +89,7 @@ def reddit():
 
 PILARES = HERE / "pilares"
 ROSS_MODOS = {"vivo IEX": "En vivo v2", "vivo IEX v3": "En vivo v3", "vivo IEX v4": "En vivo v4", "vivo IEX v5": "En vivo v5", "replay IEX": "Replay v2",
-              "replay IEX v3": "Replay v3", "replay IEX v4": "Replay v4", "replay IEX v5": "Replay v5", "copia": "Copia real (Reddit)",
+              "replay IEX v3": "Replay v3", "replay IEX v4": "Replay v4", "replay IEX v5": "Replay v5", "vivo IEX px1": "En vivo px1 ($1)", "replay IEX px1": "Replay px1 ($1)", "copia": "Copia real (Reddit)",
               "bot": "Bot Ross paper (Reddit)"}
 
 

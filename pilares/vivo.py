@@ -213,7 +213,7 @@ def noticia_combinada(sym, prev, t_in):
     return V1.news(sym, prev, t_in)
 
 
-def cerrar_dia(d, modo, info, b1, d10, det, prev, sec):
+def cerrar_dia(d, modo, info, b1, d10, det, prev, sec, extras=True):
     states = {s: R2.minute_states(b1[s], *info[s]) for s in b1 if b1[s]}
     lead = R2.leaders_by_minute(states)
     allt = []
@@ -242,6 +242,8 @@ def cerrar_dia(d, modo, info, b1, d10, det, prev, sec):
         print(" ", x["Ticker"], x["Hora CT"], "CT", f"#{x['Ranking']}", "entrada", x["Entrada"], "stop", x["Stop"],
               "->", x["Motivo salida"], x["R"], "R", f"${x['$']:+,.0f}", "| demora", x.get("Demora s", "-"), "s",
               flush=True)
+    if not extras:
+        return
     try:
         v3_dia(d, modo + " v3", info, b1, d10, allt, det)
         v3_dia(d, modo + " v4", info, b1, d10, allt, det, resist=False)
@@ -360,7 +362,31 @@ def v3_dia(d, modo, info, b1, d10, allt, det, resist=True):
 
 def replay(base, d, prev):
     info, sec = preparar(base, d, prev)
-    st = datetime.fromisoformat(f"{d}T04:00").replace(tzinfo=ET).astimezone(timezone.utc).isoformat()
+    replay_core(d, prev, info, sec, "replay IEX")
+    px1_dia(d, prev, info, sec, "replay IEX px1")
+
+
+PX1 = 1.0
+
+
+def px1_dia(d, prev, info, sec, modo):
+    """Modo sombra "px1" (09/12/2026, Lean: "Sombra $1, paper $2"): la misma v2 pero con precio minimo $1 en vez
+    de $2, para medir en vivo cuanto se acerca a las acciones de Ross (MOBX 09/12 opero a $1.41-1.91). Se calcula
+    al cierre de la ventana repitiendo el dia con los datos IEX (como un replay), solo escribe filas Modo "... px1"
+    en journal_vivo.csv: NO pasa por el ejecutor (el paper sigue con $2) ni cambia los modos v2/v3/v4/v5.
+    Backtest 2024-26 (px_min_eval.py): las entradas < $2 dieron -0.29R/trade, negativas en los 5 periodos."""
+    viejo = V1.PX_MIN
+    try:
+        V1.PX_MIN = PX1
+        replay_core(d, prev, info, sec, modo, extras=False)
+    except Exception as e:  # noqa: BLE001  es un agregado: si falla, los demas modos ya quedaron escritos
+        V1.log("px1 fallo (los demas modos quedaron escritos):", type(e).__name__, str(e)[:200])
+    finally:
+        V1.PX_MIN = viejo
+
+
+def replay_core(d, prev, info, sec, modo, extras=True):
+    st =datetime.fromisoformat(f"{d}T04:00").replace(tzinfo=ET).astimezone(timezone.utc).isoformat()
     en = datetime.fromisoformat(f"{d}T{V1.FETCH_END}").replace(tzinfo=ET).astimezone(timezone.utc).isoformat()
     # candidatas: las que en algun momento 07:00-11:00 ET cotizaron +10% y $2-$20 (velas 1m IEX)
     b1 = {}
@@ -381,7 +407,7 @@ def replay(base, d, prev):
             we = datetime.fromisoformat(f"{d}T{b}").replace(tzinfo=ET).astimezone(timezone.utc)
             t = trades_since([s], ws.strftime("%Y-%m-%dT%H:%M:%SZ"), we.strftime("%Y-%m-%dT%H:%M:%SZ"))
             add_trades(d10.setdefault(s, {}), t.get(s, []))
-    cerrar_dia(d, "replay IEX", info, b1, d10, {}, prev, sec)
+    cerrar_dia(d, modo, info, b1, d10, {}, prev, sec, extras=extras)
 
 
 def vivo(base, d, prev):
@@ -464,6 +490,7 @@ def vivo(base, d, prev):
     for s in tfrom:
         actualizar(s, d10, tfrom)
     cerrar_dia(d, "vivo IEX", info, b1, d10, det, prev, sec)
+    px1_dia(d, prev, info, sec, "vivo IEX px1")
 
 
 def main():

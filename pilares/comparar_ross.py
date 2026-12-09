@@ -33,7 +33,7 @@ def modos_vivos(jv, d):
     """v2 y v3 del dia: preferir 'vivo', si no hay usar 'replay'."""
     ms = {r["Modo"] for r in jv if r["Fecha"] == d}
     out = []
-    for v in ("", " v3", " v4", " v5"):
+    for v in ("", " v3", " v4", " v5", " px1"):
         for base in ("vivo IEX", "replay IEX"):
             if base + v in ms:
                 out.append((v.strip() or "v2", base + v))

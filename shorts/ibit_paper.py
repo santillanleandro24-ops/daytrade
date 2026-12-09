@@ -21,6 +21,7 @@ import argparse
 import csv
 import json
 import math
+import os
 import sys
 import time
 from datetime import date, datetime, timedelta
@@ -99,7 +100,13 @@ def guardar(st):
     if st is None:
         ESTADO.unlink(missing_ok=True)
     else:
-        ESTADO.write_text(json.dumps(st, indent=1))
+        # 09/12/2026: escritura atomica (un cuelgue a mitad de escritura no deja el estado roto; paso con Qull el 08/12)
+        tmp = ESTADO.with_suffix(".tmp")
+        with tmp.open("w", encoding="utf-8") as f:
+            f.write(json.dumps(st, indent=1))
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp, ESTADO)
 
 
 def anotar(fila):

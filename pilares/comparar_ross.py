@@ -38,6 +38,10 @@ def modos_vivos(jv, d):
             if base + v in ms:
                 out.append((v.strip() or "v2", base + v))
                 break
+    for m in ("vivo SIP px1", "replay SIP px1"):   # 09/12: px1 con datos SIP (medir lo que pierde el feed IEX)
+        if m in ms:
+            out.append(("SIP px1", m))
+            break
     return out
 
 

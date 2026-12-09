@@ -364,6 +364,7 @@ def replay(base, d, prev):
     info, sec = preparar(base, d, prev)
     replay_core(d, prev, info, sec, "replay IEX")
     px1_dia(d, prev, info, sec, "replay IEX px1")
+    px1_sip_dia(d, prev, info, sec, "replay SIP px1")
 
 
 PX1 = 1.0
@@ -375,14 +376,42 @@ def px1_dia(d, prev, info, sec, modo):
     al cierre de la ventana repitiendo el dia con los datos IEX (como un replay), solo escribe filas Modo "... px1"
     en journal_vivo.csv: NO pasa por el ejecutor (el paper sigue con $2) ni cambia los modos v2/v3/v4/v5.
     Backtest 2024-26 (px_min_eval.py): las entradas < $2 dieron -0.29R/trade, negativas en los 5 periodos."""
-    viejo = V1.PX_MIN
+    global FEED
+    viejo, feed_viejo = V1.PX_MIN, FEED
     try:
         V1.PX_MIN = PX1
         replay_core(d, prev, info, sec, modo, extras=False)
     except Exception as e:  # noqa: BLE001  es un agregado: si falla, los demas modos ya quedaron escritos
         V1.log("px1 fallo (los demas modos quedaron escritos):", type(e).__name__, str(e)[:200])
     finally:
-        V1.PX_MIN = viejo
+        V1.PX_MIN, FEED = viejo, feed_viejo
+
+
+def px1_sip_dia(d, prev, info, sec, modo):
+    """Modo sombra "SIP px1" (09/12/2026, Lean): igual que px1 ($1 minimo) pero con datos SIP (todas las bolsas) en
+    vez de IEX, para medir cuanto se pierde por el feed gratis (CODX 09/12: lider #1, IEX sin senal; SIP +2.71R).
+    Alpaca gratis no deja pedir SIP de los ultimos 15 min: en vivo espera a las 11:27 ET (las salidas de una entrada
+    de las 10:59 terminan como mucho 11:09 + 16 min). RVOL con volumen promedio SIP. Solo escribe journal_vivo.csv."""
+    global FEED
+    viejo, feed_viejo = V1.PX_MIN, FEED
+    try:
+        listo = datetime.fromisoformat(f"{d}T11:27").replace(tzinfo=ET)
+        while now_et() < listo:
+            time.sleep(min(60.0, max(1.0, (listo - now_et()).total_seconds())))
+        spl = splits_del_dia(d)
+        start = (date.fromisoformat(prev) - timedelta(days=90)).isoformat()
+        syms, info_sip = sorted(info), {}
+        for i in range(0, len(syms), 200):
+            for s, b in V1.bars(syms[i:i + 200], "1Day", start, prev + "T23:59:00Z").items():
+                v = [x["v"] for x in b[-50:]]
+                if b and b[-1]["t"][:10] == prev and len(v) >= 10 and sum(v) > 0:
+                    info_sip[s] = (info[s][0], sum(v) / len(v) / spl.get(s, 1.0))
+        V1.PX_MIN, FEED = PX1, "sip"
+        replay_core(d, prev, info_sip, sec, modo, extras=False)
+    except Exception as e:  # noqa: BLE001
+        V1.log("SIP px1 fallo (los demas modos quedaron escritos):", type(e).__name__, str(e)[:200])
+    finally:
+        V1.PX_MIN, FEED = viejo, feed_viejo
 
 
 def replay_core(d, prev, info, sec, modo, extras=True):
@@ -397,7 +426,7 @@ def replay_core(d, prev, info, sec, modo, extras=True):
             pc = info[s][0]
             if any(y["h"] >= max(V1.PX_MIN, pc * (1 + V1.MIN_UP)) and y["l"] <= V1.PX_MAX for y in x):
                 b1[s] = [tup(y) for y in x]
-    V1.log(f"replay {d}: {len(b1)} candidatas IEX")
+    V1.log(f"replay {d}: {len(b1)} candidatas {FEED.upper()}")
     states = {s: R2.minute_states(b1[s], *info[s]) for s in b1}
     lead = R2.leaders_by_minute(states)
     d10 = {}
@@ -491,6 +520,7 @@ def vivo(base, d, prev):
         actualizar(s, d10, tfrom)
     cerrar_dia(d, "vivo IEX", info, b1, d10, det, prev, sec)
     px1_dia(d, prev, info, sec, "vivo IEX px1")
+    px1_sip_dia(d, prev, info, sec, "vivo SIP px1")
 
 
 def main():

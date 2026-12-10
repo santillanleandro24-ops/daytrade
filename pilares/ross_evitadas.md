@@ -39,3 +39,25 @@ Muchos motivos son "todavia no", no "nunca". Un filtro que bloquee para siempre 
 Probar en backtest como filtro de la sombra Ross los motivos medibles: EASY_BORROW, TOPPING_TAILS antes de la
 entrada, VOL_ROJO_MAYOR, POCO_VOLUMEN (< ~1M acc al momento de la senal), FLOAT_ALTO, EXTENDIDA, y la regla de
 arranque rojo. Por la regla no-filtrar-ganadores: solo se aplica si no bloquea ganadores pasados del bot.
+
+## Backtest 09/12 (pilares/evitadas_bt.py, sombra Ross v2 2024-26 con reglas del paper, 2.922 trades)
+Base: -0.080R/trade, -$89.657. Ningun filtro vuelve positivo al bot.
+
+| Filtro | Trades | R/trade | $ | Mejora en periodos | Ganadores >=1R bloqueados |
+|---|---|---|---|---|---|
+| base (paper hoy) | 2922 | -0.080 | -89.657 | - | - |
+| volumen >= 1M antes de entrar | 1782 | -0.124 | -110.158 | 2/5 | 57 |
+| topping tails = 0 (ult. 10 velas) | 2050 | -0.092 | -65.931 | 4/5 | 97 |
+| rojo/verde <= 1 | 2827 | -0.093 | -109.850 | 2/5 | 4 |
+| extendida < 50% (suba antes de 04:00) | 2712 | -0.077 | -83.432 | 4/5 | 5 |
+| no easy_to_borrow (dato de HOY, sesgado) | 2408 | -0.088 | -81.428 | 3/5 | 24 |
+| cortar el dia tras la 1ra perdida | 1058 | -0.060 | -24.503 | 5/5 | 125 |
+| cortar tras 2 perdidas seguidas | 2204 | -0.083 | -67.803 | 5/5 | 51 |
+
+Lectura:
+- Los filtros de Ross NO se trasladan a nuestras entradas: con poco volumen o con topping tails el bot no pierde mas
+  (los ganadores del bot tienen mediana 1 topping tail, los perdedores 0). Filtrar por volumen empeora.
+- "Cortar tras la 1ra perdida" pierde menos en los 5 periodos, pero sobre todo porque opera 1/3 de los trades de un
+  sistema que pierde; la mejora por trade es chica (-0.080 -> -0.060R) y bloquea 125 ganadores >= 1R.
+- "Extendida < 50%" es lo unico casi neutro y que bloquea pocos ganadores (5), pero la mejora (-0.003R) es ruido.
+- Conclusion: el problema no es lo que Ross evita; es el momento de entrada. Nada aplicado (no-filtrar-ganadores).

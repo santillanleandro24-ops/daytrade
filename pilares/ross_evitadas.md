@@ -85,3 +85,16 @@ Pistas de ENTRADA, que es donde esta la diferencia con el bot:
   TCRT 13/10 y GIXI 12/10.
 - **Sus grandes ganadores.** Son rupturas de techo plano o doble techo en chinas sin noticia, con float < 2M, que
   ya se movieron after hours: SXTC 07/10 (+$50k), PARA 03/11 (+$15k) y NRSN 25/11 (+$28k).
+
+## Actualizacion 09/12, tanda 2 (22/09-05/10, 48 videos en total)
+Patron de perdida que se repite, en palabras de Ross (29/09):
+- **"1ra vela 1m en hacer nuevo maximo" en mercado frio.** Perdio asi LABT -6k y PMAX -14k (28/09) y NXL -2.8k
+  (01/10). Antes de la entrada aparecen velas cada vez mas chicas con volumen decreciente en la subida, un pullback
+  con alto volumen y topping tails. En frio espera que falle, entra cerca de un soporte ya formado, toma ganancia
+  en el doble techo y no agrega.
+- **Agrandar o agregar arriba despues de ganar.** KITT 25/09 -18k, IMCC 23/09 -15k con 40k acciones, MTEC 28/09
+  -10k con 60k acciones. Codigos TAMANO_GRANDE y AGREGAR_ARRIBA.
+- **Regla dicha el 24/09.** "Evito las acciones que ya mostraron topping tails grandes: si lo hicieron una vez,
+  lo vuelven a hacer".
+- **Sus ganadores grandes de esta tanda.** BENF +22k (short interest 43%, utilizacion 98%, costo de prestamo
+  +200%) y SXTC +50k. Son short squeezes de float chico que ya venian moviendose.

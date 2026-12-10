@@ -46,12 +46,25 @@ Lista del canal: 390 videos al 09/12 (~250 recaps diarios, el resto watch lists 
 | vku212drcYc | 2026-10-08 | -$847: DKI, FLYE +$8,600, AIXI, HKIT |
 | yVqfP2kFuuU | 2026-10-07 | +$53k: SXTC 2.50 +$50k, LGCL, MTEN?, LPCN; evito BIYA |
 | FUA6a12nrKM | 2026-10-06 | sin trades; evito JAGX, XHG, IPDN, VIVK |
+| kmh6-PnLIEs | 2026-10-05 | sin trades; evito SEIQ, APUS, MI |
+| sz4wEOLtReg | 2026-10-02 | +$700: TN?, AMOD (en la apertura); evito AIXI, TNMG |
+| juAnjxYV4CA | 2026-10-01 | -$5,432: NXL (easy to borrow), EZRA?, LRHC |
+| pE28gatGmwo | 2026-09-29 | sin trades; explica la ruptura falsa de mercado frio |
+| 0yaq1jVucSw | 2026-09-28 | -$31,000 max loss: VWAV, MSGY, MTEC?, LABT, PMAX 2.50 |
+| 2FMq35RvcbQ | 2026-09-25 | -$10,000: WHLR, KITT (agregar arriba) |
+| v1gjl51UiTA | 2026-09-24 | +$2,993: APUS, PFSA; 'evito las de topping tails' |
+| H6UQrcZ5_F8 | 2026-09-23 | +$9,907: WHLR, IMCC -$22k, BENF +$22k, MSS |
+| lJ3GmD_ocIg | 2026-09-22 | +$13,543: NCT 11.93, DCOY, LHSW; evito GRML |
 | (ya estaban) | 01/12-09/12 | dias 1-7 del challenge |
 
 Evitadas: cargar SIEMPRE con su motivo en la columna Motivo (codigos en pilares/ross_evitadas.md); en filas de
 perdida, Motivo = PERDIDA;<por que perdio segun el>.
 
-## Siguientes (en orden): recaps de oct-nov 2026 y despues hacia atras
-kmh6-PnLIEs,
-sz4wEOLtReg, juAnjxYV4CA, pE28gatGmwo, 0yaq1jVucSw, 2FMq35RvcbQ, v1gjl51UiTA, H6UQrcZ5_F8, lJ3GmD_ocIg ...
-(los recaps del challenge con $2.000 son los mas utiles: dan entrada, salida y $ de cada trade)
+## Siguientes (en orden, hacia atras desde el 21/09/2026; saltear watch lists y videos largos)
+KcwJ9JtigiQ, _CVpwf8-Iyo, 881U8Ya0QKI, QVCkRBAUrSo, HV7aW59s0p8, ZRvnTrmQHsM, zopLK4MtWPA, VZjai9BpRWU, x1RLtnF2To4,
+sp533QHi-58, dun36aWBpxg, nB5g2GFvBxU, 6XWWdmOkOPs, bd16G3KZJ7s, M2x5LGI3LIY, hs87P5GNEac, 50jWVs1bM3Y, 6N5OdC3zl0c,
+EvaLoKjzKqY, Q6oWxbuvoqA, qNTugIPRrP8, OzLePbEE5nE, 7D3k0Ui_cPY, kIZS4bU2Jpo, 2BMJ5DjTeUo, Rd8nj1NCBS4, 9x5ww56Ls7U,
+FOPRLEllotk, 5x9xdpFBfNo, mCfoMFY9vJE (dia 32 del challenge $2k), cZcprj_8wEM, coqONALABpo, ofCxvrijsss
+Mas atras: lista del canal (youtube.com/@DaytradeWarrior/videos, leer los links /watch?v= con JS despues de scrollear).
+Resumen del challenge $2k -> $105,951 en 46 dias: spaw93SAySQ (59 min). Los recaps diarios de ese challenge
+(ago-sep 2026) son los que dan entrada y salida exactas.

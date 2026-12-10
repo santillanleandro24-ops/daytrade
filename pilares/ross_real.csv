@@ -197,3 +197,59 @@ Fecha,Ticker,Accion,Hora CT aprox,Entrada,Salida,Resultado $,Nota,Fuente,Accione
 2026-10-06,IPDN,Evito,,,,,Grinder en rango; noticia floja (compra de GPUs); diario con velas rojas de pop y venta,youtube FUA6a12nrKM,,EN_RANGO;CATALIZADOR_DEBIL;HISTORIAL_POP_DROP
 2026-10-06,VIVK,Evito,,,,,"Sector energia 'equivocado' y diario con velas rojas de alto volumen (aunque float 0.5M, noticia y reverse split)",youtube FUA6a12nrKM,,SECTOR_FLOJO;VOL_ROJO_MAYOR
 2026-10-06,TOTAL,Dia,,,,0,Sin trades: 'mejor flat que rojo' (octubre en rojo; septiembre su peor mes),youtube FUA6a12nrKM,,
+2026-10-05,SEIQ,Evito,,,,,SPAC recien fusionada; 3.40 -> 18.37 a las 4 am ET (antes de sentarse); despues topping tail dramatica y escalonando abajo bajo VWAP,youtube kmh6-PnLIEs,,TOPPING_TAILS;YA_SE_DIO_VUELTA
+2026-10-05,APUS,Evito,,,,,"Noticia 8 am ET, H&S invertido; varias topping tails en el mismo nivel y falsas rupturas: 'no puedo manejar el riesgo'. Igual rompio a 7",youtube kmh6-PnLIEs,,TOPPING_TAILS;RESISTENCIA_PROBADA
+2026-10-05,MI,Evito,,,,,"Sin noticia; 1.25 -> 4 en 1 minuto, imposible manejar el riesgo; doble techo y perdio 2.80",youtube kmh6-PnLIEs,,SIN_CATALIZADOR;HALTS_ERRATICOS
+2026-10-05,TOTAL,Dia,,,,0,"Sin trades (en drawdown, selectivo)",youtube kmh6-PnLIEs,,
+2026-10-02,TN?,Opero,,,,-1179.48,(Verificar ticker) Curl hacia el doble techo; no entro en el 1er intento por poco recorrido; entra 'un poco alto' (X.61) con 10k acc -> X.70 y flush (~11c),youtube sz4wEOLtReg,10000,PERDIDA;RESISTENCIA_PROBADA
+2026-10-02,AMOD,Evito,,,,,Bull flag de 5m en la 9 EMA pero el MACD de 1m negativo -> no entro (despues subio a 3.50). La suba habia empezado after hours: 'si la noticia fuera buena de verdad habria subido de una',youtube sz4wEOLtReg,,MACD_NEGATIVO;EXTENDIDA;CAMBIO_A_OPERO
+2026-10-02,AMOD,Opero,08:30,,,1800,"Entra EN LA APERTURA en la ruptura, ~10c x 20k acc; despues squeeze a 4.80 (+289%)",youtube sz4wEOLtReg,20000,
+2026-10-02,AIXI,Evito,,,,,"Curl a doble techo y despues rompio; 'muy barata, solo 20c de recorrido'",youtube sz4wEOLtReg,,PRECIO_BAJO;POCO_RECORRIDO
+2026-10-02,TNMG,Evito,,,,,Curl a doble techo y rechazo: patron de mercado frio que no le gusta (igual AMIX),youtube sz4wEOLtReg,,RESISTENCIA_PROBADA
+2026-10-02,TOTAL,Dia,,,,700,Tamano 1/10 del normal; semana roja (lun 28/09 -$31k),youtube sz4wEOLtReg,,
+2026-10-01,NXL,Opero,,7.40,,-2816.13,"EE.UU., noticia 8:30 ET, +100%. EASY TO BORROW y sin SSR (shorts pegan al bid); caida fuerte bajo VWAP antes. Entra 7.23-7.50 'alejandose' -> 8; agrega en la 1ra vela en nuevo maximo con MACD positivo y flush. Dice: el volumen en el test de 8 era menor que el de la vela anterior = pesada",youtube juAnjxYV4CA,,PERDIDA;EASY_BORROW;VOL_DECRECIENTE;PRIMERA_VELA_NUEVO_MAX
+2026-10-01,EZRA?,Opero,,,,84,"(Dijo 'Easy RA') spike con noticia, entra y sale",youtube juAnjxYV4CA,,
+2026-10-01,LRHC,Opero,,2.80,3.00,,Entra 2.80 en el spike -> vende 3.00,youtube juAnjxYV4CA,,
+2026-10-01,LRHC,Opero,,3.14,2.72,-2700,Agrega 3.12-3.15 y stop 2.74-2.69 (termino -16% con noticia),youtube juAnjxYV4CA,,PERDIDA
+2026-10-01,VEEA,Evito,,,,,SSR + threshold + margen alto (dificil de shortear) pero igual pesada,youtube juAnjxYV4CA,,PESADA
+2026-10-01,TOTAL,Dia,,,,-5432,4to dia rojo seguido; max 10k acc,youtube juAnjxYV4CA,,
+2026-09-29,BKYI,Evito,,,,,"H&S invertido 3 -> 3.35: solo 30c de recorrido (capturaria ~15c con riesgo 10-15c), topping tails, resistencia descendente, barata",youtube pE28gatGmwo,,POCO_RECORRIDO;TOPPING_TAILS;PRECIO_BAJO
+2026-09-29,SSTI,Evito,,,,,Buyout a $8,youtube pE28gatGmwo,,BUYOUT
+2026-09-29,SLND,Evito,,,,,"$0.89, 121M vol",youtube pE28gatGmwo,,PRECIO_BAJO
+2026-09-29,SNG,Evito,,,,,"Float 24M, canadiense",youtube pE28gatGmwo,,FLOAT_ALTO
+2026-09-29,MSGY,Evito,,,,,"HK, rebote desde el piso tras caer 8 -> 3",youtube pE28gatGmwo,,YA_SE_DIO_VUELTA
+2026-09-29,TOTAL,Dia,,,,0,"Sin trades. Explica la ruptura falsa de mercado frio: velas cada vez mas chicas con volumen decreciente en la subida, pullback brusco con alto volumen, topping tails; comprar 'la 1ra vela 1m en nuevo maximo' ahi = barrido. En frio: dejar que falle, entrar cerca de soporte ya formado, target doble techo, no agregar",youtube pE28gatGmwo,,
+2026-09-28,VWAV,Opero,,,7.00,400,"Pop a 5.60, pullback con vela roja de mas volumen y topping tail, 3 topping tails mas; entra en la ruptura del doble techo 'arriba de las topping tails: riesgoso' -> 7, poca ganancia; despues round trip",youtube 0yaq1jVucSw,,TOPPING_TAILS
+2026-09-28,MSGY,Opero,,8.00,,261,Ruptura de $8 -> 8.40 y flush a 7.40,youtube 0yaq1jVucSw,,
+2026-09-28,MTEC?,Opero,,1.90,,-10000,(Dijo 'MTech') ruptura de techo plano 1.90 con 60k acc ('las baratas solo rinden con mucho tamano'); rechazo inmediato,youtube 0yaq1jVucSw,60000,PERDIDA;RUPTURA_TECHO_PLANO;PRECIO_BAJO;TAMANO_GRANDE
+2026-09-28,LABT,Opero,,,,4000,1ra vela 1m en hacer nuevo maximo,youtube 0yaq1jVucSw,,
+2026-09-28,LABT,Opero,,,,-6000,Otra vez 1ra vela 1m en nuevo maximo tras el pullback; round trip,youtube 0yaq1jVucSw,,PERDIDA;PRIMERA_VELA_NUEVO_MAX
+2026-09-28,PMAX,Opero,07:33,2.50,2.04,-14000,Al principio no la opero por el mercado frio y se perdio la suba. Despues entra 2.50 a las 08:33 ET buscando la 1ra vela 1m en nuevo maximo y flush: vende 10k a 2.24 y el resto a 1.94 (30c de slippage por tamano). Monto estimado,youtube 0yaq1jVucSw,30000,PERDIDA;PRIMERA_VELA_NUEVO_MAX;TAMANO_GRANDE
+2026-09-28,TOTAL,Dia,,,,-31000,MAX LOSS: subio el tamano tras cada perdida; con 1/4 del tamano perdia ~$5k,youtube 0yaq1jVucSw,,
+2026-09-25,WHLR,Opero,,6.00,7.00,5000,(Dijo 'Wheeler') rebote en el diario tras la suba del miercoles en simpatia con JAGX; ~1x su meta,youtube 2FMq35RvcbQ,,
+2026-09-25,WHLR,Opero,,5.80,5.80,0,"Dip y curl, flat",youtube 2FMq35RvcbQ,,
+2026-09-25,KITT,Opero,08:00,5.50,6.50,5000,Sin noticia; empieza a saltar a las 9:00 ET ('una trampa'); micro pullback 5.50 -> 6.50,youtube 2FMq35RvcbQ,,
+2026-09-25,KITT,Opero,,7.30,5.61,-18000,AGREGA en la ruptura de 7/7.50 -> 8.39 y flush a 5.61; promedio 7.30 x 10k acc. 'Agregar fue el error',youtube 2FMq35RvcbQ,10000,PERDIDA;AGREGAR_ARRIBA;SIN_CATALIZADOR
+2026-09-25,INLF,Evito,,,,,Empezo after hours; grinder con resistencia ascendente,youtube 2FMq35RvcbQ,,EXTENDIDA;MUY_NEGOCIADA
+2026-09-25,MGLD,Evito,,,,,Buyout a $2,youtube 2FMq35RvcbQ,,BUYOUT
+2026-09-25,APUS,Evito,,,,,Continuacion pero topping tails otra vez,youtube 2FMq35RvcbQ,,TOPPING_TAILS
+2026-09-25,JAGX,Evito,,,,,Despues de ver a Wheeler devolver todo,youtube 2FMq35RvcbQ,,SIMPATIA_FALLA
+2026-09-25,TOTAL,Dia,,,,-10000,-2x su meta de frio; verde en 3 de 4 trades,youtube 2FMq35RvcbQ,,
+2026-09-24,APUS,Opero,,,,1000,"Noticia ~8:30 ET, 2.35 -> 3.20 y rojo; curl con mechas a 3.80 y 5. Compra el dip tras el flush (+), re-entra esperando romper el max y rechazo (-), ruptura de 7 con otra mecha y agrega en el dip (+ chico), micro pullback en la apertura (+). Neto aprox",youtube v1gjl51UiTA,,TOPPING_TAILS
+2026-09-24,PFSA,Opero,,,,2000,"Pop a 4.50, H&S invertido, curl al max, doble techo 4.50; perdida chica en la apertura buscando curl por VWAP",youtube v1gjl51UiTA,,
+2026-09-24,GLND,Evito,,,,,"Muy negociada: hay que aguantar con stop, no sirve para entrar y salir",youtube v1gjl51UiTA,,MUY_NEGOCIADA
+2026-09-24,PMAX,Evito,,,,,"China sin noticia; halts arriba y abajo despues de la apertura: 'no se puede manejar el riesgo, es apostar'",youtube v1gjl51UiTA,,HALTS_ERRATICOS;APERTURA_SIN_COLCHON
+2026-09-24,TOTAL,Dia,,,,2992.62,Regla que dice: evita las acciones que ya mostraron topping tails grandes; si lo hicieron una vez lo vuelven a hacer,youtube v1gjl51UiTA,,
+2026-09-23,WHLR,Opero,,6.00,7.00,7000,"1er trade: ruptura de VWAP en curl 6 -> 7. REIT con reverse split reciente, mcap <5M, sin noticia, historial de muchos reverse splits (dificil de confiar)",youtube H6UQrcZ5_F8,,
+2026-09-23,IMCC,Opero,,5.70,8.00,7500,"Israeli, noticia (compra 51% de empresa espacial); dip 5.70 -> 8",youtube H6UQrcZ5_F8,,
+2026-09-23,IMCC,Opero,,,,-15000,"Tras caer bajo VWAP, al recuperarlo COMPRA 40k ACC (agrando tamano) buscando volver al max -> rechazo",youtube H6UQrcZ5_F8,40000,PERDIDA;TAMANO_GRANDE;RESISTENCIA_PROBADA
+2026-09-23,IMCC,Opero,,,,-14500,"Re-entra 'fool me twice' y otro rechazo; despues offering secundario y flush a $2. Total IMCC ~-$22,000 (monto por cuadre)",youtube H6UQrcZ5_F8,,PERDIDA;RESISTENCIA_PROBADA;OFFERING
+2026-09-23,BENF,Opero,,2.48,3.00,22000,"Short interest 43%, costo de prestamo +200%, utilizacion 98%, noticia. 'No queria operarla pero era la obvia': 2.48 -> 2.80, compra dips y curls, mejor salida ~3.00 antes de la apertura (+475% en 30 min)",youtube H6UQrcZ5_F8,,
+2026-09-23,MSS,Opero,,2.69,3.00,,Curl 2.69 -> 3.20,youtube H6UQrcZ5_F8,,
+2026-09-23,TOTAL,Dia,,,,9906.81,"Llego a +$10k, un trade lo dio vuelta y se recupero. Perfil JAGX (3 -> 65 el 22/09): float 467k, reverse split reciente, mcap <5M, noticia, precio 2-10, shorts atrapados",youtube H6UQrcZ5_F8,,
+2026-09-22,NCT,Opero,,11.93,,,"HK, reverse split reciente, 6 -> 14 -> 6; micro pullback 11.93 -> 14.50, no vendio y salio en perdida",youtube lJ3GmD_ocIg,,PERDIDA
+2026-09-22,NCT,Opero,06:30,,,,"Compra en soporte para el curl, sale; total NCT +$700 (ambos antes de las 7:31 ET)",youtube lJ3GmD_ocIg,,
+2026-09-22,DCOY,Opero,06:32,,,9800,"(Dijo 'Decoy') scanner 7:32 ET; biotech EE.UU., noticia de financiamiento no dilutivo, float bajo, sin velas rojas grandes recientes en el diario, lugar hasta la SMA200. Squeeze a 4.90, compra dips con tamano chico (poco volumen); no tomo un H&S; corto al romperse el soporte ascendente. 'Just under $10k'",youtube lJ3GmD_ocIg,,
+2026-09-22,LHSW,Opero,,,,2994.84,"China CON noticia, 120M vol, 2do pullback (se perdio el 1ro), 60k acc por la liquidez",youtube lJ3GmD_ocIg,60000,
+2026-09-22,GRML,Evito,,,,,"Dia 3 de continuacion: volumen bajando mientras el precio sube (divergencia), spreads mas grandes; reanudacion del halt plana = hay un vendedor -> riesgo de halt abajo (paso)",youtube lJ3GmD_ocIg,,DIA3;VOL_DECRECIENTE
+2026-09-22,TOTAL,Dia,,,,13542.73,Semana anterior +$78k; no perder en un dia mas de lo que gana en un buen dia,youtube lJ3GmD_ocIg,,

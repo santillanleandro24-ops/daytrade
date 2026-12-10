@@ -61,3 +61,27 @@ Lectura:
   sistema que pierde; la mejora por trade es chica (-0.080 -> -0.060R) y bloquea 125 ganadores >= 1R.
 - "Extendida < 50%" es lo unico casi neutro y que bloquea pocos ganadores (5), pero la mejora (-0.003R) es ruido.
 - Conclusion: el problema no es lo que Ross evita; es el momento de entrada. Nada aplicado (no-filtrar-ganadores).
+
+## Actualizacion 09/12 (39 videos, 06/10-09/12)
+Conteo de motivos al sumar octubre:
+- **Evito:** PRECIO_BAJO 15, MUY_NEGOCIADA 10, POCO_VOLUMEN 8, FLOAT_ALTO 7, YA_SE_DIO_VUELTA 5,
+  TOPPING_TAILS 4, VOL_ROJO_MAYOR 4, BUYOUT 4, CATALIZADOR_DEBIL 4, HISTORIAL_POP_DROP 4.
+- **En sus perdidas (27):** TOPPING_TAILS 5, RESISTENCIA_PROBADA 4, EXTENDIDA 4, EASY_BORROW 3,
+  RUPTURA_TECHO_PLANO 3, VOL_ROJO_MAYOR 3, COMPRAR_DIP_EN_CAIDA 2.
+
+Codigos nuevos:
+- MUY_NEGOCIADA / NO_SE_ALEJA: compradores y vendedores apilados en el level 2; la accion no "se aleja".
+- COMPRAR_DIP_EN_CAIDA: compro un dip que era reversion. DKI 08/10 (-$7.6k desde el pico) y CLRO 27/10.
+- DIA3, BAJO_VWAP, BAJO_SMA200, SECTOR_FLOJO (energia), RIESGO_DESLISTADO, SOBREOPERAR_BACKSIDE.
+- Accion `Hubiera`: lo que dice que habria operado un dia que estuvo ausente (YMAT 19/10).
+
+Pistas de ENTRADA, que es donde esta la diferencia con el bot:
+- **"Pull away" (que se aleje).** Espera rebotes cada vez mas grandes con volumen creciente antes de entrar.
+  Ejemplos: VIVK 09/10, DKI 08/10 y AI? 27/10. En AI? el primer curl tenia poco volumen y entro cuando llego una
+  vela de 800k acciones.
+- **Dip vs reversion (dicho por el en DKI 08/10).** Si antes del dip hay topping tails o un tweezer top y la venta
+  trae mas volumen que la suba, es reversion y no se compra.
+- **Cambio de atencion.** Cuando la lider cae y otra empieza a curvar, entra en la otra. Ejemplos: WX 26/10,
+  TCRT 13/10 y GIXI 12/10.
+- **Sus grandes ganadores.** Son rupturas de techo plano o doble techo en chinas sin noticia, con float < 2M, que
+  ya se movieron after hours: SXTC 07/10 (+$50k), PARA 03/11 (+$15k) y NRSN 25/11 (+$28k).

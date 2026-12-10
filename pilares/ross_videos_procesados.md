@@ -30,13 +30,28 @@ Lista del canal: 390 videos al 09/12 (~250 recaps diarios, el resto watch lists 
 | 0bUU4emKCYA | 2026-11-03 | ~+$16,400: RDAC, PARA (evitada y despues +$15k) |
 | 41hbKO7djyk | 2026-11-02 | +$133: ELAB; evito INO, EVGO, CLRO, LIITB, PERI |
 | xyvRPWfA-F8 | 2026-10-30 | +$2,757: TNMG; evito BURU |
+| UYmZJ48O4h0 | 2026-10-29 | -$1,500: PCLA, NUE, DAVI; evito AXG, NCPL, DAIC |
+| xDZ2Sn92R5Q | 2026-10-27 | +$5,256: AI? +$9,448 (3 entradas con precio), CLRO -$4,000 |
+| 3eKM8cH229k | 2026-10-26 | +$975: CLRO, WX, FMFC; evito SPRC, AZTR, SRTM |
+| skcHzVpZBC0 | 2026-10-23 | sin trades; evito AI?, BKYI, AIXI |
+| Q_-WcYNu7Dw | 2026-10-22 | +$23: GIXI; evito STAK |
+| QGjLEIOeAW4 | 2026-10-21 | sin trades; evito SDEV, SPHL, RBNE |
+| 6CFQZz3ZGCI | 2026-10-20 | +$603: WX 4.05 a las 07:15 ET; evito BRZ, FRTT, GMEX |
+| Ygh50rxhrIg | 2026-10-19 | sin trades; 'hubiera' YMAT; evito SLN, RPGL, XLAB, PLA |
+| FmDkfY71Rng | 2026-10-15 | +$519: VBIO 2.02; evito SDST, WETO |
+| 2RozFNg-Z6I | 2026-10-14 | ~-$9,900: AEHL -$13k, GNK?, FFAI, DLXY; evito TGL, GLND, TC |
+| UeNm0A-_3fE | 2026-10-13 | -$1,800: AIXI, SCNI, TCRT, PFAI, JBDI; evito BKYI |
+| mr6KZk0AeQY | 2026-10-12 | +$9,671: MEDS, MNDR 1.70, GIXI, WFF, DAIC |
+| qpV3SY2OdTs | 2026-10-09 | verde: VIVK (espero que 'se aleje'); evito VEEA, MI |
+| vku212drcYc | 2026-10-08 | -$847: DKI, FLYE +$8,600, AIXI, HKIT |
+| yVqfP2kFuuU | 2026-10-07 | +$53k: SXTC 2.50 +$50k, LGCL, MTEN?, LPCN; evito BIYA |
+| FUA6a12nrKM | 2026-10-06 | sin trades; evito JAGX, XHG, IPDN, VIVK |
 | (ya estaban) | 01/12-09/12 | dias 1-7 del challenge |
 
 Evitadas: cargar SIEMPRE con su motivo en la columna Motivo (codigos en pilares/ross_evitadas.md); en filas de
 perdida, Motivo = PERDIDA;<por que perdio segun el>.
 
 ## Siguientes (en orden): recaps de oct-nov 2026 y despues hacia atras
-UYmZJ48O4h0, xDZ2Sn92R5Q, 3eKM8cH229k, skcHzVpZBC0, Q_-WcYNu7Dw, QGjLEIOeAW4, 6CFQZz3ZGCI, Ygh50rxhrIg,
-FmDkfY71Rng, 2RozFNg-Z6I, UeNm0A-_3fE, mr6KZk0AeQY, qpV3SY2OdTs, vku212drcYc, yVqfP2kFuuU, FUA6a12nrKM, kmh6-PnLIEs,
+kmh6-PnLIEs,
 sz4wEOLtReg, juAnjxYV4CA, pE28gatGmwo, 0yaq1jVucSw, 2FMq35RvcbQ, v1gjl51UiTA, H6UQrcZ5_F8, lJ3GmD_ocIg ...
 (los recaps del challenge con $2.000 son los mas utiles: dan entrada, salida y $ de cada trade)

@@ -15,3 +15,5 @@ Para volver a una version: copiarla encima del archivo original (avisando a Lean
 | 09/12/2026 | qull/ejecutor_reddit.py | qull_ejecutor_reddit_2026-12-09_antes-de-guardado-atomico.py | guardar() escribe a un .tmp y reemplaza con os.replace (un corte ya no deja el estado roto) |
 | 09/12/2026 | shorts/ibit_paper.py | ibit_paper_2026-12-09_antes-de-guardado-atomico.py | guardar estado a un .tmp y reemplazar con os.replace |
 | 09/12/2026 | pilares/vivo.py | vivo_2026-12-09_antes-de-px1-sip.py | Modo sombra "SIP px1" (precio minimo $1 con datos SIP, calculado al cierre) |
+| 09/12/2026 | pilares/segunda_pierna_bot.py | segunda_pierna_bot_2026-12-09_antes-de-paper-sp.py | Engancha el ejecutor paper sp- (pilares/ejecutor_sp.py) en las fechas de paper_sp_dias.txt |
+| 09/12/2026 | ~/.claude/scheduled-tasks/ross-paper-reddit-diario/SKILL.md | tarea-ross-paper-reddit-diario_2026-12-09_antes-de-sp-paper.md | Bot sp- en paper: no tocar sus ordenes + linea en el informe |

@@ -17,3 +17,6 @@ Fecha,Modo,Ticker,Hora ET,Hora CT,Detectada ET,Caliente,Entrada,Stop,Acciones,Sa
 2026-12-01,replay SIP,(sin trades),,,,,,,,,,,,0,0,,,
 2026-12-04,replay SIP,(sin trades),,,,,,,,,,,,0,0,,,
 2026-12-07,replay SIP,(sin trades),,,,,,,,,,,,0,0,,,
+2026-12-09,backtest SIP,(sin trades),,,,,,,,,,,,0,0,,,
+2026-12-09,sombra IEX,(sin trades),,,,,,,,,,,,0,0,,,
+2026-12-09,replay SIP,(sin trades),,,,,,,,,,,,0,0,,,

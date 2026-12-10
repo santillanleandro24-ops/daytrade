@@ -1,4 +1,5 @@
-"""Bot "segunda pierna" (sp-) - MODO SOMBRA (08/12/2026, Lean: "opcion 2 con prefijo sp-, armalo en sombra").
+"""Bot "segunda pierna" (sp-) - SOMBRA + PAPER (08/12/2026 sombra; 09/12 Lean "Las dos": paper en la cuenta Reddit
+con pilares/ejecutor_sp.py en las fechas de pilares/paper_sp_dias.txt; ordenes client_order_id "sp-").
 SOLO LECTURA: NO manda ordenes, no toca ross_v2.py / vivo.py / ejecutor_reddit.py ni los bots IBIT / Qull / Jarvis.
 Cuando Lean de el OK para paper, el ejecutor (cuenta Reddit PA34IWQOLVVB, client_order_id "sp-") se agrega aparte.
 
@@ -269,6 +270,16 @@ def vivo(base, d):
         log("lista caliente vacia: no hay nada que seguir hoy")
     st = datetime.fromisoformat(f"{d}T04:00").replace(tzinfo=ET)
     activas, sip, iex, det, senales = set(), {}, {}, {}, []
+    ej = None
+    try:   # 09/12 (Lean "Las dos"): paper en la cuenta Reddit SOLO en las fechas de pilares/paper_sp_dias.txt
+        import ejecutor_sp as EJ
+        if EJ.activo_hoy():
+            ej = EJ.EjecutorSP(log)
+        else:
+            log("ejecutor sp-: hoy no esta en paper_sp_dias.txt -> solo sombra")
+    except (SystemExit, Exception) as e:  # noqa: BLE001  si el ejecutor no arranca, la sombra sigue igual
+        log("EJECUTOR SP no arranco (la sombra sigue):", type(e).__name__, str(e)[:150])
+        ej = None
     last_act = last_sip = last_iex = last_log = 0.0
     syms = sorted(hot)
     while now_et().strftime("%H:%M") < "11:31":
@@ -316,7 +327,7 @@ def vivo(base, d):
                         log(f"SENAL {s} {m0.astimezone(CT).strftime('%H:%M')} CT gatillo {trig:.2f} entrada est "
                             f"{tr['fill']:.2f} stop {tr['stop']:.2f} (riesgo {rk / tr['fill']:.1%}) pierna "
                             f"{tr['L0']:.2f}->{tr['H']:.2f} retroceso {tr['retr']:.0%} ahora {pv[s][4]} "
-                            f"[SOMBRA: no se manda orden]")
+                            f"[{'PAPER sp-' if ej is not None else 'SOMBRA: no se manda orden'}]")
                         escribir(SIG, SIG_COLS, [{"Fecha": d, "Modo": "sombra IEX", "Ticker": s,
                                                   "Hora senal ET": m0.strftime("%H:%M"),
                                                   "Detectada ET": det[(s, m0)].strftime("%H:%M:%S"), "Demora s": dem,
@@ -329,6 +340,12 @@ def vivo(base, d):
                         senales.append({"sym": s, "t": m0, "fill": tr["fill"], "stop": tr["stop"], "L0": tr["L0"],
                                         "H": tr["H"], "retr": tr["retr"], "P": tr["P"],
                                         "det": det[(s, m0)].strftime("%H:%M:%S")})
+                        if ej is not None:
+                            try:
+                                ej.senal(s, m0, tr["fill"], tr["stop"], hot[s][1], f"{tr['L0']:.2f}->{tr['H']:.2f}",
+                                         f"{tr['retr']:.0%}", det[(s, m0)])
+                            except Exception as e:  # noqa: BLE001
+                                log("EJECUTOR SP error en senal (sigo):", type(e).__name__, str(e)[:150])
             if t0 - last_log >= 300:
                 log(f"vivo: {len(hot)} calientes, siguiendo {len(activas)}: {','.join(act) or '-'}; "
                     f"{len(senales)} senales")
@@ -336,6 +353,11 @@ def vivo(base, d):
         except Exception as e:  # noqa: BLE001  el bot sombra nunca se cae por un ciclo
             log("error del ciclo (sigo):", type(e).__name__, str(e)[:150])
         time.sleep(max(1.0, 5 - (time.time() - t0)))
+    if ej is not None:
+        try:
+            ej.cerrar()
+        except Exception as e:  # noqa: BLE001
+            log("EJECUTOR SP error al cerrar:", type(e).__name__, str(e)[:150])
     cierre(d, hot, senales, activas)
 
 
@@ -392,7 +414,7 @@ def main():
     if not cal or cal[-1]["date"] != hoy:
         log(hoy, "no hay mercado; salgo")
         return
-    log(f"bot segunda pierna (sp-) MODO SOMBRA {'replay ' + hoy if a.replay else 'vivo ' + hoy}: no manda ordenes")
+    log(f"bot segunda pierna (sp-) {'replay ' + hoy if a.replay else 'vivo ' + hoy}: paper sp- solo en las fechas de paper_sp_dias.txt")
     if a.replay:
         replay(base, hoy)
     else:

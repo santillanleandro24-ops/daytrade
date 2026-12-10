@@ -20,11 +20,23 @@ Lista del canal: 390 videos al 09/12 (~250 recaps diarios, el resto watch lists 
 | 16_CMyw5ncE | 2026-11-19 | SEAT (verificar ticker) micro pullbacks 2.06-2.27 |
 | WuqxgQzJU4w | 2026-11-17 | SLS evitada, GP perdida |
 | vnIBu9TBLKc | 2026-11-16 | GMM ~+$6,000 |
+| nsBr1f_zSxs | 2026-11-13 | sin trades; evito FCUV, ONFO |
+| a3ff_ysqA-k | 2026-11-11 | sin trades; evito OMH, INLF, YMAT, CHSN |
+| qTGI47S7uTE | 2026-11-10 | -$12,000: WCT, PEPG, SMX, PXLW; evito OFAL, MNDO |
+| dOtQ8h59o-k | 2026-11-09 | +$6,500: NWGL, OMH, EDSA |
+| MzAs5IjwreU | 2026-11-06 | +$470: CIIT, VSA; evito VIVK, DBGI |
+| _-IQnCQ1UIM | 2026-11-05 | ~-$15,000: ELPW, AEL, OMH, FLYE; evito ZNB, LABT |
+| jggZkJnaOOI | 2026-11-04 | ~+$9,900: CRIS, DKI, CHSN, VCIG |
+| 0bUU4emKCYA | 2026-11-03 | ~+$16,400: RDAC, PARA (evitada y despues +$15k) |
+| 41hbKO7djyk | 2026-11-02 | +$133: ELAB; evito INO, EVGO, CLRO, LIITB, PERI |
+| xyvRPWfA-F8 | 2026-10-30 | +$2,757: TNMG; evito BURU |
 | (ya estaban) | 01/12-09/12 | dias 1-7 del challenge |
 
+Evitadas: cargar SIEMPRE con su motivo en la columna Motivo (codigos en pilares/ross_evitadas.md); en filas de
+perdida, Motivo = PERDIDA;<por que perdio segun el>.
+
 ## Siguientes (en orden): recaps de oct-nov 2026 y despues hacia atras
-nsBr1f_zSxs, a3ff_ysqA-k, qTGI47S7uTE, dOtQ8h59o-k, MzAs5IjwreU, _-IQnCQ1UIM, jggZkJnaOOI, 0bUU4emKCYA, 41hbKO7djyk,
-xyvRPWfA-F8, UYmZJ48O4h0, xDZ2Sn92R5Q, 3eKM8cH229k, skcHzVpZBC0, Q_-WcYNu7Dw, QGjLEIOeAW4, 6CFQZz3ZGCI, Ygh50rxhrIg,
+UYmZJ48O4h0, xDZ2Sn92R5Q, 3eKM8cH229k, skcHzVpZBC0, Q_-WcYNu7Dw, QGjLEIOeAW4, 6CFQZz3ZGCI, Ygh50rxhrIg,
 FmDkfY71Rng, 2RozFNg-Z6I, UeNm0A-_3fE, mr6KZk0AeQY, qpV3SY2OdTs, vku212drcYc, yVqfP2kFuuU, FUA6a12nrKM, kmh6-PnLIEs,
 sz4wEOLtReg, juAnjxYV4CA, pE28gatGmwo, 0yaq1jVucSw, 2FMq35RvcbQ, v1gjl51UiTA, H6UQrcZ5_F8, lJ3GmD_ocIg ...
 (los recaps del challenge con $2.000 son los mas utiles: dan entrada, salida y $ de cada trade)
